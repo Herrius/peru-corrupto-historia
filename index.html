@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Historia Corrupta · 500 años de corrupción en el Perú</title>
+  <meta name="description" content="Scrollytelling editorial sobre cinco siglos de corrupción estructural en el Perú, del Virreinato a 2025." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@300;400;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       TOPBAR
+       ============================================================ -->
+  <header class="topbar">
+    <a class="logo" href="#top">
+      <span class="logo__mark">H<span class="logo__dot" style="color:var(--accent);">·</span></span>
+      <span class="logo__wordmark">Historia <em>Corrupta</em></span>
+    </a>
+    <button class="menu-btn" id="open-menu" type="button">
+      MENÚ <span class="ast">✱</span>
+    </button>
+  </header>
+
+  <!-- ============================================================
+       LAYOUT
+       ============================================================ -->
+  <div class="layout" id="top">
+
+    <!-- Columna izquierda fija -->
+    <aside class="col-left" id="col-left" aria-label="Navegación de eras">
+      <h1 class="col-left__title">
+        Historia<br />Corrupta<span class="dot">.</span>
+      </h1>
+      <p class="col-left__bajada">
+        Quinientos años de corrupción en el Perú.<br />
+        No es un gobierno. Es una arquitectura.
+      </p>
+
+      <nav class="era-index" id="era-index" aria-label="Índice de eras">
+        <span class="era-index__label">— Eras</span>
+        <button class="era-link" data-era-target="Virreinato">
+          Virreinato <span>1532–1821</span>
+        </button>
+        <button class="era-link" data-era-target="Independencia">
+          Independencia <span>1821–1845</span>
+        </button>
+        <button class="era-link" data-era-target="Era del Guano">
+          Era del Guano <span>1845–1879</span>
+        </button>
+        <button class="era-link" data-era-target="Reconstrucción">
+          Reconstrucción <span>1883–1919</span>
+        </button>
+        <button class="era-link" data-era-target="República Aristocrática">
+          Rep. Aristocrática <span>1919–1968</span>
+        </button>
+        <button class="era-link" data-era-target="Militarismo">
+          Militarismo <span>1968–1980</span>
+        </button>
+        <button class="era-link" data-era-target="Transición democrática">
+          Transición <span>1980–2000</span>
+        </button>
+        <button class="era-link" data-era-target="Post-Fujimori">
+          Post-Fujimori <span>2000–2025</span>
+        </button>
+      </nav>
+    </aside>
+
+    <!-- Área de scroll: hero + casos + cierre -->
+    <div class="scroll-area" id="scroll-area">
+
+      <!-- HERO -->
+      <section class="hero" data-screen-label="01 Hero">
+        <div class="hero__center">
+          <div class="hero__eyebrow">— 1532 / 2025 · Prototipo editorial</div>
+          <h2 class="hero__tesis">
+            Quinientos años de la <em>misma</em> historia.
+          </h2>
+          <p class="hero__body">
+            Una línea continua une las prácticas del Virreinato con los escándalos de hoy.
+            Los nombres, las monedas y los regímenes cambian; el método se repite.
+          </p>
+          <p class="hero__body">
+            Quince casos documentados a lo largo de cinco siglos. Léelos en orden, o filtra
+            por era y por tipo de corrupción desde el menú.
+          </p>
+          <div class="hero__cue">
+            Scroll
+            <span class="hero__cue-arrow"></span>
+          </div>
+        </div>
+        <div class="hero__right">
+          <figure class="ph ph--photo ph--photo-wide" data-glyph="ARCHIVO">
+            <div class="ph__shape"></div>
+            <div class="ph__grain"></div>
+            <span class="ph__label">Archivo · 1532–2025</span>
+          </figure>
+          <figcaption class="ph__caption">
+            La corrupción peruana no comienza con un gobierno. Comienza con la fundación
+            misma del Estado.
+          </figcaption>
+        </div>
+      </section>
+
+      <!-- Casos: inyectados por JS -->
+      <div id="cases-root"></div>
+
+      <!-- Empty state -->
+      <div class="empty-state">Ningún caso coincide con los filtros activos.</div>
+
+      <!-- CIERRE -->
+      <section class="closing" data-screen-label="03 Cierre">
+        <div class="closing__inner">
+          <div class="closing__kicker">— Para terminar</div>
+          <p class="closing__quote">
+            493 años después, la pregunta no es <em>cuándo cambió</em>. Es por qué nunca cambió.
+          </p>
+          <div class="closing__credits">
+            <div>
+              Guion e investigación
+              <strong>Prototipo experimental</strong>
+            </div>
+            <div>
+              Fecha
+              <strong>Mayo 2025</strong>
+            </div>
+            <div>
+              Fuentes
+              <strong>Quiroz · Convoca · Memorias de la Corrupción · IDL-Reporteros</strong>
+            </div>
+            <div>
+              Aviso
+              <strong>Textos aproximados, no enciclopédicos. Imágenes placeholder.</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       DETAIL PANEL (modal lateral)
+       ============================================================ -->
+  <div class="detail-overlay" id="detail-overlay" aria-hidden="true"></div>
+  <aside class="detail" id="detail" role="dialog" aria-modal="true" aria-labelledby="detail-title" aria-hidden="true">
+    <div class="detail__head">
+      <span class="detail__crumb" id="detail-crumb">—</span>
+      <button class="detail__close" id="detail-close" type="button">
+        Cerrar
+        <svg viewBox="0 0 10 10" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.4">
+          <path d="M1 1 L9 9 M9 1 L1 9" />
+        </svg>
+      </button>
+    </div>
+    <div class="detail__body" id="detail-body">
+      <!-- inyectado por JS -->
+    </div>
+  </aside>
+
+  <!-- ============================================================
+       DRAWER — MENÚ + FILTROS
+       ============================================================ -->
+  <div class="drawer-overlay" id="drawer-overlay" aria-hidden="true"></div>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true">
+    <div class="drawer__head">
+      <h3 class="drawer__title" id="drawer-title">Menú · Filtros</h3>
+      <button class="drawer__close" id="close-menu" type="button">Cerrar ✕</button>
+    </div>
+    <div class="drawer__body">
+      <div class="drawer__section">
+        <p class="drawer__label">Filtrar por era</p>
+        <div class="chips" data-filter-group="era"></div>
+      </div>
+      <div class="drawer__section">
+        <p class="drawer__label">Filtrar por tipo de corrupción</p>
+        <div class="chips" data-filter-group="type"></div>
+      </div>
+      <div class="drawer__count">
+        <span><strong id="count-visible">0</strong> / <span id="count-total">0</span> casos visibles</span>
+        <button class="drawer__reset" id="reset-filters" type="button">Limpiar filtros</button>
+      </div>
+    </div>
+  </aside>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
