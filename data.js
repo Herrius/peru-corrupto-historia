@@ -503,64 +503,110 @@ window.CORRUPCION_DATA = [
   {
     id: "talara-1954",
     year: 1954,
-    title: "Acta de Talara y la IPC",
+    title: "La IPC, la página 11 y el golpe que vino con ella",
     era: "República Aristocrática",
     type: "Sobornos políticos",
     summary: [
-      "La International Petroleum Company operaba los yacimientos de La Brea y Pariñas pagando regalías ínfimas al Estado peruano. Durante el ochenio de Odría, sucesivos acuerdos legalizaron la situación.",
-      "Funcionarios del Ministerio de Fomento recibieron pagos directos para suavizar inspecciones. El caso se reabriría en 1968, cuando la 'página once' del contrato desaparecida desencadenó el golpe de Velasco."
+      "La International Petroleum Company —subsidiaria canadiense de Standard Oil de New Jersey— operó los yacimientos peruanos de La Brea y Pariñas durante medio siglo pagando regalías que oscilaban en torno al 2% del valor de producción, mientras Venezuela y México cobraban cerca del 50%. El Acta de Talara firmada en 1954 bajo Odría 'regularizó' la situación a favor de la empresa.",
+      "Catorce años después, el 13 de agosto de 1968, el presidente Carlos Loret de Mola anunció en televisión que faltaba la 'página 11' del contrato Belaúnde-IPC: el anexo donde se fijaba el precio que IPC pagaría por el petróleo al Estado. Verdadero o fabricado, el escándalo entregó al general Velasco Alvarado el pretexto para el golpe del 3 de octubre. Quiroz sugiere que el motivo real fue otro: enterrar las investigaciones sobre contrabando que comprometían a la cúpula militar."
     ],
     media: [
       { kind: "photo",    label: "Refinería Talara",   caption: "Refinería de la IPC, Talara, c. 1953" },
       { kind: "document", label: "Página once",        caption: "Anexo desaparecido del Acta de Talara" }
     ],
     extended: [
-      "[PLACEHOLDER] Historia del yacimiento: concesión original de 1826, traspaso a la IPC (subsidiaria de Standard Oil) en 1913, dudas sobre la legalidad del título —la concesión cubría 10 hectáreas, no las 41,000 efectivamente explotadas.",
-      "[PLACEHOLDER] Mecánica del 'arreglo Talara': el Acta de 1954 reconocía la propiedad de la IPC a cambio de regalías marginales. Pagos a funcionarios del Ministerio de Fomento y a directores del Congreso documentados en archivos desclasificados.",
-      "[PLACEHOLDER] El 'caso de la página once' (1968): el acuerdo Belaúnde-IPC se firmó con un anexo crítico faltante. Velasco usó el escándalo para legitimar el golpe del 3 de octubre."
+      "Antes del 'caso página 11' está el escándalo paralelo que Quiroz cap. 6 considera el detonante real: el contrabando masivo a través de buques de la marina peruana durante el primer Belaúnde (1963-1968). La revista Caretas y luego el diario El Comercio expusieron en febrero de 1968 los aterrizajes clandestinos de Ripsa S.A. (Rutas Internacionales Peruanas) en pistas del desierto al sur de Lima. La Comisión de Diputados encabezada por el aprista Héctor Vargas Haya recibió más de 500 páginas de denuncias. Vargas Haya documentó en su libro Contrabando (1976) que las rentas tributarias perdidas durante 1963-67 sumaban aproximadamente el 14-15% de los ingresos del gobierno nacional —el equivalente a 11,800 millones de soles anuales, o unos 440 millones de dólares al año.",
+      "El caso del BAP Callao reveló la profundidad del esquema. El navío, comandado por oficiales de marina, hacía viajes de Nueva York al Callao 'arrendado' a empresas privadas que importaban mercadería de contrabando. En septiembre de 1965 se localizaron en sus almacenes mercancías por 10.9 millones de soles y 44 millones de soles de impuestos evadidos. El exministro de Marina Florencio Texeira fue procesado y condenado —sanción sin precedentes para un militar—. Pero el ministro de Hacienda Francisco Morales Bermúdez entregó a la Comisión Vargas Haya correspondencia capturada de Novelty Supply y Peikard que implicaba al general Italo Arbulú (ex jefe del Comando Conjunto), al vicealmirante Luis Ponce, a generales, coroneles y tenientes coroneles. Y el informe del inspector general del ejército —firmado por el comandante Juan Velasco Alvarado— exoneró a todos los oficiales 'por insuficiencia de pruebas'.",
+      "La narración del Acta de Talara y la página 11 pertenece a este contexto, no es independiente de él. Quiroz documenta que el 'pacto Doig-Vargas Haya' de mayo de 1968 —general Doig anuncia que el mando militar levanta su veto a Haya de la Torre— buscaba congelar la investigación del contrabando. La 'página 11' de Loret de Mola apareció justo cuando esa congelación ya no podía sostenerse. El golpe del 3 de octubre cerró el Congreso, los tanques ocuparon el Palacio de Justicia y, según Vargas Haya, el cuartel general del ejército 'confiscó y saqueó las oficinas y la documentación de la comisión parlamentaria del contrabando'. Velasco gobernaría hasta 1975. En 1970, la policía secreta destruyó la primera edición del libro Contrabando antes de su publicación. La obra solo apareció en 1976, ya bajo Morales Bermúdez."
     ],
     facts: [
-      { label: "Regalía pagada",      value: "≈ 2% del valor de producción" },
-      { label: "Comparable región",   value: "≈ 50% en Venezuela y México" },
-      { label: "Concesión nominal",   value: "10 hectáreas (vs. 41,000 reales)" },
-      { label: "Desenlace",           value: "Nacionalización, octubre 1968" }
+      { label: "Regalía IPC pagada",       value: "≈ 2% del valor de producción" },
+      { label: "Comparable Venezuela/México", value: "≈ 50%" },
+      { label: "Rentas perdidas 1963-67",  value: "≈ 14-15% del ingreso nacional anual" },
+      { label: "Desenlace inmediato",      value: "Golpe del 3 de octubre de 1968" }
     ],
-    actors: ["International Petroleum Co.", "Standard Oil of NJ", "Manuel A. Odría", "F. Belaúnde Terry"],
+    actors: [
+      "International Petroleum Company (subsidiaria de Standard Oil)",
+      "Carlos Loret de Mola (presidente del EPF, anuncio del 13/8/1968)",
+      "Fernando Belaúnde Terry (presidente, depuesto)",
+      "Héctor Vargas Haya (diputado aprista, reformador-eje del cap. 6 de Quiroz)",
+      "Florencio Texeira (exministro de Marina, sancionado)",
+      "Juan Velasco Alvarado (firmó exoneración de generales, luego golpista)",
+      "Francisco Morales Bermúdez (ministro de Hacienda colaborador)"
+    ],
     sources: [
-      "[PLACEHOLDER] Pinelo, A. — The Multinational Corporation as a Force in Latin American Politics: A Case Study of the International Petroleum Company.",
-      "[PLACEHOLDER] Cotler, J. — Clases, Estado y nación en el Perú."
-    ]
+      "Quiroz, A. — Historia de la corrupción en el Perú, cap. 6 (Asaltos a la democracia).",
+      "Vargas Haya, H. — Contrabando (1976, censurado en 1970, publicado en 1976).",
+      "Comisión de Diputados (1968) — Más de 500 páginas de denuncias.",
+      "Pinelo, A. — The Multinational Corporation as a Force in Latin American Politics."
+    ],
+    parallel: {
+      headline: "Petroperú, Talara nueva y el saqueo por vía estatal",
+      period: "2018 — 2024",
+      body: [
+        "El paralelo más nítido del Acta de Talara hoy no es un acuerdo con una empresa privada extranjera, sino la operación inversa: el rescate continuo de Petroperú, empresa estatal con pérdidas acumuladas superiores a 1,500 millones de dólares al cierre de 2023. El proyecto de modernización de la Refinería de Talara, presupuestado originalmente en 1,500 millones de dólares hacia 2008, costó más de 6,500 millones para 2023. Los sobrecostos —contratos con Técnicas Reunidas, modificaciones de alcance, intereses por mora, costos financieros de los préstamos— se aceptaron en sucesivos gobiernos sin que las auditorías de la Contraloría pudieran avanzar al ritmo de las decisiones.",
+        "Lo que cambia entre 1954 y 2024 es la dirección del flujo, no su lógica. En 1954 una empresa privada extranjera capturaba el sistema de regalías para pagar menos. En 2024 la empresa estatal acumula pérdidas que el Estado cubre mediante decretos de urgencia, mientras los contratos con proveedores extranjeros mantienen márgenes inflados. El Lote 192, que el Estado retomó después del retiro de Pluspetrol, no ha encontrado operador rentable; el contrato con CNPC y otros ha sido cuestionado por la Contraloría. La 'página 11' sigue siendo el documento clave —solo que ahora es la página 11 del contrato de modernización, o del acuerdo con CNPC, o del decreto de emergencia que extiende garantías estatales a una empresa quebrada."
+      ],
+      sources: [
+        "Petroperú — Estados financieros 2018-2024.",
+        "Contraloría General — Informes especiales sobre Refinería de Talara y Lote 192.",
+        "OjoPúblico, Convoca — Series sobre Petroperú (2022-2024)."
+      ]
+    }
   },
   {
     id: "enci-1976",
     year: 1976,
-    title: "Sobreprecios en ENCI",
+    title: "EPSA, Pescaperú y el docenio militar",
     era: "Militarismo",
     type: "Fraude fiscal",
     summary: [
-      "La Empresa Nacional de Comercialización de Insumos importaba alimentos básicos. Auditorías posteriores revelaron sobreprecios sistemáticos en la compra de trigo, aceite y leche en polvo.",
-      "Los proveedores extranjeros pagaban comisiones a oficiales en retiro y funcionarios civiles. Los subsidios mal calculados generaron pérdidas que se trasladaron al Tesoro."
+      "Las cifras de Quiroz para 1970-1979 son contundentes: el régimen militar 'revolucionario' (Velasco 1968-1975, Morales Bermúdez 1975-1980) llegó al 42% del gasto público en costos de corrupción y al 4.9% del PBI —el porcentaje más alto del siglo XX peruano. La mecánica fue distinta a la del Oncenio: en lugar de comisiones sobre obras, fue ineficiencia y captura de las nuevas empresas estatales.",
+      "La Empresa Pública de Servicios Agropecuarios (EPSA), Pescaperú, Petroperú, Mineroperú, ECASA y otras siglas controlaron sectores enteros de la economía con auditoría suspendida —el Congreso estaba cerrado— y con prensa expropiada en 1974. Cuando EPSA estalló en octubre de 1974, más de cien empleados fueron arrestados y dos ministros renunciaron, pero las pérdidas ya habían sido socializadas."
     ],
     media: [
       { kind: "poster",   label: "ENCI · 1976",       caption: "Logo institucional de la empresa estatal" },
       { kind: "photo",    label: "Cola por aceite",   caption: "Lima, fila de abastecimiento, 1977" }
     ],
     extended: [
-      "[PLACEHOLDER] El experimento estatista del SINAMOS y de la segunda fase del gobierno militar: ENCI, EPSA, ECASA y otras siglas operando como monopolios paraestatales sobre cadenas alimentarias completas.",
-      "[PLACEHOLDER] Mecánica del sobreprecio: contratos negociados con traders globales (Cargill, Bunge, Continental) a precios FOB ya inflados. Comisión típica: 5-8% pagada a cuentas en Panamá o Miami.",
-      "[PLACEHOLDER] El subsidio cruzado: el Estado vendía al consumidor por debajo del costo de importación. La pérdida se cubría con emisión monetaria, alimentando la inflación que estalló en 1978."
+      "El régimen militar de 1968 cerró el Congreso, asumió poderes legislativos y judiciales mediante decretos ejecutivos, reorganizó la Corte Suprema con la inconstitucional Ley Orgánica del Poder Judicial (DL 18060) que entregaba al Ejecutivo el nombramiento de jueces, y procedió a expropiar todos los medios de comunicación masiva en 1974. Como observó Quiroz: 'el descubrimiento de los escándalos de corrupción bajo las condiciones institucionales distorsionadas impuestas por el régimen militar quedó, pues, limitado por el control dictatorial del Poder Judicial y los medios'. La ausencia de Poder Legislativo hizo imposible una investigación parlamentaria. La actitud de 'espíritu de cuerpo' impidió que oficiales en activo denunciaran a sus pares.",
+      "El caso EPSA documentó la mecánica del fraude estatal. Importación de alimentos básicos (trigo, aceite, leche en polvo) a Cargill, Continental y Bunge con sobreprecios entre el 15% y el 25%; comisiones del 5-8% a cuentas en Panamá o Miami; subsidio al consumidor que llevaba al Estado a vender por debajo del costo de importación; y financiamiento del déficit mediante emisión monetaria que disparó la inflación. El ministro de Comercio Luis Barandiarán fue obligado a renunciar; el general Enrique Valdez Angulo, ministro de Agricultura, fue encarcelado, aunque los cargos terminaron sobreseídos por las dificultades técnicas para separar el fraude del subsidio mal calculado. El caso más paradigmático fue el del general Javier Tantaleán Vanini en Pescaperú: fondos destinados a la empresa se gastaron en jet privados, equipos de fútbol y diversos lujos. Los déficits 'se cubrirían siempre con nueva deuda'.",
+      "El segundo gran capítulo es la corrupción militar en compras de armas. Quiroz documenta que el extendido uso y abuso del poder en las Fuerzas Armadas 'tuvo el efecto de incrementar sustancialmente la corrupción'. El informe oficial sobre la compra de tanques y equipos militares soviéticos —con bajo interés y financiación a largo plazo— 'sospechosamente jamás se publicó'. La política proteccionista, lejos de reducir el contrabando, lo intensificó: automóviles, electrodomésticos y televisores en color entraban ilegalmente a tasas crecientes. Cuando Morales Bermúdez depuso a Velasco en agosto de 1975, encarceló a Tantaleán, a Enrique León Velarde y a los 'altecos' —el círculo más íntimo de Velasco— y embargó sus cuentas. Pero el sistema institucional reorganizado bajo la Constitución de 1979 mantuvo defectos estructurales: artículo 211 que permitía decretos especiales del Ejecutivo en materia económica, suspensión de garantías por 60 días renovables, nombramiento presidencial de jueces de la Corte Suprema. Esos defectos, dijo Quiroz, 'contribuyeron a minar los contrapesos cruciales para contener la corrupción desde la década de 1980'."
     ],
     facts: [
-      { label: "Sobreprecio promedio",  value: "≈ 20% en importaciones clave" },
-      { label: "Subsidio al consumidor",value: "30 — 60% bajo costo" },
-      { label: "Déficit asociado",      value: "≈ 4% del PIB anual" },
-      { label: "Cierre",                value: "Liquidación, decreto 1991" }
+      { label: "Corrupción / PBI 1970-79", value: "≈ 4.9% (record del siglo XX)" },
+      { label: "Corrupción / gasto 1970-79", value: "≈ 42% del gasto público" },
+      { label: "Caso EPSA",                value: "+100 arrestados, 2 ministros renuncian (1974)" },
+      { label: "Empresas estatales clave", value: "EPSA, Pescaperú, Petroperú, Mineroperú, ECASA" }
     ],
-    actors: ["ENCI", "Cargill", "Continental Grain", "Oficiales en retiro"],
+    actors: [
+      "Juan Velasco Alvarado (presidente 1968-1975)",
+      "Francisco Morales Bermúdez (presidente 1975-1980)",
+      "General Javier Tantaleán Vanini (Pescaperú, 'La Misión')",
+      "Enrique León Velarde (alteco, viceministro del Interior 1971)",
+      "Luis Barandiarán (ministro de Comercio, EPSA)",
+      "General Enrique Valdez Angulo (ministro de Agricultura, EPSA)",
+      "Héctor Vargas Haya (libro Contrabando censurado en 1970)"
+    ],
     sources: [
-      "[PLACEHOLDER] Thorp, R. — Economic Management and Economic Development in Peru and Colombia.",
-      "[PLACEHOLDER] Contraloría General de la República, Informe ENCI 1981."
-    ]
+      "Quiroz, A. — Historia de la corrupción en el Perú, cap. 6 ('Revolución' militar).",
+      "Vargas Haya, H. — Contrabando (1976) y Yo acuso (1980).",
+      "Cotler, J. — Clases, Estado y nación en el Perú.",
+      "Thorp, R. — Economic Management and Economic Development in Peru and Colombia."
+    ],
+    parallel: {
+      headline: "Qali Warma, Sedapal y la captura de las nuevas estatales",
+      period: "2018 — 2024",
+      body: [
+        "El docenio militar mostró que cualquier empresa estatal sin auditoría real reproduce la lógica del corregidor: el funcionario aprovecha la captura del flujo. El programa Qali Warma (alimentación escolar), creado en 2012 con presupuesto creciente —2,000 millones de soles en 2024—, ha sido objeto de denuncias recurrentes por sobreprecios en contratos con proveedores, alimentos en mal estado distribuidos a niños y, en 2024, el reporte de Defensoría del Pueblo identificó intoxicaciones en al menos siete regiones por productos suministrados.",
+        "Sedapal —empresa estatal de agua y saneamiento de Lima— acumuló entre 2018 y 2024 más de veinte investigaciones por sobrecostos en contratos de tubería, obras de ampliación y consultorías. La Contraloría detectó en 2023 que el 65% de los procesos de selección por adjudicación directa tenían 'razones cuestionables' para excluir la licitación pública. La Empresa Nacional de Puertos (Enapu), Sima, Sedam Huancayo, Electro Ucayali — el patrón se repite: presupuesto crece, planilla crece, auditorías llegan tarde. En 2024 la Contraloría reportó que más de 10,000 funcionarios públicos tenían procesos administrativos pendientes desde 2009. Velasco habría reconocido el diseño: empresa estatal sin auditoría visible es franquicia con bandera nacional."
+      ],
+      sources: [
+        "Defensoría del Pueblo — Informes Qali Warma 2018-2024.",
+        "Contraloría General de la República — Reportes anuales 2019-2024.",
+        "OjoPúblico, Convoca — Series sobre Sedapal, Enapu, Qali Warma."
+      ]
+    }
   },
   {
     id: "autogolpe-1992",
