@@ -137,7 +137,7 @@
 
     const parallelHtml = ev.parallel ? `
       <aside class="detail__parallel">
-        <div class="detail__parallel-kicker">— Eco contemporáneo · ${escapeHtml(ev.parallel.period || "")}</div>
+        <div class="detail__parallel-kicker">— ${escapeHtml(ev.parallel.kicker || "Eco contemporáneo")} · ${escapeHtml(ev.parallel.period || "")}</div>
         <h4 class="detail__parallel-title">${escapeHtml(ev.parallel.headline || "")}</h4>
         ${(ev.parallel.body || []).map(p => `<p class="detail__parallel-body">${escapeHtml(p)}</p>`).join("")}
         ${ev.parallel.sources && ev.parallel.sources.length ? `

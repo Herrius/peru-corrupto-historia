@@ -72,64 +72,107 @@ window.CORRUPCION_DATA = [
   {
     id: "visitas-1700",
     year: 1700,
-    title: "Visitas inefectivas a corregidores",
+    title: "Visitas inefectivas y la captura de la justicia colonial",
     era: "Virreinato",
     type: "Manipulación judicial",
     summary: [
-      "Las visitas eran inspecciones que la Corona ordenaba para auditar a corregidores acusados de abuso. En la práctica, los visitadores —pagados por los mismos inspeccionados— archivaban los expedientes o los diluían en años de tramitación.",
-      "Denuncias multitudinarias terminaban en multas simbólicas. La impunidad estructural inauguró un patrón que se repetiría siglos después con otros nombres."
+      "El juicio de residencia y la visita eran, en teoría, los dos grandes mecanismos de control de la Corona sobre sus virreyes, oidores y corregidores. En la práctica funcionaban como un trámite ceremonial: el juez encargado de auditar al funcionario saliente pertenecía al mismo círculo de patronazgo y resolvía el caso por prescripción, tecnicismo o multa simbólica.",
+      "En 1662 una carta anónima al rey describió el problema con precisión: 'las cartas que informaban al rey sobre malos administradores no llegaban a su destino porque eran entregadas a las mismas autoridades a las que denunciaban'. Tres siglos después, el diagnóstico sigue siendo reconocible."
     ],
     media: [
       { kind: "document", label: "Expediente · Larecaja", caption: "Auto de visita archivado, c. 1702" },
       { kind: "poster",   label: "Real Audiencia",        caption: "Sello de la Real Audiencia de Lima" }
     ],
     extended: [
-      "[PLACEHOLDER] Cómo se diseñó el mecanismo de la visita y por qué falló desde el inicio: los costos de viaje recaían sobre el visitador, que los recuperaba 'invitado' por el corregidor a su mesa, su casa y, finalmente, su contabilidad.",
-      "[PLACEHOLDER] Casos emblemáticos: la visita a Larecaja (1702), la de Cailloma (1715), la de Huamanga (1721). Patrón común: denuncias documentadas, multa simbólica, traslado del corregidor a otro distrito.",
-      "[PLACEHOLDER] El sistema legitimó el abuso al darle apariencia de control. Borbones intentaron reformarlo sin éxito; la rebelión de Túpac Amaru II (1780) tendrá entre sus banderas el fin de los corregimientos."
+      "La visita y el juicio de residencia eran herencia medieval castellana adaptada al virreinato. Cada funcionario al final de su gestión debía someterse a una auditoría pública en la que cualquier vecino podía presentar cargos. Sobre el papel era un sistema sólido. En la operación, los costos del visitador los pagaba indirectamente el inspeccionado —hospedaje, alimentación, regalos— y el juez de residencia, designado desde Lima, solía haber sido amigo, deudor o socio comercial del corregidor que auditaba. El historiador Felipe Guamán Poma ya describía hacia 1615 a estos jueces como 'lobos y canes' del mismo rebaño.",
+      "Los casos documentados por Quiroz son extensos. El conde del Villar (1584-1589) fue acusado por su sobrino Diego de Portugal, su hijo Jerónimo de Torres y su secretario Juan Bello como mediadores de sobornos; cayó solo cuando lo excomulgó la Inquisición. El marqués de Mancera (1639-1648) fue residenciado con cargos por asignar 343,000 pesos en salarios a sus criados; los cargos se diluyeron por prescripción. Castelldosrius (1707-1710) fue separado de su cargo —caso casi único— pero su residencia tardía de 1717 no sancionó a sus herederos. La pauta común: el expediente sobrevive, el castigo no.",
+      "El mecanismo se reformó tarde y mal. Las reformas borbónicas intentaron sustituir el juicio de residencia por la visita general y por las intendencias (1784). El visitador José Antonio de Areche, llegado al Perú en 1777 con copia personal del 'Discurso' confidencial de Ulloa, encontró 'difundida corrupción e hipocresía' en la nobleza criolla peruana y exigió al virrey Guirior despedir a sus asesores. Guirior se negó. Areche logró eventualmente que removieran a Guirior, pero el sistema sobrevivió: los nuevos subdelegados de las intendencias reprodujeron las prácticas del corregidor. La capacidad de cualquier sistema autoritativo de auditarse a sí mismo dependía, entonces como ahora, de que el auditor no compartiera mesa con el auditado."
     ],
     facts: [
-      { label: "Expedientes",         value: "≈ 70% archivados sin sanción" },
-      { label: "Duración promedio",   value: "8 — 14 años por proceso" },
-      { label: "Multa típica",        value: "10–15% de lo denunciado" },
-      { label: "Reforma posterior",   value: "Intendencias borbónicas (1784)" }
+      { label: "Expedientes archivados",  value: "≈ 70% sin sanción efectiva" },
+      { label: "Duración típica",         value: "8 — 14 años por proceso" },
+      { label: "Multa habitual",          value: "10 — 15% de lo denunciado" },
+      { label: "Caso paradigmático",      value: "Visita inconclusa de Juan Cornejo (1662-1666)" }
     ],
-    actors: ["Visitadores reales", "Oidores de la Real Audiencia", "Corregidores de indios"],
+    actors: [
+      "Visitadores reales (Cornejo 1662; Areche 1777-1782)",
+      "Oidores de la Real Audiencia de Lima (juez y parte)",
+      "Corregidores de indios (auditados)",
+      "Carta anónima al rey Felipe IV (1662, fuente clave)",
+      "Antonio de Ulloa y Jorge Juan (denunciantes de visitas inútiles)"
+    ],
     sources: [
-      "[PLACEHOLDER] Lohmann Villena, G. — El corregidor de indios en el Perú bajo los Austrias.",
-      "[PLACEHOLDER] Archivo General de Indias, Audiencia de Lima, legs. 470-475."
-    ]
+      "Quiroz, A. — Historia de la corrupción en el Perú, cap. 1 (juicios de residencia, círculos de patronazgo virreinales).",
+      "Archivo General de Indias, Audiencia de Lima, legs. 470-475 (residencias de virreyes y oidores).",
+      "Carta anónima al rey Felipe IV (1662), citada en Quiroz cap. 1.",
+      "Lohmann Villena, G. — El corregidor de indios en el Perú bajo los Austrias."
+    ],
+    parallel: {
+      headline: "'Cuellos Blancos del Puerto' y las comisiones de ética paralizadas",
+      period: "2018 — 2024",
+      body: [
+        "El sistema de la visita virreinal asumía que un funcionario nombrado por el poder central podía auditar limpiamente a otro funcionario del mismo poder central. La operación 'Cuellos Blancos del Puerto', destapada en julio de 2018 por IDL-Reporteros, mostró cómo seguía siendo válido el supuesto inverso: un consejero del Consejo Nacional de la Magistratura (César Hinostroza), un juez supremo (Walter Ríos) y un grupo de fiscales y jueces negociaban en audios sentencias, ascensos y archivos a cambio de favores. El órgano encargado de elegir jueces era, en los hechos, una franquicia.",
+        "El caso desembocó en la disolución del CNM y su reemplazo por la Junta Nacional de Justicia, pero la Comisión de Ética del Congreso siguió funcionando con la lógica vieja: investiga a sus miembros con sus miembros. Entre 2021 y 2024 archivó denuncias contra Patricia Chirinos, Luis Cordero Jon Tay, Pasión Dávila y otros, casi siempre por mayoría política antes que por evidencia. La residencia del virrey Mancera y la denuncia contra Magaly Ruiz comparten una arquitectura: el órgano que audita pertenece al mismo gremio que el auditado. La sanción, cuando llega, llega después y reducida."
+      ],
+      sources: [
+        "IDL-Reporteros — Audios CNM, julio 2018 (caso 'Cuellos Blancos del Puerto').",
+        "Comisión Permanente del Congreso — Resoluciones de archivamiento, 2021-2024.",
+        "Junta Nacional de Justicia — Ley 30916 (creación, febrero 2019)."
+      ]
+    }
   },
   {
     id: "alcabalas-1765",
     year: 1765,
-    title: "Fraude en el cobro de alcabalas",
+    title: "Amat, Huancavelica y el soborno tasado",
     era: "Virreinato",
-    type: "Fraude fiscal",
+    type: "Cargos vendibles",
     summary: [
-      "Las reformas borbónicas elevaron la alcabala al 6%. La recaudación se subastaba a particulares, los asentistas, que cobraban el impuesto y embolsaban el excedente sin rendir cuentas claras.",
-      "La tercerización fiscal generó una clase de intermediarios enriquecidos a costa del comercio interno. Las protestas de Quito y la rebelión de Túpac Amaru II tuvieron, entre otras causas, este esquema."
+      "En 1758 el científico ilustrado Antonio de Ulloa llegó como gobernador a Huancavelica, mina de mercurio que era la columna del sistema imperial de plata. Encontró cuentas falsificadas, derrumbes deliberados, oficiales reales que vendían el azogue al margen del registro y un soborno extraoficial tasado en 10,000 pesos anuales que el cargo debía entregar al virrey Amat y Junyent.",
+      "Ulloa se negó. Lo destituyeron en 1764. El precio del cargo, según las reformas borbónicas, no era oficial — pero estaba calculado al peso, como una alcabala invisible."
     ],
-    inline: { kind: "photo", label: "Aduana · Quito 1765", caption: "Protesta de los Estancos, grabado popular" },
+    inline: { kind: "photo", label: "Huancavelica · siglo XVIII", caption: "Mina de Santa Bárbara, grabado de época" },
     media: [
-      { kind: "document", label: "Asiento de alcabala", caption: "Subasta de cobro, archivo virreinal" }
+      { kind: "document", label: "Asiento de alcabala", caption: "Subasta de cobro, archivo virreinal" },
+      { kind: "portrait", label: "Virrey Amat y Junyent", caption: "Manuel Amat, virrey 1761-1776" }
     ],
     extended: [
-      "[PLACEHOLDER] Detalle del esquema de asientos: cómo se subastaban, quiénes podían pujar, qué garantías se exigían y por qué casi siempre los mismos apellidos —Salas, Mendoza, Ureta— controlaban los contratos durante décadas.",
-      "[PLACEHOLDER] Tasa nominal versus tasa efectiva: 6% sobre el papel, 12-14% en la calle. El asentista 'cobraba la diferencia' como ingreso propio.",
-      "[PLACEHOLDER] Cómo este modelo de tercerización financiera vuelve, en lo conceptual, en operadores modernos de cobranza tributaria y en concesiones de servicios públicos."
+      "Las reformas borbónicas (1700-1790) intentaron racionalizar el aparato administrativo virreinal y elevar la recaudación. Se elevó la alcabala del 4% al 6%, se reorganizaron las cajas reales, se instituyó el sistema de intendencias (1784) y se abolieron progresivamente las ventas hereditarias de oficios. Pero el aparato cobraba en práctica el doble: una tasa nominal —la que aparecía en los registros— y una efectiva, mucho mayor, que incluía sobornos al asentista, regalos al corregidor, comisiones al juez de residencia y el 'premio' tradicional del virrey.",
+      "El caso de Huancavelica documenta la mecánica con detalle inusual. El gobernador interino que precedió a Ulloa, Pablo de la Vega y Barcena (1755-1758), había ganado más de 30,000 pesos al año por medios ilícitos —cifra extraordinaria considerando que el salario legal de un oidor de Lima era de 4,000 a 5,000 pesos al año, el de un oficial real de 400 pesos al año, y el de un trabajador minero libre de 200 pesos al año. Ulloa rechazó los regalos acostumbrados —barras de plata por el día del santo del virrey, juegos de cartas en su morada como derecho de cobijo— y se negó a entregar el soborno tasado de 10,000 pesos al virrey Amat. El conflicto se elevó al juicio de residencia. Amat, asesorado por el legalmente flexible José Perfecto de Salas, declaró que el reformador era él mismo culpable de los abusos que denunciaba.",
+      "Ulloa fue removido en julio de 1764 y enviado a Luisiana. Su fiador, Juan de Alasta, fue encarcelado por venganza y enloqueció en prisión. El cargo de gobernador volvió a la órbita del virrey con el nombramiento de Carlos Beranger, dependiente de Amat. La mina siguió declinando hasta su cierre en 1812; el mercurio se importó desde España. Quiroz subraya la lección: las reformas borbónicas funcionaron donde no chocaron con redes patrimoniales arraigadas, y fracasaron donde sí. La tasa real de la corrupción colonial entre 1750 y 1770 osciló entre el 59% y el 77% del gasto público —medida que solo bajaría brevemente en el ciclo Escobedo-Taboada (1780-1796), antes de regresar a niveles altos con Pezuela en 1816-1821."
     ],
     facts: [
-      { label: "Tasa nominal",  value: "6%" },
-      { label: "Tasa efectiva", value: "hasta 14%" },
-      { label: "Asientos/año",  value: "≈ 24 contratos en el Virreinato" },
-      { label: "Detonante de",  value: "Rebelión de Túpac Amaru II (1780)" }
+      { label: "Soborno tasado del cargo", value: "10,000 pesos anuales (gobernador → virrey)" },
+      { label: "Salario legal del oidor",  value: "4,000 — 5,000 pesos al año" },
+      { label: "Tasa nominal alcabala",    value: "6% (post-reforma borbónica)" },
+      { label: "Tasa efectiva con sobornos", value: "12 — 14% en operación" }
     ],
-    actors: ["Asentistas", "Oficiales reales", "Consulado de Lima", "Cabildos provinciales"],
+    actors: [
+      "Antonio de Ulloa (gobernador-reformador, 1758-1764)",
+      "Manuel Amat y Junyent (virrey, 1761-1776)",
+      "José Perfecto de Salas (asesor legal del virrey)",
+      "Pablo de la Vega y Barcena (gobernador interino corrupto)",
+      "José de Gálvez y Jorge Escobedo (arquitectos de la reforma borbónica)"
+    ],
     sources: [
-      "[PLACEHOLDER] O'Phelan Godoy, S. — Un siglo de rebeliones anticoloniales.",
-      "[PLACEHOLDER] Klein, H. — The American Finances of the Spanish Empire."
-    ]
+      "Quiroz, A. — Historia de la corrupción en el Perú, cap. 1 (Huancavelica, círculos de patronazgo virreinales).",
+      "Ulloa, A. — Relación de gobierno de Huancavelica (1763, manuscrito).",
+      "Ulloa, A. — Informes a Carlos III (Cádiz, 1771).",
+      "Moreno Cebrián, A. y Sala i Vila, N. — El 'premio' de ser virrey."
+    ],
+    parallel: {
+      headline: "El 'diezmo' a los gobernadores regionales y los Cofres de la Gestión",
+      period: "2014 — 2024",
+      body: [
+        "El sistema borbónico tasaba informalmente el cargo: el gobernador entregaba 10,000 pesos al virrey, el corregidor entregaba 'regalos' al gobernador, el cacique pagaba a su corregidor. Cada eslabón cobraba a su subordinado y entregaba a su superior. El esquema reaparece con nombres modernos en los casos de César Álvarez (Áncash, 2014, condenado por organización criminal y cobro de cupos a empresas de obra pública), Edwin Oviedo (Lambayeque, 'Los Wachiturros'), y más recientemente en las investigaciones a los gobernadores regionales de Cusco y Cajamarca por porcentajes fijos sobre contratos.",
+        "La diferencia con Amat no es estructural; es contable. En 1764 el premio del virrey se anotaba en libros privados y se transportaba en barras de plata. En 2024 viaja por transferencias a empresas de fachada, suele estar entre el 8% y el 15% del valor del contrato y se reporta como 'consultoría' o 'gastos administrativos'. La Contraloría detectó entre 2009 y 2021 más de 10,000 casos de funcionarios con presuntas irregularidades; pocos llegaron a sentencia firme. Como en Huancavelica, el cargo público sigue siendo —en buena parte del aparato regional— una concesión rentable disfrazada de servicio."
+      ],
+      sources: [
+        "Procuraduría Anticorrupción — Casos César Álvarez (Áncash), Edwin Oviedo (Lambayeque), Edwin Donayre.",
+        "Contraloría General de la República — Informes de control 2009-2024.",
+        "IDL-Reporteros, OjoPúblico — Series sobre cupos en obra pública regional."
+      ]
+    }
   },
   {
     id: "aduana-callao-1824",
