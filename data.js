@@ -177,12 +177,12 @@ window.CORRUPCION_DATA = [
   {
     id: "aduana-callao-1824",
     year: 1824,
-    title: "Corrupción en la Aduana del Callao",
+    title: "El saqueo patriota y los primeros empréstitos turbios",
     era: "Independencia",
-    type: "Fraude fiscal",
+    type: "Captura del Estado",
     summary: [
-      "Recién instaurada la república, la Aduana del Callao —principal fuente de ingresos del Estado naciente— operaba con registros dobles. Comerciantes ingleses y criollos peruanos pactaban subvaluaciones con los oficiales de turno.",
-      "El Estado se financiaba con empréstitos externos para cubrir lo que la aduana, en teoría suficiente, no recaudaba. La deuda inglesa de 1824 nace, en parte, de este agujero."
+      "La independencia no rompió la mecánica colonial: la trasladó a otros uniformes. San Martín y Monteagudo confiscaron en 1821-1822 propiedades de españoles y criollos realistas por dos millones de pesos para 'la causa patriota'. Sucre, O'Higgins, Echenique y otros oficiales recibieron las haciendas como recompensa. Cochrane, comandante de la flota chilena 'libertadora', se apropió de las reservas peruanas de plata en barras.",
+      "Para cubrir el agujero, dos enviados de San Martín —el colombiano García del Río y el médico británico Paroissien— contrataron en Londres dos empréstitos con el banquero Kinder por 1.8 millones de libras. Llegaron al Perú solo 50% de los fondos. En 1826, el primer default republicano. Así nació la 'innovación hispanoamericana' que Quiroz documentó: usar la deuda pública para esconder o lavar corrupción."
     ],
     media: [
       { kind: "photo",    label: "Callao · 1824",        caption: "Vista del puerto del Callao, acuarela" },
@@ -190,31 +190,53 @@ window.CORRUPCION_DATA = [
       { kind: "portrait", label: "Bernardo de Monteagudo", caption: "Ministro general, gobierno de Bolívar" }
     ],
     extended: [
-      "[PLACEHOLDER] Por qué la Aduana del Callao concentraba más del 80% de los ingresos fiscales del nuevo Estado: la base productiva interna estaba destruida por la guerra de independencia y el comercio exterior era casi el único motor.",
-      "[PLACEHOLDER] Mecánica del fraude: doble factura, sobornos a inspectores, mercancías 'avariadas' que cruzaban sin pagar arancel completo. La burocracia colonial sobrevivió con métodos colonialistas.",
-      "[PLACEHOLDER] Conexión con el primer default republicano (1826) y con la dependencia inglesa que marcará el siglo XIX peruano."
+      "El 'saqueo patriota' se ejecutó en tres olas que Quiroz documenta con archivo. Primero, las confiscaciones de Monteagudo (1821-1822): propiedades agrícolas y urbanas costeras valoradas en dos millones de pesos repartidas como recompensa militar; tesoros de iglesias incautados 'no para salvar la patria sino para pagar espías y obras públicas inútiles'. Segundo, las expropiaciones bolivarianas (1824-1825) a quienes se refugiaron en el Real Felipe; Bolívar mismo fue recompensado por un Congreso servil con más de un millón de pesos en 1826, mientras Sánchez Carrión recibía haciendas. Tercero, el cobro feroz del almirante Cochrane sobre las reservas de plata peruanas, justificado como pago de servicios chilenos a la causa.",
+      "Los empréstitos de Londres de 1822 y 1825 son el caso emblemático del nuevo modelo. Riva-Agüero, primer presidente, presionó al Congreso para que 100,000 pesos del primer préstamo fueran a compensación personal suya. Paroissien, comisionado del gobierno, hacía simultáneamente tratos privados con el banquero Kinder. El procurador general de Londres consideró el contrato 'virtualmente nulo por usura'. La emisión nominal: 1,816,000 libras. Recibidos por el Estado peruano: aproximadamente 50%. Lo demás se fue en comisiones, intereses adelantados, costos de transacción y pagos exagerados a oficiales del ejército bolivariano. En 1826 el Perú entró en default; los mercados internacionales se le cerraron hasta finales de los 1840s.",
+      "La Aduana del Callao, que concentraba aproximadamente el 80% de los ingresos fiscales del nuevo Estado, fue parte del mismo circuito. El cónsul estadounidense William Tudor escribió en 1824 al secretario de Estado John Quincy Adams: 'Los invasores que vinieron a proclamar la libertad y la independencia eran crueles, rapaces, carentes de principios e incapaces. Sus malos manejos, su despilfarro y su sed de saqueo pronto alienaron los afectos de los habitantes'. El patrón se cristalizó: cada vez que el Estado peruano necesitó dinero rápido, contrató deuda externa en condiciones desfavorables negociadas por intermediarios con conflictos de interés. La forma cambió —de Kinder a Goldman Sachs— pero la mecánica no."
     ],
     facts: [
-      { label: "% de ingresos fiscales", value: "≈ 80% del total nacional" },
-      { label: "Empréstito de Londres",  value: "£1.2 millones (1824)" },
-      { label: "Comisiones estimadas",   value: "10 — 18% del aforo" },
-      { label: "Default",                value: "1826 — primer impago republicano" }
+      { label: "% ingresos fiscales por aduana", value: "≈ 80% del total nacional" },
+      { label: "Empréstitos de Londres (1822-25)", value: "£1,816,000 nominal, ~50% efectivo recibido" },
+      { label: "Confiscaciones patriotas",      value: "≈ 2 millones de pesos (costa central)" },
+      { label: "Primer default republicano",    value: "1826 (cerrados los mercados hasta 1849)" }
     ],
-    actors: ["Oficiales de aduana", "Casas comerciales inglesas", "Consulado de Lima"],
+    actors: [
+      "José de San Martín y Bernardo Monteagudo (confiscaciones 1821-22)",
+      "Simón Bolívar y José Faustino Sánchez Carrión (expropiaciones 1824-25)",
+      "Thomas Cochrane (apropiación de reservas de plata)",
+      "Juan García del Río y James Paroissien (negociadores de empréstitos)",
+      "Thomas Kinder (banquero contratista usurario en Londres)",
+      "José de la Riva-Agüero (primer presidente, autocompensación de 100,000 pesos)"
+    ],
     sources: [
-      "[PLACEHOLDER] Quiroz, A. — Historia de la corrupción en el Perú, cap. IV.",
-      "[PLACEHOLDER] Bonilla, H. — Un siglo a la deriva."
-    ]
+      "Quiroz, A. — Historia de la corrupción en el Perú, cap. 2 (saqueo patriota, préstamos turbios).",
+      "Tudor, W. — Despacho al secretario de Estado John Quincy Adams, mayo 1824.",
+      "Marichal, C. — Una historia de las crisis de la deuda en América Latina, 1820-1990.",
+      "Bonilla, H. — Un siglo a la deriva."
+    ],
+    parallel: {
+      headline: "Bonos soberanos peruanos y la dependencia financiera reciclada",
+      period: "2014 — 2024",
+      body: [
+        "La 'innovación hispanoamericana' de usar la deuda pública para cubrir déficits originados en mala administración —y, en algunos casos, en corrupción directa— sigue operando. En 2014 el Perú emitió bonos soberanos en yenes y euros con condiciones que la Contraloría cuestionó parcialmente. En 2020-2022, en plena pandemia, se emitieron 7,000 millones de dólares en bonos al ritmo de la urgencia, con prima sobre los rendimientos de mercado y sin la deliberación legislativa habitual. Algunos de esos fondos terminaron en programas como Reactiva Perú, donde la Contraloría identificó —entre 2020 y 2024— créditos otorgados a empresas vinculadas a parientes de funcionarios, empresas de papel y entidades con antecedentes de incumplimiento tributario.",
+        "La diferencia con los empréstitos de Kinder no es de mecánica sino de eficiencia. En 1825 el Perú perdía 50% del valor nominal en comisiones e intereses adelantados. En 2024 las pérdidas se trasladaron a la fase de ejecución: contratos directos, ampliaciones de presupuesto, sobrecostos. La deuda externa peruana pasó de 56,000 millones de dólares en 2019 a más de 85,000 millones en 2024. El servicio de esa deuda consume porcentajes crecientes del presupuesto público —el mismo trade-off que documentó Quiroz para 1826, solo que con la firma de Moody's en lugar de la del procurador general de Londres."
+      ],
+      sources: [
+        "Ministerio de Economía y Finanzas — Estadísticas de deuda pública 2014-2024.",
+        "Contraloría General de la República — Informes Reactiva Perú I y II.",
+        "OjoPúblico, Ojo Biónico — Series sobre créditos Reactiva (2020-2023)."
+      ]
+    }
   },
   {
     id: "consignatarios-1849",
     year: 1849,
-    title: "Los consignatarios del guano",
+    title: "Consignatarios del guano y la Consolidación de la deuda",
     era: "Era del Guano",
     type: "Contratos públicos",
     summary: [
-      "El Estado peruano, dueño del guano de las islas, lo entregaba a particulares —los consignatarios— para que lo vendieran en Europa a cambio de una comisión. La selección de consignatarios fue, desde el inicio, una operación política.",
-      "Casas comerciales como Gibbs y, después, la Casa Dreyfus, capturaron contratos sucesivos. La riqueza guanera financió palacios privados antes que infraestructura pública."
+      "Entre 1842 y 1869 el Estado peruano era dueño de las islas guaneras pero no las explotaba: contrataba consignatarios —casas comerciales que vendían el guano en Europa y EE.UU. a cambio de una comisión. Antony Gibbs & Sons dominó los contratos británicos durante dos décadas; la Compañía Nacional (Pardo, Canevaro, Barreda, Elías) capturó el contrato de 1862 sin licitación.",
+      "Pero el escándalo financiero más grave del período fue otro: la Consolidación de la deuda interna (1850-1854) bajo Echenique. El monto reconocido por el Estado pasó de 5 a 24 millones de pesos en doce meses, gracias a expedientes fraudulentos tramitados por la familia y ministros del presidente. El 16% fue directamente a funcionarios venales, el 30% a comisionistas y el 50% se 'lavó' convirtiéndolo en deuda externa nueva."
     ],
     inline: { kind: "photo", label: "Islas de Chincha · 1860", caption: "Extracción de guano, fotografía estereoscópica" },
     media: [
@@ -222,21 +244,44 @@ window.CORRUPCION_DATA = [
       { kind: "portrait", label: "Domingo Elías",         caption: "Consignatario y candidato presidencial" }
     ],
     extended: [
-      "[PLACEHOLDER] Cómo nació el sistema: por qué el Estado, en lugar de explotar directamente las islas, prefirió contratar 'agentes de venta' en Europa. La respuesta corta: el Estado no tenía capacidad técnica ni financiera. La larga: los agentes ya estaban sentados en los ministerios.",
-      "[PLACEHOLDER] Ciclo del dinero: comisión nominal del 5-7%, comisión real cercana al 15% una vez descontados 'gastos accesorios' jamás auditados. Los consignatarios cobraban antes de vender, financiando con esos adelantos sus propios negocios.",
-      "[PLACEHOLDER] Impacto político: surgimiento de la 'plutocracia' limeña, candidaturas presidenciales financiadas por consignatarios (Elías, Pezet), y el vínculo opaco entre Hacienda y banca privada."
+      "El sistema de consignaciones nació de una limitación real: el Estado peruano de 1842 no tenía capacidad técnica ni red comercial para vender guano directamente en Liverpool o Hamburgo. La solución fue contratar agentes que adelantaban dinero al fisco con cargo a ventas futuras, cobrando una comisión nominal del 5-7% que en la práctica se elevaba al 15% una vez descontados los 'gastos accesorios' jamás auditados. Los consignatarios eran simultáneamente acreedores, agentes y operadores políticos: Gibbs y Murrieta operaban como bancos extraoficiales del Estado peruano, y los consignatarios nacionales (Pardo, Canevaro, Barreda, Elías) se convertían en candidatos presidenciales o en sus financistas. El cónsul J. Randolph Clay observó en 1851 que Echenique había 'gastado personalmente mucho más en ganar la elección de lo que podía ganar como presidente'; los consignatarios cubrieron el déficit y cobraron después.",
+      "La Consolidación de la deuda interna es el escándalo central del período. La ley de marzo de 1850 abrió un proceso para reconocer deudas históricas del Estado: expropiaciones de la guerra de independencia, préstamos forzosos, salarios impagos, créditos coloniales. Tenía dos defectos fatales: no establecía normas claras para validar deudas insuficientemente sustentadas y permitía endosar libremente los vales emitidos. El resultado, documentado por Quiroz y por la Junta de Examen Fiscal de 1856-1857: la deuda interna reconocida pasó de 5 millones de pesos en 1851 a 24 millones en 1852. Los expedientes más escandalosos —el de Ignacia Novoa, aprobado por 948,500 pesos con la intervención del ministro Torrico; la 'donación' de 1 millón a herederos de Bolívar; el reclamo del conde de Montemar tramitado por el fiscal Paz Soldán— quedaron documentados pero no sancionados.",
+      "La 'Conversión' de 1853, ejecutada por Mendiburu desde Londres con Murrieta, Uribarren y Montané, convirtió aproximadamente el 46% de la deuda interna fraudulenta en deuda externa nueva. Como definió Quiroz: 'estas maniobras de conversión se diseñaron para lavar instrumentos financieros manchados por su origen corrupto'. Es la matriz histórica del lavado de dinero peruano. Cuando Castilla y Elías depusieron a Echenique en 1855, intentaron una reforma anticorrupción real (Junta de Examen Fiscal, ley del 29 de diciembre de 1856 que suspendía vales fraudulentos). La presión de diplomáticos y acreedores extranjeros —ingleses y franceses respaldando la 'tabla rasa'— forzó la marcha atrás. La ley del 11 de marzo de 1857 restituyó los acuerdos. El asesinato del cónsul británico Sulivan en agosto del mismo año cerró el episodio. Los reformadores perdieron; los especuladores cobraron. Y al año siguiente, el ministro Ortiz de Zevallos recibió de la Société Générale Maritime un soborno de 50,000 pesos por un contrato de guano —y luego confesó que había repartido otros 70,000 entre congresistas— sin consecuencia procesal."
     ],
     facts: [
-      { label: "Ingresos del guano",     value: "≈ 750 millones de pesos (1845-1879)" },
-      { label: "Comisión nominal",       value: "5 – 7%" },
-      { label: "Comisión efectiva",      value: "≈ 15%" },
-      { label: "Casas dominantes",       value: "Gibbs (1849-69), Dreyfus (1869-76)" }
+      { label: "Ingresos guaneros 1845-79", value: "≈ 750 millones de pesos" },
+      { label: "Deuda interna 'consolidada'", value: "5 millones (1851) → 24 millones (1852)" },
+      { label: "Destino de los vales",      value: "16% a funcionarios; 30% a comisionistas; 50% convertido a deuda externa" },
+      { label: "Casas dominantes",          value: "Gibbs (1842-69), Dreyfus (1869-76)" }
     ],
-    actors: ["Anthony Gibbs & Sons", "Domingo Elías", "Manuel Pardo", "Casa Dreyfus & Hnos."],
+    actors: [
+      "José Rufino Echenique (presidente, 1851-1855)",
+      "Juan Crisóstomo Torrico (ministro de Guerra, operador de la Consolidación)",
+      "Manuel de Mendiburu (negociador de la Conversión en Londres)",
+      "Domingo Elías (reformador-eje del cap. 2 de Quiroz, denunciante de Echenique)",
+      "Ramón Castilla (forzado a la 'tabla rasa' de 1857)",
+      "Antony Gibbs & Sons, Murrieta, Uribarren, Montané (consignatarios coludidos)"
+    ],
     sources: [
-      "[PLACEHOLDER] Hunt, S. — Guano y la Era de la Prosperidad Falaz.",
-      "[PLACEHOLDER] Mathew, W. M. — The House of Gibbs and the Peruvian Guano Monopoly."
-    ]
+      "Quiroz, A. — Historia de la corrupción en el Perú, cap. 2 (Consolidación, Conversión, manumisión).",
+      "Junta de Examen Fiscal — Informes (Lima, 1856-1857).",
+      "Comisión Especial de Crédito Público — Informe (1856).",
+      "Mathew, W. M. — The House of Gibbs and the Peruvian Guano Monopoly.",
+      "Hunt, S. — Guano y la Era de la Prosperidad Falaz."
+    ],
+    parallel: {
+      headline: "Reactiva Perú, Petroperú y la 'consolidación' contemporánea",
+      period: "2020 — 2024",
+      body: [
+        "La Consolidación funcionaba reconociendo —con criterios laxos y por urgencia— deudas que un sistema riguroso habría descartado. El programa Reactiva Perú (2020-2021), de respuesta a la pandemia, otorgó garantías estatales por unos 60,000 millones de soles a empresas para que pudieran acceder a créditos bancarios. La Contraloría detectó miles de créditos otorgados a empresas vinculadas a parientes de funcionarios, empresas inactivas, deudoras tributarias y entidades en proceso de quiebra. Cuando los créditos no se pagaron, la garantía estatal —la 'consolidación' moderna— pagó.",
+        "El segundo paralelo es el rescate de Petroperú entre 2022 y 2024. La empresa estatal de petróleo perdió más de 1,500 millones de dólares en los proyectos de la Refinería de Talara (sobrecostos), el Lote 192 y la operación corriente. Sucesivos gobiernos —Castillo, Boluarte— autorizaron rescates con fondos públicos sin que las auditorías independientes pudieran avanzar al ritmo de las decisiones. Como en el guano: el Estado entrega adelantos para cubrir un agujero, los operadores capturan la mecánica del adelanto, y los costos se trasladan a la siguiente generación contable. Quiroz lo llamó 'la costosa innovación hispanoamericana'. Sigue funcionando."
+      ],
+      sources: [
+        "Contraloría General de la República — Informes Reactiva Perú (2020-2024).",
+        "OjoPúblico — Investigaciones sobre Reactiva (2020-2023).",
+        "Petroperú — Estados financieros 2018-2024; auditorías de Procuraduría Especializada."
+      ]
+    }
   },
   {
     id: "dreyfus-1869",
@@ -245,39 +290,62 @@ window.CORRUPCION_DATA = [
     era: "Era del Guano",
     type: "Contratos públicos",
     summary: [
-      "El gobierno de José Balta firmó con la casa francesa Dreyfus & Hnos. un contrato para la venta exclusiva de dos millones de toneladas de guano. El acuerdo se negoció sin licitación pública y enfureció a los consignatarios nacionales.",
-      "Aunque trajo liquidez inmediata, comprometió ingresos futuros y abrió un litigio internacional que duró décadas. Es el primer gran contrato 'país-empresa' del Perú republicano."
+      "En enero de 1869, cuatro días después de que José Balta autorizara al Congreso una licitación 'abierta', el flamante ministro de Hacienda Nicolás de Piérola —veinticinco años, recomendado por el expresidente Echenique— ya había contactado a la casa parisina Dreyfus Frères et Cie. La licitación se realizó con tres propuestas más sobre la mesa, pero Dreyfus ya estaba adelantando dinero al gobierno antes de su presentación formal.",
+      "El contrato del 5 de julio incluyó un acuerdo secreto: cambiar el agente financiero peruano en Londres por Henry Schroder & Co., banco elegido por Dreyfus. Y un reparto previo de acciones por 60 millones de francos a peruanos estratégicos para asegurar la ratificación: Juan Martín Echenique (100,000 francos), Francisco de Rivero (500,000), Luis Benjamin Cisneros (190,000), Bogardus, Fernando Casos. Cuando la Corte Suprema declaró el contrato inconstitucional en noviembre, el Ejecutivo simplemente la desautorizó."
     ],
     media: [
       { kind: "portrait", label: "Auguste Dreyfus",   caption: "Casa Dreyfus & Hnos., París" },
       { kind: "document", label: "Contrato · 1869",   caption: "Foja primera del contrato Dreyfus" }
     ],
     extended: [
-      "[PLACEHOLDER] Anatomía de la negociación: cómo Nicolás de Piérola, ministro de Hacienda, viajó a París con instrucciones acotadas y volvió con un contrato que comprometía dos décadas de ingresos del Estado.",
-      "[PLACEHOLDER] Los consignatarios nacionales —desplazados— iniciaron juicio y obtuvieron sentencia favorable de la Corte Suprema. Balta ignoró la sentencia. Primer choque documentado entre poderes en la historia republicana.",
-      "[PLACEHOLDER] Legado: el contrato financió ferrocarriles que el país no pudo amortizar, lo que aceleró el endeudamiento de 1870-1876 y el default que precedió a la Guerra del Pacífico."
+      "Piérola era pariente distante y aliado político de Echenique, hijo del ministro de Hacienda del corrupto gobierno de 1852-53. Fue una designación que el propio Echenique recomendó. La idea original del empréstito vino del abogado Fernando Palacios, pero el Ejecutivo le añadió dos elementos: contactar a Dreyfus antes de la licitación —desde diciembre de 1868— y enviar a Juan Martín Echenique a París con instrucciones precisas de firmar lo que su padre y Piérola ya habían pre-acordado. El contrato comprometió 2 millones de toneladas de guano, adelantos mensuales de 700,000 soles al gobierno y la cobertura del servicio del empréstito de 1865.",
+      "El reparto de acciones documentado por Quiroz revela el método. Dreyfus repartió 60 millones de francos en participaciones antes de la firma: Société Générale (22.5M), Leiden Premsel (22.5M), Dreyfus (15M). Y luego subdistribuyó a peruanos clave para defender la ratificación: Andrés Álvarez Calderón (600,000 francos), el diplomático Francisco de Rivero (500,000), el cónsul peruano en El Havre Luis Benjamin Cisneros (190,000), el viejo consolidado Nicanor González (156,750), el parlamentario Fernando Casos (95,000), el coronel Joaquín Torrico —hermano del notorio Juan Crisóstomo— (47,500), Bogardus (4,750) y el mismo negociador oficial Juan Martín Echenique (100,000). En la batalla legal, la Corte Suprema falló en octubre-noviembre de 1869 que el contrato era inconstitucional. El Banco del Perú ofreció igualar la oferta; el Ejecutivo decretó que sus billetes no serían aceptados en oficinas estatales y arrestó a su gerente Emilio de Althaus. Una comisión parlamentaria votó 8-6 que el contrato era ilegal. Piérola siguió. La Cámara de Diputados terminó aprobándolo 63 contra 33 en noviembre de 1870, después de soborno documentado a parlamentarios.",
+      "Las consecuencias son la médula del cap. 3 de Quiroz. Los empréstitos externos negociados por Dreyfus en París —12 millones de libras en 1870, 36.8 millones en 1871— inflaron la deuda hasta niveles que el Perú no podía servir. La 'avalancha de obras públicas' que financiaron —ferrocarriles de Meiggs, muelle del Callao a la Société Générale, Palacio de la Exposición— resultó deficitaria desde el primer día. En enero de 1879 la Peruvian Guano Company —que reemplazó a Dreyfus tras el contrato de 1876— dejó de pagar el servicio de la deuda externa. Tres meses después estallaba la Guerra del Pacífico, con el Perú sin reservas, sin crédito y con buena parte de su flota aún en astilleros impagos. El Contrato Dreyfus es el ejemplo arquetípico del cap. 3 'El sinuoso camino al desastre'."
     ],
     facts: [
       { label: "Volumen comprometido", value: "2,000,000 toneladas de guano" },
-      { label: "Adelanto inmediato",   value: "73 millones de soles" },
-      { label: "Sin licitación",       value: "Adjudicación directa" },
-      { label: "Litigio",              value: "Tenedores nacionales vs. Estado, 1869-1880" }
+      { label: "Adelanto mensual",     value: "700,000 soles (total 2.4 millones)" },
+      { label: "Acciones repartidas",  value: "60 millones de francos antes de firmar" },
+      { label: "Voto final Diputados", value: "63 a favor, 33 en contra (nov. 1870)" }
     ],
-    actors: ["Auguste Dreyfus", "José Balta", "Nicolás de Piérola", "Consignatarios nacionales"],
+    actors: [
+      "Auguste Dreyfus (Dreyfus Frères et Cie., París)",
+      "José Balta (presidente, 1868-1872)",
+      "Nicolás de Piérola (ministro de Hacienda, 25 años)",
+      "José Rufino Echenique (mentor, ex-presidente rehabilitado)",
+      "Juan Martín Echenique (negociador oficial, beneficiario directo)",
+      "Henry Schroder & Co. (nuevo agente financiero en Londres, elegido por Dreyfus)",
+      "Manuel Pardo y consignatarios nacionales desplazados"
+    ],
     sources: [
-      "[PLACEHOLDER] Basadre, J. — Historia de la República, vol. VI.",
-      "[PLACEHOLDER] Vizcarra, C. — The Peruvian Guano Trade."
-    ]
+      "Quiroz, A. — Historia de la corrupción en el Perú, cap. 3 (El infame Contrato Dreyfus).",
+      "Dreyfus Frères et Cie. — Contrato del 5 de julio de 1869 y acuerdo complementario secreto.",
+      "Corte Suprema del Perú — Sentencia de inconstitucionalidad, oct.-nov. 1869.",
+      "Basadre, J. — Historia de la República del Perú, vol. VI."
+    ],
+    parallel: {
+      headline: "Odebrecht-Interoceánica: el reparto previo de la adjudicación",
+      period: "2005 — 2024",
+      body: [
+        "El Contrato Dreyfus tenía dos rasgos: la decisión estaba tomada antes del proceso formal y el adjudicatario repartía previamente participaciones entre los actores políticos que defenderían la firma. Ambos rasgos se documentaron en el caso Odebrecht peruano (Lava Jato) cuando los ejecutivos de la constructora brasileña confesaron a partir de 2016 ante la fiscalía. La adjudicación de los tramos 2 y 3 de la Carretera Interoceánica Sur en 2005 fue 'pre-pactada' con el círculo del presidente Alejandro Toledo, según las declaraciones de Jorge Barata y la confirmación documental de pagos al operador Josef Maiman.",
+        "Los nombres del reparto cambiaron pero la mecánica no: comisiones a operadores políticos (entre 3% y 5% del valor del contrato), bonos directos a campañas (Humala-Heredia, PPK indirectamente vía Westfield Capital), pagos por modificaciones contractuales post-adjudicación. Cuatro expresidentes han sido investigados por este caso: Toledo (extraditado, condenado en 2024 a 20 años); García (suicidio en 2019 antes de detención preventiva); Humala (juicio en curso 2024); Kuczynski (proceso abierto). En el Contrato Dreyfus el Estado peruano perdió la diferencia entre lo que valía el guano en mercado abierto y lo que cobró por la consignación monopólica. En Lava Jato perdió la diferencia entre el costo real de las obras y los sobrecostos pagados —solo en la Interoceánica, alrededor de 700 millones de dólares. Como en 1869, la Corte Suprema no fue obstáculo: los jueces se sumaron al esquema, salvo excepciones."
+      ],
+      sources: [
+        "Procuraduría Ad Hoc del caso Lava Jato — Acuerdos de colaboración con Odebrecht (2016-2019).",
+        "Sentencia contra Alejandro Toledo (Sala Penal Nacional, octubre 2024, 20 años).",
+        "IDL-Reporteros — Archivo Lava Jato 2017-2024."
+      ]
+    }
   },
   {
     id: "crisis-guano-1875",
     year: 1875,
-    title: "La quiebra de los ferrocarriles",
+    title: "Meiggs, los cuadernos verdes y la quiebra",
     era: "Era del Guano",
     type: "Captura del Estado",
     summary: [
-      "Con el guano comprometido, el Estado siguió contratando ferrocarriles —Meiggs, principalmente— que costaban el doble de su valor real. Los sobrecostos se pagaban con bonos respaldados por guano que ya no existía.",
-      "La bancarrota de 1876 fue, en términos modernos, una captura del Estado: contratistas, banqueros y políticos cobrando por obras que el país no podía sostener. La Guerra del Pacífico encontró a un Perú quebrado."
+      "El contratista estadounidense Henry Meiggs llevaba sus sobornos en dos cuadernos —uno verde, uno rojo— que registraban con detalle a qué autoridad, cuánto y cuándo. Su método, confiado a un representante de los acreedores británicos, era 'permitir que las autoridades más altas se vendieran y fijaran su propio precio', y luego añadir el monto al costo total de la obra contratada.",
+      "Entre 1868 y 1871 obtuvo siete líneas ferroviarias por 700 millas y 120 millones de soles. Los sobornos sumaron, según los cálculos de Quiroz, más de 11 millones de soles: entre el 8% y el 10% del costo total. Los bonos con que el Estado pagó las obras se vendieron en Europa con descuento creciente hasta el default de 1876."
     ],
     inline: { kind: "photo", label: "Ferrocarril Central · 1872", caption: "Inauguración del FC Lima–La Oroya" },
     media: [
@@ -285,21 +353,44 @@ window.CORRUPCION_DATA = [
       { kind: "poster",   label: "Bonos · 1875",   caption: "Emisión de bonos respaldados por guano" }
     ],
     extended: [
-      "[PLACEHOLDER] La 'fiebre del ferrocarril': 9 líneas contratadas entre 1869 y 1875, con sobrecostos promedio del 90% sobre presupuestos comparables en otros países. Meiggs cobraba antes de poner el primer riel.",
-      "[PLACEHOLDER] Mecánica del sobreprecio: contratos a 'precio cerrado' redactados por el propio contratista, supervisión técnica nula, pagos en bonos que se descontaban en Europa con quita.",
-      "[PLACEHOLDER] Default técnico de 1876, suspensión de obras, ruina de la banca limeña (Banco del Perú, Garantizador). El Perú llega a 1879 sin reservas, sin marina renovada y sin ferrocarriles operativos."
+      "Meiggs llegó al Perú en 1868 con el respaldo de Manuel Polar y Diego Masías (Arequipa), construyó el ferrocarril Arequipa-Mollendo con un arreglo financiero ventajosísimo —pago en efectivo por milla, sin garantía exigida— y desde ahí montó un sistema de captura del proceso de contratación pública. Manuel Argumaniz Muñoz, empresario marginado que postuló infructuosamente al contrato del ferrocarril Jauja-Lima, escribió en sus memorias inéditas que Meiggs ganaba 'derramando el oro hasta a los porteros del Ministerio'. Argumaniz registró también la visita de una señora limeña 'con conexiones' que le propuso pagar para que aprobaran su oferta: 'esa era una costumbre muy arraigada y nada se podía lograr sin recurrir a ello'.",
+      "El método industrializado de Meiggs combinaba cuatro tácticas. Contratos a precio cerrado redactados por el propio contratista. Supervisión técnica designada por el propio contratista. Pago en bonos del gobierno al 6% que se descontaban en Europa con quita. Y sobornos registrados con precisión gerencial. El caso del ferrocarril Chimbote-Huaraz documenta la escala: el contrato propuesto original era de 21 millones de soles entre Valdeavellano, Derteano (socio 'silencioso' de Dreyfus) y diez accionistas más. Meiggs absorbió el contrato comprando partes (hasta 600,000 soles cada una) y pagando sobornos a parientes de autoridades clave; el costo final aprobado subió a 24 millones. La inauguración del FC Arequipa-Mollendo en 1871 reunió a mil invitados llevados en tres barcos de guerra y un vapor. El banquete del primer riel del FC Lima-La Oroya (1 de enero de 1870) costó 47,500 soles solo en gastos de hospitalidad para 800 invitados.",
+      "El sistema operaba con la complicidad de la banca limeña, que recibía depósitos de Meiggs y de Dreyfus mientras prestaba al Estado los recursos que necesitaba para pagarles. Cuando la Peruvian Guano Company —que reemplazó a Dreyfus en 1876— suspendió pagos por primera vez ese año y definitivamente en enero de 1879, el sistema colapsó. La banca limeña (Banco del Perú, Banco Garantizador, Banco de la Providencia) quedó tomada por créditos incobrables al Estado. Los costos de la corrupción en la década de 1870 alcanzaron, según Quiroz (cuadro A.3), 108 millones de soles totales —el promedio anual más alto del siglo XIX— y un 4.6% del PBI estimado. Cuando estalló la Guerra del Pacífico en 1879, el Perú llegó al conflicto sin reservas, con sus ferrocarriles inconclusos, sin marina renovada (los monitores Manco Cápac y Atahualpa eran de 1864) y con un sistema bancario al borde del colapso. La derrota militar fue consecuencia, no causa, del fracaso financiero."
     ],
     facts: [
-      { label: "Ferrocarriles contratados", value: "9 líneas (1869-1875)" },
-      { label: "Sobrecosto promedio",       value: "≈ 90%" },
-      { label: "Deuda externa al colapso",  value: "£37 millones" },
-      { label: "Default",                   value: "1876" }
+      { label: "Ferrocarriles contratados", value: "7 líneas, 700 millas (1868-1871)" },
+      { label: "Costo total",               value: "120 millones de soles" },
+      { label: "Sobornos documentados",     value: "+11 millones de soles (8-10% del costo)" },
+      { label: "% del PBI en corrupción 1870-79", value: "≈ 4.6% (record del siglo XIX)" }
     ],
-    actors: ["Henry Meiggs", "Banca limeña", "Casa Dreyfus", "Congreso peruano"],
+    actors: [
+      "Henry Meiggs (contratista, los 'cuadernos verdes')",
+      "José Balta (presidente, 1868-1872, asesinado)",
+      "Manuel Polar y Diego Masías (arequipeños, primer contrato)",
+      "Auguste Dreyfus (cofinancista del sistema)",
+      "Dionisio Derteano (socio 'silencioso' de Dreyfus, Chimbote-Huaraz)",
+      "Hermanos Gutiérrez (golpistas, asesinos de Balta, linchados por Lima)",
+      "Manuel Argumaniz Muñoz (empresario marginado, testigo)"
+    ],
     sources: [
-      "[PLACEHOLDER] Stewart, W. — Henry Meiggs, Yankee Pizarro.",
-      "[PLACEHOLDER] Quiroz, A. — Historia de la corrupción, cap. V."
-    ]
+      "Quiroz, A. — Historia de la corrupción en el Perú, cap. 3 (Avalancha de obras públicas).",
+      "Argumaniz, M. — Memorias (manuscrito inédito).",
+      "Stewart, W. — Henry Meiggs, Yankee Pizarro.",
+      "Basadre, J. — Historia de la República del Perú, vol. VI."
+    ],
+    parallel: {
+      headline: "Línea 2, Gasoducto Sur, Refinería Talara: los Meiggs de hoy",
+      period: "2010 — 2024",
+      body: [
+        "El método Meiggs —contrato a precio cerrado redactado por el contratista, supervisión capturada, pago anticipado, sobornos del 8-10% al costo final— reaparece en los grandes proyectos de infraestructura de las últimas dos décadas. La Línea 2 del Metro de Lima, adjudicada en 2014 al consorcio liderado por Odebrecht, lleva diez años en construcción con presupuesto inicial de 5,346 millones de dólares y costos finales proyectados sobre 8,000 millones. El Gasoducto Sur Peruano, adjudicado en 2014 al mismo Odebrecht con Enagás, fue caducado en 2017 después de que la fiscalía documentara sobornos al gobierno de Humala, pero el Estado quedó comprometido por arbitrajes y la planta de Quillabamba quedó como obra muerta.",
+        "La Refinería de Talara es el caso más cercano al método Meiggs en proporción. El proyecto original (2008) tenía un costo estimado de 1,500 millones de dólares. La adjudicación a Técnicas Reunidas y subcontratistas, las ampliaciones de alcance, los ajustes por modificación de diseño y los costos financieros de los préstamos llevaron el costo total a más de 6,500 millones para 2023. Los sobrecostos —diferencias entre presupuesto inicial y costo final— se aceptaron por la misma vía que Quiroz documenta en 1875: contratos cuyo precio podía revisarse al alza durante la ejecución, supervisión técnica del propio contratista o de empresas vinculadas, y bonos colocados en el extranjero para financiar la diferencia. El Perú llegó a 2024 con Petroperú al borde del default, exactamente como llegó a 1879 con la Peruvian Guano Company en suspensión de pagos."
+      ],
+      sources: [
+        "Procuraduría Anticorrupción — Casos Odebrecht, Línea 2 del Metro y Gasoducto Sur (2017-2024).",
+        "Contraloría General de la República — Auditoría Refinería de Talara (2018, 2021, 2023).",
+        "Petroperú — Estados financieros 2018-2024."
+      ]
+    }
   },
   {
     id: "grace-1889",
