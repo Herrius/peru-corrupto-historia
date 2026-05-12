@@ -70,6 +70,61 @@ window.CORRUPCION_DATA = [
     }
   },
   {
+    id: "castelldosrius-1707",
+    year: 1707,
+    title: "Castelldosrius y los 100 millones en plata francesa",
+    era: "Virreinato",
+    type: "Captura del Estado",
+    summary: [
+      "Manuel de Oms de Santapau, marqués de Castelldosrius, llegó a Lima en 1707 como el primer virrey nombrado por la nueva dinastía borbónica. Había sido embajador de Felipe V en la corte de Luis XIV; había perdido sus propiedades en Barcelona cuando la ciudad cayó bajo el control austriaco; llegó al Perú endeudado, con un séquito inusualmente grande de parientes y dependientes franceses, y con un programa claro: recuperar fortuna.",
+      "En tres años montó la operación de contrabando francés más grande del Pacífico sur del siglo XVIII. Su asesor Antonio Marí Ginovés cobraba el 25% de cada introducción ilegal —tres millones de pesos solo en tres barcos. El fiscal del Consejo de Indias en Madrid calculó que en diez años los franceses habían desviado cerca de cien millones de pesos en plata peruana a través del esquema de Castelldosrius y sus socios."
+    ],
+    media: [
+      { kind: "portrait", label: "Castelldosrius", caption: "Manuel de Oms, virrey 1707-1710" },
+      { kind: "document", label: "Cargos del fiscal", caption: "Acusación del Consejo de Indias, 1709" }
+    ],
+    extended: [
+      "El nombramiento de Castelldosrius (1702) fue una recompensa política de Felipe V por su lealtad borbónica como embajador en Versalles. Pero el virrey no pudo embarcarse al Perú sino hasta 1706, debido a la guerra naval entre las flotas francesa y británica en el Atlántico. Los cuatro años de espera lo agravaron financieramente: había perdido propiedades en Barcelona cuando la ciudad cayó bajo control austriaco, vivía endeudado en Madrid y solicitó licencia de viaje para un séquito inusualmente grande —familia, parientes lejanos, criados y dependientes franceses— con el que pensaba establecer una corte propia en Lima.",
+      "Su llegada en 1707 coincidió con la apertura del Pacífico sur al comercio francés autorizado por Luis XIV para abastecer al virreinato durante la Guerra de Sucesión española. La autorización oficial cubría volúmenes acotados. El esquema real, montado con Antonio Marí Ginovés como cobrador, Ramón de Tamaris (sobrino del virrey) como administrador y socios peninsulares de alto rango (Francisco de Lartiga, Bernardo de Solís Bango, Pedro Pérez de Hircio, Alonso Panizo), permitió que tres barcos franceses desembarcaran ilegalmente mercaderías por aproximadamente tres millones de pesos solo en el primer año documentado. El 25% iba al virrey vía Marí. Otros cobros incluían nombramientos de corregidores interinos a cambio de comisiones, contratos con la facción vasca del Consulado (Phelipe Betancur reemplazó al corregidor titular Francisco Espinosa de los Monteros), y derechos sobre flujos de plata piña hacia barcos franceses.",
+      "La denuncia llegó por una vía inusual. La facción del Consulado opuesta al esquema —liderada por Espinosa de los Monteros y un grupo de comerciantes vascos— remitió a Madrid memoriales detallados con nombres, fechas y montos. El fiscal del Consejo de Indias respondió con un cálculo que pasaría a la historia: cien millones de pesos en plata peruana desviados hacia Francia en diez años. El palacio virreinal, escribió, había sido convertido en 'burdel'. Castelldosrius fue separado del cargo en 1709 —sanción casi sin precedentes para un virrey— y falleció en Lima en 1710 mientras esperaba el resultado de su apelación. Su residencia tardía de 1717 no sancionó a sus herederos. El sucesor, Diego Ladrón de Guevara (1710-1716), exobispo de Quito, continuó el sistema con un asesor distinto pero la misma red. La red de contrabando francés sobrevivió a su virrey fundador en casi tres décadas adicionales antes de que Castelfuerte (1724-1736) lograra contenerla parcialmente."
+    ],
+    facts: [
+      { label: "Plata desviada (estimado fiscal)", value: "≈ 100 millones de pesos en 10 años" },
+      { label: "Comisión del virrey",              value: "25% del valor del contrabando francés" },
+      { label: "Llegada / separación",             value: "1707 — 1709 (2 años en el cargo)" },
+      { label: "Sanción a herederos",              value: "Ninguna (residencia tardía de 1717)" }
+    ],
+    actors: [
+      "Manuel de Oms, marqués de Castelldosrius (virrey)",
+      "Antonio Marí Ginovés (asesor, cobrador del 25%)",
+      "Ramón de Tamaris (sobrino del virrey, administrador)",
+      "Socios peninsulares: Lartiga, Solís Bango, Pérez de Hircio, Panizo",
+      "Phelipe Betancur (corregidor interino impuesto por el esquema)",
+      "Francisco Espinosa de los Monteros (denunciante, facción vasca del Consulado)",
+      "Fiscal del Consejo de Indias (autor del cálculo de 100 millones)"
+    ],
+    sources: [
+      "Quiroz, A. — Historia de la corrupción en el Perú, cap. 1 (Plata y contrabando).",
+      "Moreno Cebrián, A. y Sala i Vila, N. — El 'premio' de ser virrey, pp. 45, 110-111, 269-270.",
+      "Malamud, C. — Cádiz y Saint Malo en el comercio colonial peruano.",
+      "Archivo General de Indias, Gobierno, Lima, leg. 482 (Fiscal Ríos, 1710)."
+    ],
+    parallel: {
+      headline: "Lobby extranjero en sectores estratégicos: COSCO, Sinohydro, Repsol",
+      period: "2019 — 2024",
+      body: [
+        "Castelldosrius operó como puerta de entrada de un Estado extranjero (Francia) al mercado más rentable del virreinato. La operación tenía tres componentes: respaldo diplomático superior, captura del aparato administrativo local, y un cobro fijo del 25% sobre la operación. El modelo se replica hoy con dirección de flujo invertida —ya no es un Estado europeo decadente sino las grandes potencias en ascenso— pero con la misma arquitectura. La concesión del megapuerto de Chancay a COSCO Shipping (China) en 2019 incluyó cláusulas de exclusividad que en 2024 el Indecopi declaró anticompetitivas; el gobierno respondió con decreto de urgencia para 'corregir' a favor del concesionario.",
+        "La Hidrovía Amazónica (Sinohydro, 2017), la nueva refinería de Talara (Técnicas Reunidas / España, 2014-2023 con sobrecostos por 5,000 millones de dólares), los lotes petroleros adjudicados a CNPC y otras chinas en 2020-2024, los contratos de fertilizantes con proveedores rusos a través de intermediarios opacos en 2022 —cada uno tiene un patrón análogo al de Castelldosrius. La potencia extranjera respalda a su empresa; el aparato peruano facilita la concesión; un intermediario local cobra una comisión que oscila entre el 3% y el 15% según el sector; las denuncias quedan en revisión por años. La diferencia con 1707 es que ya no hay un Consejo de Indias en Madrid dispuesto a separar al virrey de su cargo. Hay procuradurías y contralorías locales con recursos limitados y una sucesión rápida de gobiernos."
+      ],
+      sources: [
+        "OEFA, Indecopi, Autoridad Portuaria Nacional — Expedientes sobre Chancay (2022-2024).",
+        "Defensoría del Pueblo — Hidrovía Amazónica (2018, actualizado 2022).",
+        "Contraloría General — Auditoría Refinería de Talara (2018, 2021, 2023)."
+      ]
+    }
+  },
+
+  {
     id: "visitas-1700",
     year: 1700,
     title: "Visitas inefectivas y la captura de la justicia colonial",
@@ -124,6 +179,59 @@ window.CORRUPCION_DATA = [
   {
     id: "alcabalas-1765",
     year: 1765,
+    title: "Las alcabalas, los asentistas y el malestar prerebelión",
+    era: "Virreinato",
+    type: "Fraude fiscal",
+    summary: [
+      "Las reformas borbónicas elevaron la alcabala —impuesto al comercio interno— del 4% al 6% para financiar el reformado aparato imperial. El cobro se subastaba a particulares llamados asentistas, que pagaban un monto fijo al fisco y se quedaban con el excedente. En la práctica, la tasa efectiva subía al 12-14% una vez añadidos los sobornos al corregidor, los regalos al juez de residencia y las comisiones a la red local del asentista.",
+      "El sistema generó dos consecuencias: enriqueció a un puñado de apellidos (Salas, Mendoza, Ureta) que controlaron los asientos durante décadas, y produjo la presión social que estalló en 1780 con la rebelión de Túpac Amaru II. La modernización fiscal borbónica creó, en el camino, su propio antídoto popular."
+    ],
+    inline: { kind: "photo", label: "Aduana · Quito 1765", caption: "Protesta de los Estancos, grabado popular" },
+    media: [
+      { kind: "document", label: "Asiento de alcabala", caption: "Subasta de cobro, archivo virreinal" }
+    ],
+    extended: [
+      "El reformismo borbónico necesitaba dinero y lo necesitaba rápido. La España de Carlos III enfrentaba en simultáneo la Guerra de los Siete Años (1756-1763), la reconstrucción naval de Cádiz y la modernización del aparato colonial. La solución más expeditiva para los virreinatos americanos fue elevar y mejorar la recaudación tributaria existente. La alcabala —impuesto medieval castellano al comercio interno— pasó del 4% al 6% y su cobro se rediseñó. En lugar de oficiales reales asalariados, la Corona subastaba el derecho a recaudar durante un período fijo. El postor más alto —el asentista— pagaba el monto subastado por adelantado y se quedaba con lo que recaudara por encima de ese monto durante su gestión.",
+      "El sistema funcionaba mediante una arquitectura concéntrica de captura. El asentista ganaba la subasta con conexiones políticas más que con capital propio; financiaba el adelanto con préstamos del Consulado de Comercio de Lima; subarrendaba el cobro en sus distritos a operadores locales; y estos, a su vez, cobraban tasas efectivas muy superiores a la nominal del 6% —según los testimonios contemporáneos, entre el 12% y el 14% sobre el valor real de la transacción comercial. La diferencia entre la tasa nominal y la efectiva era el margen del asentista. Los grandes apellidos del comercio limeño —Salas, Mendoza, Ureta, Aliaga— rotaron en los asientos durante el siglo XVIII manteniendo el sistema en una sola red familiar extendida.",
+      "El malestar acumulado por décadas de tasa efectiva creciente se expresó en una secuencia de revueltas que culminó en la rebelión de Túpac Amaru II en 1780. Los motines de Quito (1765), Arequipa (1780) y La Paz (1780-1781) tuvieron entre sus causas inmediatas el aumento de los aforos y la introducción de la aduana interior. La reforma borbónica fue eficaz en términos de recaudación: la Caja Real de Lima triplicó sus ingresos entre 1750 y 1790. Pero el costo institucional —captura del sistema por una elite mercantil cerrada, malestar popular acumulado, deslegitimación del aparato fiscal— fue exactamente lo que detonó la mayor rebelión indígena de los tres siglos coloniales. La 'tercerización tributaria' colonial sentó un patrón que reaparecería con nombres distintos en los siguientes dos siglos."
+    ],
+    facts: [
+      { label: "Tasa nominal",          value: "6% (post-reforma)" },
+      { label: "Tasa efectiva en operación", value: "12 — 14%" },
+      { label: "Asientos por año en el virreinato", value: "≈ 24 contratos" },
+      { label: "Detonante directo",     value: "Rebelión de Túpac Amaru II (1780)" }
+    ],
+    actors: [
+      "Asentistas (apellidos rotativos: Salas, Mendoza, Ureta, Aliaga)",
+      "Oficiales reales de Hacienda (recaudación delegada)",
+      "Consulado de Lima (financista de los adelantos)",
+      "Cabildos provinciales (resistencia local)",
+      "José Antonio de Areche (visitador, intento de reforma 1777-1782)"
+    ],
+    sources: [
+      "Quiroz, A. — Historia de la corrupción en el Perú, cap. 1 (reformas borbónicas).",
+      "O'Phelan Godoy, S. — Un siglo de rebeliones anticoloniales.",
+      "Klein, H. — The American Finances of the Spanish Empire.",
+      "TePaske, J. y Klein, H. — The Royal Treasuries of the Spanish Empire."
+    ],
+    parallel: {
+      headline: "Outsourcing tributario: amnistías, fraccionamientos y la 'Sunat para amigos'",
+      period: "2020 — 2024",
+      body: [
+        "El asentista borbónico cobraba al ciudadano con tasa inflada y entregaba al Estado una porción menor. La versión moderna del esquema funciona al revés: el Estado, mediante amnistías y fraccionamientos especiales, perdona o difiere deudas tributarias a grandes contribuyentes a cambio de pagos menores y plazos largos. La Ley 32007 (octubre 2024) sobre extinción de deudas tributarias menores y los sucesivos Decretos Legislativos 1487 (2020) y 1565 (2023) —fraccionamientos especiales— transfirieron al fisco entre 6,000 y 9,000 millones de soles en deudas que un sistema riguroso habría cobrado completas.",
+        "El segundo paralelo es el control administrativo de la propia Sunat. Entre 2020 y 2024, sucesivos superintendentes han sido cuestionados por uso político del sistema tributario: investigaciones aceleradas a opositores del gobierno de turno, archivos lentos a aliados, y una rotación de jefaturas regionales que la Defensoría del Pueblo calificó como 'preocupante' en su informe anual de 2023. Como en 1765, la captura del aparato recaudatorio no necesita que el funcionario robe directamente. Basta con que decida —caso por caso— a quién se le cobra rápido, a quién se le perdona, a quién se le difiere. La diferencia entre lo recaudable y lo efectivamente recaudado es el margen capturado, ayer por el asentista y hoy por la red política que controla la administración tributaria."
+      ],
+      sources: [
+        "Sunat — Memorias institucionales 2020-2024 y notas de prensa sobre fraccionamientos.",
+        "Defensoría del Pueblo — Informe anual sobre administración pública 2023.",
+        "OjoPúblico — Series sobre amnistías tributarias y captura política de Sunat (2022-2024)."
+      ]
+    }
+  },
+
+  {
+    id: "amat-huancavelica-1764",
+    year: 1764,
     title: "Amat, Huancavelica y el soborno tasado",
     era: "Virreinato",
     type: "Cargos vendibles",
@@ -133,35 +241,36 @@ window.CORRUPCION_DATA = [
     ],
     inline: { kind: "photo", label: "Huancavelica · siglo XVIII", caption: "Mina de Santa Bárbara, grabado de época" },
     media: [
-      { kind: "document", label: "Asiento de alcabala", caption: "Subasta de cobro, archivo virreinal" },
-      { kind: "portrait", label: "Virrey Amat y Junyent", caption: "Manuel Amat, virrey 1761-1776" }
+      { kind: "portrait", label: "Virrey Amat y Junyent", caption: "Manuel Amat, virrey 1761-1776" },
+      { kind: "document", label: "Discurso · 1749", caption: "Discurso y reflexiones políticas, manuscrito" }
     ],
     extended: [
-      "Las reformas borbónicas (1700-1790) intentaron racionalizar el aparato administrativo virreinal y elevar la recaudación. Se elevó la alcabala del 4% al 6%, se reorganizaron las cajas reales, se instituyó el sistema de intendencias (1784) y se abolieron progresivamente las ventas hereditarias de oficios. Pero el aparato cobraba en práctica el doble: una tasa nominal —la que aparecía en los registros— y una efectiva, mucho mayor, que incluía sobornos al asentista, regalos al corregidor, comisiones al juez de residencia y el 'premio' tradicional del virrey.",
-      "El caso de Huancavelica documenta la mecánica con detalle inusual. El gobernador interino que precedió a Ulloa, Pablo de la Vega y Barcena (1755-1758), había ganado más de 30,000 pesos al año por medios ilícitos —cifra extraordinaria considerando que el salario legal de un oidor de Lima era de 4,000 a 5,000 pesos al año, el de un oficial real de 400 pesos al año, y el de un trabajador minero libre de 200 pesos al año. Ulloa rechazó los regalos acostumbrados —barras de plata por el día del santo del virrey, juegos de cartas en su morada como derecho de cobijo— y se negó a entregar el soborno tasado de 10,000 pesos al virrey Amat. El conflicto se elevó al juicio de residencia. Amat, asesorado por el legalmente flexible José Perfecto de Salas, declaró que el reformador era él mismo culpable de los abusos que denunciaba.",
-      "Ulloa fue removido en julio de 1764 y enviado a Luisiana. Su fiador, Juan de Alasta, fue encarcelado por venganza y enloqueció en prisión. El cargo de gobernador volvió a la órbita del virrey con el nombramiento de Carlos Beranger, dependiente de Amat. La mina siguió declinando hasta su cierre en 1812; el mercurio se importó desde España. Quiroz subraya la lección: las reformas borbónicas funcionaron donde no chocaron con redes patrimoniales arraigadas, y fracasaron donde sí. La tasa real de la corrupción colonial entre 1750 y 1770 osciló entre el 59% y el 77% del gasto público —medida que solo bajaría brevemente en el ciclo Escobedo-Taboada (1780-1796), antes de regresar a niveles altos con Pezuela en 1816-1821."
+      "Las reformas borbónicas (1700-1790) intentaron racionalizar el aparato administrativo virreinal y elevar la recaudación. Pero el aparato cobraba en la práctica el doble: una tasa nominal —la que aparecía en los registros— y una efectiva, mucho mayor, que incluía sobornos al asentista, regalos al corregidor, comisiones al juez de residencia y el 'premio' tradicional del virrey. Antonio de Ulloa, oficial de marina y científico ilustrado que ya había viajado con Jorge Juan por América entre 1736 y 1744 redactando informes confidenciales para Madrid, fue enviado en 1758 como gobernador a Huancavelica con instrucciones de reformar la administración de la mina de mercurio que abastecía el proceso de refinación de la plata.",
+      "El caso documenta la mecánica con detalle inusual. El gobernador interino que precedió a Ulloa, Pablo de la Vega y Barcena (1755-1758), había ganado más de 30,000 pesos al año por medios ilícitos —cifra extraordinaria considerando que el salario legal de un oidor de Lima era de 4,000 a 5,000 pesos al año, el de un oficial real de 400 pesos al año, y el de un trabajador minero libre de 200 pesos al año. Ulloa rechazó los regalos acostumbrados —barras de plata por el día del santo del virrey, juegos de cartas en su morada como derecho de cobijo— y se negó a entregar el soborno tasado de 10,000 pesos al virrey Amat. El conflicto se elevó al juicio de residencia. Amat, asesorado por el legalmente flexible José Perfecto de Salas, declaró que el reformador era él mismo culpable de los abusos que denunciaba.",
+      "Ulloa fue removido en julio de 1764 y enviado a Luisiana. Su fiador, Juan de Alasta, fue encarcelado por venganza y enloqueció en prisión. El cargo de gobernador volvió a la órbita del virrey con el nombramiento de Carlos Beranger, dependiente de Amat. La mina siguió declinando hasta su cierre en 1812; el mercurio se importó desde España. Quiroz subraya la lección: las reformas borbónicas funcionaron donde no chocaron con redes patrimoniales arraigadas, y fracasaron donde sí. La tasa real de la corrupción colonial entre 1750 y 1770 osciló entre el 59% y el 77% del gasto público —medida que solo bajaría brevemente en el ciclo Escobedo-Gil de Taboada (1780-1796), antes de regresar a niveles altos con Pezuela en 1816-1821. El 'Discurso' confidencial que Ulloa y Jorge Juan habían escrito en 1748-49 no se publicó hasta 1826, ya con el Perú independiente, bajo el título sensacionalista de 'Noticias secretas de América'."
     ],
     facts: [
       { label: "Soborno tasado del cargo", value: "10,000 pesos anuales (gobernador → virrey)" },
       { label: "Salario legal del oidor",  value: "4,000 — 5,000 pesos al año" },
-      { label: "Tasa nominal alcabala",    value: "6% (post-reforma borbónica)" },
-      { label: "Tasa efectiva con sobornos", value: "12 — 14% en operación" }
+      { label: "Beneficio ilegal del antecesor", value: "+30,000 pesos al año (Vega y Barcena)" },
+      { label: "Destitución de Ulloa",     value: "Julio de 1764, reasignado a Luisiana" }
     ],
     actors: [
       "Antonio de Ulloa (gobernador-reformador, 1758-1764)",
       "Manuel Amat y Junyent (virrey, 1761-1776)",
       "José Perfecto de Salas (asesor legal del virrey)",
       "Pablo de la Vega y Barcena (gobernador interino corrupto)",
-      "José de Gálvez y Jorge Escobedo (arquitectos de la reforma borbónica)"
+      "Jorge Juan (coautor del Discurso, ya en Madrid)",
+      "José de Gálvez y Jorge Escobedo (arquitectos posteriores de la reforma borbónica)"
     ],
     sources: [
       "Quiroz, A. — Historia de la corrupción en el Perú, cap. 1 (Huancavelica, círculos de patronazgo virreinales).",
+      "Juan, J. y Ulloa, A. — Discurso y reflexiones políticas (1748-49) / Noticias secretas de América (Londres, 1826).",
       "Ulloa, A. — Relación de gobierno de Huancavelica (1763, manuscrito).",
-      "Ulloa, A. — Informes a Carlos III (Cádiz, 1771).",
       "Moreno Cebrián, A. y Sala i Vila, N. — El 'premio' de ser virrey."
     ],
     parallel: {
-      headline: "El 'diezmo' a los gobernadores regionales y los Cofres de la Gestión",
+      headline: "El 'diezmo' a los gobernadores regionales (Áncash, Lambayeque, Cusco)",
       period: "2014 — 2024",
       body: [
         "El sistema borbónico tasaba informalmente el cargo: el gobernador entregaba 10,000 pesos al virrey, el corregidor entregaba 'regalos' al gobernador, el cacique pagaba a su corregidor. Cada eslabón cobraba a su subordinado y entregaba a su superior. El esquema reaparece con nombres modernos en los casos de César Álvarez (Áncash, 2014, condenado por organización criminal y cobro de cupos a empresas de obra pública), Edwin Oviedo (Lambayeque, 'Los Wachiturros'), y más recientemente en las investigaciones a los gobernadores regionales de Cusco y Cajamarca por porcentajes fijos sobre contratos.",
