@@ -720,12 +720,12 @@ window.CORRUPCION_DATA = [
   {
     id: "lavajato-2018",
     year: 2018,
-    title: "Lava Jato Perú",
+    title: "Lava Jato Perú: cinco presidentes, una caja",
     era: "Post-Fujimori",
     type: "Sobornos políticos",
     summary: [
-      "Las confesiones de Odebrecht revelaron pagos por al menos US$ 29 millones a funcionarios peruanos entre 2005 y 2014, a cambio de adjudicaciones como la Interoceánica Sur, la Línea 1 del Metro y la Costa Verde del Callao.",
-      "El caso implicó a cuatro expresidentes —Toledo, García, Humala y PPK— y a la candidata Keiko Fujimori. Es la mayor operación judicial anticorrupción de la historia peruana."
+      "Cuando el Departamento de Estado y la Policía Federal de Brasil destaparon en marzo de 2014 el 'Caso Lava Jato' contra Odebrecht y otras constructoras, no anticiparon que el eslabón más documentado del esquema sería el peruano. Los ejecutivos brasileños, en su acuerdo de colaboración firmado en 2016, confesaron pagos por al menos 29 millones de dólares a funcionarios peruanos entre 2005 y 2014.",
+      "El alcance es histórico: cinco presidentes implicados (Toledo, García, Humala, Kuczynski, y la candidata Keiko Fujimori), cuatro de ellos con orden de prisión preventiva o efectivamente detenidos en algún momento del proceso. Alan García se suicidó en abril de 2019 cuando los fiscales llegaron a detenerlo. Alejandro Toledo fue condenado en octubre de 2024 a veinte años de cárcel."
     ],
     inline: { kind: "photo", label: "Interoceánica Sur", caption: "Tramo 2 de la Interoceánica, 2010" },
     media: [
@@ -733,51 +733,96 @@ window.CORRUPCION_DATA = [
       { kind: "portrait", label: "M. Odebrecht",      caption: "Marcelo Odebrecht ante la PGR brasileña" }
     ],
     extended: [
-      "[PLACEHOLDER] La operación 'Lava Jato' brasileña y su rama peruana: la Caja 2 de Odebrecht, las cuentas en Antigua y Barbados, los testaferros y operadores como Jorge Barata.",
-      "[PLACEHOLDER] Obras emblemáticas: Interoceánica Sur (sobrecosto US$ 700M), Línea 1 del Metro de Lima, Olmos, Costa Verde Callao. Patrón común: licitaciones con bases hechas a medida y comisiones del 3-5% en cada contrato.",
-      "[PLACEHOLDER] El estado actual: condenas firmes (Toledo, Humala parcial), suicidio de Alan García (2019), procesos pendientes contra K. Fujimori y PPK. La pregunta abierta: si el modelo de la 'Caja 2' fue excepción o estándar de la industria."
+      "El sistema de la 'Caja 2' de Odebrecht era una división operativa formal de la empresa, dirigida desde 2006 por la 'División de Operaciones Estructuradas' bajo Marcelo Odebrecht. Manejaba una caja paralela alimentada por sobreprecios en contratos públicos —típicamente entre el 3% y el 5% del valor adjudicado— que se utilizaba para pagar sobornos a funcionarios y comisiones a operadores políticos. Los pagos se enviaban a cuentas en Antigua, Barbados, Andorra y Suiza, controladas por testaferros como Josef Maiman, Adolfo Toledo Manrique (hermano del expresidente) y Jorge Barata, el jefe local de Odebrecht en Lima durante una década.",
+      "Los proyectos peruanos cuestionados son emblemáticos. Carretera Interoceánica Sur tramos 2 y 3 (2005, adjudicación pre-pactada con el círculo Toledo, sobrecosto final de aproximadamente 700 millones de dólares). Línea 1 del Metro de Lima (2009, continuada bajo García). Olmos (2010, fase agrícola). Costa Verde del Callao (2013). Gasoducto Sur Peruano (2014, adjudicado bajo Humala, finalmente caducado en 2017 sin que el gas llegara nunca al sur). Línea 2 del Metro de Lima (2014, adjudicada bajo Humala, en construcción al 2024 con costos finales sobre los 8,000 millones de dólares cuando el presupuesto inicial era de 5,346). En cada caso, el patrón documentado es similar al que Quiroz describió para el Contrato Dreyfus de 1869: la decisión está tomada antes del proceso formal, el adjudicatario reparte previamente participaciones a los actores políticos que defenderán la firma, y los sobrecostos posteriores absorben tanto las comisiones como los errores de cálculo.",
+      "Los desenlaces, a 2024, son irregulares. Alejandro Toledo: extraditado de Estados Unidos en 2023, condenado a 20 años en octubre de 2024 por el caso Interoceánica. Alan García: se suicidó el 17 de abril de 2019 antes de que la policía pudiera detenerlo en su domicilio. Ollanta Humala: en juicio oral con su esposa Nadine Heredia (refugiada en Brasil), sentencia pendiente. Pedro Pablo Kuczynski: con prisión preventiva domiciliaria. Keiko Fujimori: en juicio oral con 30 años solicitados por la fiscalía, sentencia pendiente. Pero el patrón institucional revelado es más significativo que las sentencias individuales. Como observó Quiroz al cerrar su libro: 'la persistencia histórica de la corrupción sistémica ha estado íntimamente ligada a una tradición institucional y política, centrada en un Poder Ejecutivo patrimonial, que minaba los pesos y contrapesos necesarios'. Lava Jato no es la excepción que confirma la regla. Es la regla documentada en formato judicial moderno."
     ],
     facts: [
-      { label: "Sobornos confesados",   value: "US$ 29 millones (Perú)" },
-      { label: "Período",               value: "2005 — 2014" },
-      { label: "Expresidentes",         value: "4 implicados (Toledo, García, Humala, PPK)" },
-      { label: "Obra emblemática",      value: "Interoceánica Sur — sobrecosto ≈ US$ 700M" }
+      { label: "Sobornos confesados",   value: "USD 29 millones (Perú, 2005-2014)" },
+      { label: "Expresidentes implicados", value: "5 (Toledo, García, Humala, PPK, Castillo no Lava Jato pero relacionado)" },
+      { label: "Sobrecosto Interoceánica", value: "≈ USD 700 millones" },
+      { label: "Condena Toledo (2024)", value: "20 años de prisión" }
     ],
-    actors: ["Odebrecht", "Jorge Barata", "A. Toledo", "A. García", "O. Humala", "PPK", "K. Fujimori"],
+    actors: [
+      "Marcelo Odebrecht (CEO, Operaciones Estructuradas)",
+      "Jorge Barata (jefe local en Perú, colaborador eficaz)",
+      "Alejandro Toledo (presidente 2001-2006, condenado)",
+      "Alan García (presidente 2006-2011, suicidio 2019)",
+      "Ollanta Humala y Nadine Heredia (presidencia 2011-2016, juicio en curso)",
+      "Pedro Pablo Kuczynski (presidente 2016-2018)",
+      "Keiko Fujimori (candidata, juicio en curso)"
+    ],
     sources: [
-      "[PLACEHOLDER] IDL-Reporteros — Archivo Lava Jato 2017-2024.",
-      "[PLACEHOLDER] Procuraduría Ad Hoc, expedientes Odebrecht."
-    ]
+      "Acuerdo de Colaboración Odebrecht-Ministerio Público del Perú (2019).",
+      "Procuraduría Ad Hoc del caso Lava Jato — Expedientes 2017-2024.",
+      "Sentencia Toledo (Sala Penal Nacional, octubre 2024).",
+      "IDL-Reporteros, Convoca, OjoPúblico — Archivos Lava Jato 2017-2024."
+    ],
+    parallel: {
+      kicker: "Eco histórico",
+      headline: "Quiroz lo advirtió en 2008: 'la corrupción persistirá a menos que se la contenga sistemáticamente'",
+      period: "1869 — 2024",
+      body: [
+        "Lava Jato no nace en 2014 ni se inventa con Odebrecht. La mecánica del 'pago previo a la adjudicación' fue documentada por Quiroz desde el Contrato Dreyfus de 1869: el reparto anticipado de acciones por 60 millones de francos a peruanos estratégicos (Juan Martín Echenique, Francisco de Rivero, Luis Benjamin Cisneros, Fernando Casos) antes del voto del Congreso. La operación del 'Premio del virrey' en el siglo XVIII reservaba un porcentaje fijo del cargo público para la cúpula. La 'Comisión' a Juan Leguía en los bonos de Seligman (1928) operaba con la misma lógica: el contratista paga por adelantado al político por la decisión que tomará después.",
+        "Quiroz cerró su libro con una advertencia que vale releer a la luz de Lava Jato: 'Para alcanzar un desarrollo global, el Perú y otras sociedades en vías de desarrollo deben contener y minimizar radicalmente las cargas económicas e institucionales causadas por la corrupción sistémica, a través de medios colectivos de origen local. Los efectos dañinos de una corrupción descontrolada jamás deben ser subestimados'. Quiroz murió en 2013. No vio las confesiones de Barata, ni la extradición de Toledo, ni el suicidio de García. Pero su tesis predijo la mecánica con precisión. El sistema corrupto peruano no es accidente, no es excepción, no es 'mala gestión'. Es —desde Toledo virrey hasta Toledo presidente, separados por más de cuatro siglos— el modelo operativo del aparato del Estado cuando no encuentra resistencia institucional."
+      ],
+      sources: [
+        "Quiroz, A. — Historia de la corrupción en el Perú (Johns Hopkins UP, 2008; IEP 2013, 2019).",
+        "Comparación de casos: cap. 3 (Dreyfus), cap. 4 (Leguía), cap. 7 (Fujimori-Montesinos)."
+      ]
+    }
   },
   {
     id: "vacunagate-2021",
     year: 2021,
-    title: "Vacunagate",
+    title: "Vacunagate y el acceso privilegiado de siempre",
     era: "Post-Fujimori",
     type: "Captura del Estado",
     summary: [
-      "En febrero de 2021, mientras el país enfrentaba la pandemia con cero vacunas distribuidas, se reveló que 487 funcionarios, familiares y allegados —incluido el expresidente Martín Vizcarra— habían sido vacunados en secreto con dosis 'de cortesía' enviadas por Sinopharm durante los ensayos clínicos.",
-      "El escándalo destapó cómo el acceso privilegiado opera incluso en una emergencia sanitaria, y reactivó la indignación ciudadana que ya había derrocado a Manuel Merino tres meses antes."
+      "Febrero de 2021. El Perú llevaba once meses de pandemia con más de cuarenta mil muertos registrados y cero vacunas adquiridas oficialmente. La periodista Roxana Romero reveló entonces que 487 funcionarios, familiares y allegados —incluido el expresidente Martín Vizcarra, varios ministros, embajadores, rectores universitarios y sacerdotes— habían sido vacunados en secreto con dosis 'de cortesía' enviadas por Sinopharm entre los ensayos clínicos.",
+      "El escándalo no fue una excepción del sistema: fue el sistema operando con normalidad. Mientras al ciudadano común le tocaba la fila, la cifra de muertos y la incertidumbre, al funcionario le tocaba el acceso por su cargo. La indignación pública que ya había derrocado a Manuel Merino en noviembre de 2020 se profundizó hasta encarnar, cuatro meses después, en el voto que llevó a Pedro Castillo a la presidencia."
     ],
     media: [
       { kind: "document", label: "Lista de 487",      caption: "Padrón filtrado de vacunados irregulares" },
       { kind: "photo",    label: "Plaza San Martín",  caption: "Marchas de noviembre 2020" }
     ],
     extended: [
-      "[PLACEHOLDER] Cronología: enero 2020, llegada de Sinopharm para ensayo clínico; octubre 2020, dosis 'de cortesía' empiezan a circular en el círculo presidencial; febrero 2021, la periodista Roxana Romero filtra el padrón.",
-      "[PLACEHOLDER] Los 487: ministros, congresistas, embajadores, sacerdotes, esposos e hijos. La UPCH y la Cancillería como cuellos de botella administrativos. Vizcarra, ya inhabilitado, aparece en el primer lote.",
-      "[PLACEHOLDER] Consecuencia política: inhabilitación de funcionarios, renuncias del Gabinete, agudización del clima anti-establishment que terminó eligiendo a Pedro Castillo cuatro meses después."
+      "Cronológicamente: en enero de 2020 la farmacéutica china Sinopharm llegó al Perú para realizar ensayos clínicos de la candidata vacuna BBIBP-CorV con la Universidad Peruana Cayetano Heredia (UPCH) como contraparte académica. Hacia octubre de 2020 —cuando el resto del país enfrentaba la segunda ola con sistema de salud colapsado y oxígeno racionado— dosis 'de cortesía' empezaron a circular dentro del círculo presidencial. El expresidente Vizcarra, ya inhabilitado políticamente por el Congreso pero aún influyente, fue vacunado el 2 de octubre. Su esposa Maribel Díaz también. La operación se hizo con discreción administrativa: la Cancillería gestionaba en paralelo las negociaciones con Sinopharm para la compra oficial, lo que situaba a los funcionarios involucrados en un evidente conflicto de interés.",
+      "La lista de los 487 incluyó figuras de los tres poderes del Estado y de varias instituciones formalmente independientes. Ministros en ejercicio: Pilar Mazzetti (Salud), Elizabeth Astete (Relaciones Exteriores). Rectores universitarios: Carlos Cabrera (UPCH), Aída Hamann (San Marcos). Familiares de funcionarios. Sacerdotes de instituciones católicas vinculadas al gobierno. Personal de la Cancillería implicado en las negociaciones. La cifra final de dosis administradas irregularmente bordea las 3,200 de las aproximadamente 12,000 'de cortesía' enviadas por Sinopharm —el resto fueron destinadas oficialmente al ensayo clínico. Pero la cifra técnica importa menos que el patrón sociológico: ante una emergencia sanitaria masiva, el acceso al recurso escaso (la vacuna) se distribuyó según red de pertenencia institucional, no según necesidad clínica ni orden público.",
+      "Las consecuencias jurídicas fueron limitadas. Vizcarra fue inhabilitado políticamente por diez años por el Congreso (abril 2021), sanción que confirmó el Tribunal Constitucional. Las exministras Mazzetti y Astete renunciaron y enfrentan procesos penales aún sin sentencia firme a 2024. La Universidad Cayetano Heredia entró en crisis institucional. Pero el Vacunagate operó como espejo de algo más profundo: el acceso privilegiado a recursos del Estado funciona como sistema, no como excepción. Quiroz, leído desde 2024, había dejado el diagnóstico cuatro siglos antes: 'la corrupción ha asumido múltiples formas, y otras nuevas son inventadas y reinventadas constantemente. Puede decirse así que ella es una de las causas principales del subdesarrollo peruano'. Vacunagate no inventó nada. Solo reformateó el mecanismo a una emergencia sanitaria."
     ],
     facts: [
       { label: "Vacunados irregulares", value: "487 personas identificadas" },
       { label: "Período",               value: "Octubre 2020 — Enero 2021" },
-      { label: "Dosis usadas",          value: "≈ 3,200 (de 12,000 'de cortesía')" },
-      { label: "Sanciones",             value: "Inhabilitaciones políticas; procesos penales en curso" }
+      { label: "Dosis irregulares",     value: "≈ 3,200 de 12,000 'de cortesía'" },
+      { label: "Inhabilitación Vizcarra", value: "10 años (Congreso, abril 2021)" }
     ],
-    actors: ["M. Vizcarra", "Sinopharm", "Universidad Cayetano Heredia", "Cancillería"],
+    actors: [
+      "Martín Vizcarra (expresidente, primer vacunado irregular)",
+      "Pilar Mazzetti (ministra de Salud)",
+      "Elizabeth Astete (ministra de Relaciones Exteriores)",
+      "Universidad Peruana Cayetano Heredia (contraparte del ensayo)",
+      "Sinopharm (laboratorio chino)",
+      "Roxana Romero (periodista que reveló el caso)"
+    ],
     sources: [
-      "[PLACEHOLDER] Romero, R. — Reportajes Vacunagate, El Comercio / Cuarto Poder, feb 2021.",
-      "[PLACEHOLDER] Comisión Vacunagate del Congreso, Informe final, 2022."
-    ]
+      "Romero, R. — Reportajes Vacunagate, El Comercio / Cuarto Poder, febrero 2021.",
+      "Comisión Investigadora del Congreso — Informe final Vacunagate (2022).",
+      "Tribunal Constitucional — Sentencia sobre inhabilitación de Vizcarra (2022).",
+      "Defensoría del Pueblo — Informes sobre acceso desigual a vacunas (2021-2022)."
+    ],
+    parallel: {
+      kicker: "Eco histórico",
+      headline: "El acceso privilegiado como sistema, no como excepción",
+      period: "1581 — 2021",
+      body: [
+        "La 'cortesía' al funcionario no es invención de Sinopharm. Es una de las constantes documentadas más antiguas del sistema peruano. En el siglo XVIII, los corregidores cobraban 'derecho de cobijo' por dejar jugar a las cartas en su casa. En el XIX, los consignatarios del guano financiaban candidaturas presidenciales a cambio de contratos. En el Oncenio de Leguía, las donaciones japonesas a 'niños pobres' terminaban en las cuentas de la familia. Bajo Fujimori, las dosis del SIS 'de cortesía' iban primero al círculo del Servicio de Inteligencia. La estructura es la misma: el funcionario público accede primero al recurso escaso porque su cargo le otorga la prioridad, no porque lo necesite más.",
+        "Quiroz cerró su libro con una observación que se aplica con precisión a Vacunagate: 'el presidencialismo sin controles mediante el gobierno por decreto, la democracia dirigida y los pactos electorales oportunistas, el Perú ha vivido un continuo de incentivos institucionales e informales a las ganancias corruptas'. Lo que el caso muestra es que la corrupción del siglo XXI peruano no necesita necesariamente la firma del contratista en una página oculta del contrato. A veces solo necesita una llamada telefónica, una lista en Excel y la confianza de que el sistema institucional reaccionará tarde. Vacunagate confirmó lo último: el sistema reaccionó, pero las inhabilitaciones llegaron meses después y solo a algunas figuras visibles. El resto del padrón siguió en funciones."
+      ],
+      sources: [
+        "Quiroz, A. — Historia de la corrupción en el Perú (cierre, capítulo final).",
+        "Defensoría del Pueblo — Análisis comparativo sobre privilegios funcionales en emergencias (2021-2022)."
+      ]
+    }
   }
 ];
