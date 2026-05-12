@@ -393,6 +393,62 @@ window.CORRUPCION_DATA = [
     }
   },
   {
+    id: "consolidacion-1851",
+    year: 1853,
+    title: "Consolidación y conversión: el primer lavado republicano",
+    era: "Era del Guano",
+    type: "Fraude fiscal",
+    summary: [
+      "La Consolidación de la deuda interna empezó como reforma necesaria —ordenar los reclamos acumulados desde la independencia— y se convirtió, bajo el gobierno de José Rufino Echenique (1851-1855), en el escándalo financiero mejor documentado de la temprana República. En doce meses, la deuda reconocida por el Estado pasó de 5 a 24 millones de pesos.",
+      "Tres años después, la 'Conversión' de Mendiburu en Londres tomó el 46% de esa deuda interna falsa y la transformó en deuda externa nueva. La operación fue tan exitosa institucionalmente que se convirtió, según Quiroz, en 'la costosa innovación hispanoamericana': usar la deuda pública para lavar instrumentos financieros manchados por origen corrupto."
+    ],
+    inline: { kind: "document", label: "Expediente Novoa", caption: "Vale de consolidación por 948,500 pesos" },
+    media: [
+      { kind: "portrait", label: "José Rufino Echenique", caption: "Presidente del Perú, 1851-1855" },
+      { kind: "portrait", label: "Juan Crisóstomo Torrico", caption: "Ministro de Guerra, operador del esquema" }
+    ],
+    extended: [
+      "La Ley del 16 de marzo de 1850 había abierto un proceso para reconocer las deudas históricas pendientes del Estado peruano: expropiaciones de la guerra de independencia, préstamos forzosos, salarios atrasados de funcionarios, créditos coloniales legítimos. Tenía dos defectos fatales que la Junta de Examen Fiscal documentaría después. Primero, no estableció normas claras para validar deudas insuficientemente sustentadas. Segundo, permitió que los vales emitidos como reconocimiento se endosaran libremente, convirtiéndolos en instrumentos de especulación. Cuando Echenique asumió la presidencia en abril de 1851, el sistema estaba preparado para ser usado como vehículo de redistribución corrupta.",
+      "El expediente Novoa de Arredondo es el caso emblemático. Doña Ignacia Novoa reclamaba al Estado entre 500,000 y 600,000 pesos como valor estimado de una hacienda confiscada con 500 esclavos más el lucro cesante de treinta y dos años. Domingo Elías —el reformador-eje del capítulo 2 de Quiroz— era su agente y esperaba cobrar 200,000 pesos por intermediar. Echenique le comunicó a Elías personalmente que el reclamo no había cumplido con el plazo oficial. Unos días después, el expediente fue aprobado por la extraordinaria suma de 948,500 pesos con la intervención directa del ministro de Guerra Juan Crisóstomo Torrico. Novoa probablemente recibió 180,000 pesos en vales; el resto se repartió entre intermediarios. Esta operación se replicó en docenas de expedientes: 1 millón de pesos a herederos de Bolívar (tramitado por el ministro venezolano Leocadio Guzmán), reclamos del conde de Montemar via el fiscal Paz Soldán, beneficios a Pío Tristán (suegro de Echenique) por 124,000 pesos. La distribución final documentada por Quiroz: 16% directamente a funcionarios venales y secuaces; 30% indirectamente a comisionistas; 50% convertido en deuda externa mediante la Conversión.",
+      "La Conversión —ejecutada por Manuel de Mendiburu desde Londres en 1853 con la casa Murrieta— intercambió vales internos al 6% por bonos externos al 4.5%. Quiroz lo formuló sin ambigüedad: 'estas maniobras de conversión se diseñaron para lavar instrumentos financieros manchados por su origen corrupto durante la consolidación'. La operación benefició a especuladores que habían acumulado vales a bajo precio y los liquidaron al cotizado bono externo. Cuando Castilla y Elías depusieron a Echenique en 1855 tras una guerra civil sangrienta, intentaron revertir el daño con la Junta de Examen Fiscal y la ley del 29 de diciembre de 1856. La presión combinada de diplomáticos británicos y franceses, sumada al asesinato del cónsul inglés Sulivan en agosto de 1857, forzó la marcha atrás. La ley del 11 de marzo de 1857 restauró todos los acuerdos suspendidos. El año siguiente, el ministro Ortiz de Zevallos recibió un soborno de 50,000 pesos de la Société Générale Maritime por un contrato de guano —y luego reveló oficialmente que había repartido otros 70,000 entre congresistas— sin que ello tuviera consecuencia procesal alguna. El patrón quedó instalado: la deuda pública peruana podía ser usada como vehículo para esconder operaciones que un sistema riguroso habría rechazado."
+    ],
+    facts: [
+      { label: "Deuda reconocida 1851 → 1852", value: "5 millones → 24 millones de pesos" },
+      { label: "Expediente Novoa de Arredondo",  value: "948,500 pesos aprobados (intermediada por Torrico)" },
+      { label: "Conversión 1853",                value: "≈ 46% de la deuda interna pasó a externa" },
+      { label: "Reforma anticorrupción frustrada", value: "Ley 11 marzo 1857 ('tabla rasa')" }
+    ],
+    actors: [
+      "José Rufino Echenique (presidente, 1851-1855)",
+      "Juan Crisóstomo Torrico (ministro de Guerra, principal operador)",
+      "Manuel de Mendiburu (negociador de la Conversión en Londres)",
+      "Domingo Elías (denunciante posterior, reformador-eje del cap. 2)",
+      "José Gregorio Paz Soldán (fiscal de la Corte Suprema, tramitador)",
+      "Leocadio Guzmán (ministro venezolano, tramitador de herederos de Bolívar)",
+      "Pío Tristán (suegro del presidente, beneficiario)"
+    ],
+    sources: [
+      "Quiroz, A. — Historia de la corrupción en el Perú, cap. 2 (Consolidación, Conversión, manumisión).",
+      "Junta de Examen Fiscal — Informes (Lima, 1856-1857).",
+      "Comisión Especial de Crédito Público — Informe (1856).",
+      "Márquez, J. A. — La orjia financiera del Perú."
+    ],
+    parallel: {
+      headline: "Reactiva Perú y los créditos con garantía estatal a empresas insolventes",
+      period: "2020 — 2024",
+      body: [
+        "La Consolidación de 1850-54 funcionaba reconociendo —con criterios laxos y bajo presión de urgencia política— deudas que un sistema riguroso habría descartado. El programa Reactiva Perú, lanzado en abril de 2020 como respuesta a la crisis de la pandemia, otorgó garantías estatales por hasta 60,000 millones de soles a empresas que necesitaban liquidez. La Contraloría detectó entre 2020 y 2024 que miles de créditos fueron otorgados a empresas vinculadas a parientes de funcionarios, empresas inactivas o de fachada, deudoras tributarias crónicas y entidades con antecedentes de incumplimiento. Cuando los créditos no se pagaron, la garantía estatal —la 'consolidación moderna'— pagó.",
+        "El segundo paralelo es el rescate continuo de Petroperú entre 2022 y 2024. La empresa estatal acumuló pérdidas superiores a 1,500 millones de dólares por los proyectos de la Refinería de Talara y el Lote 192. Sucesivos gobiernos —Castillo, Boluarte— autorizaron rescates con fondos públicos sin auditorías independientes que avanzaran al ritmo de las decisiones. La mecánica es idéntica a la Conversión de 1853: convertir una deuda problemática en una nueva deuda con respaldo del Estado, con plazos más largos y costos diferidos a la próxima generación contable. Como advirtió Quiroz, la 'innovación hispanoamericana' del lavado de deuda no ha desaparecido. Simplemente cambió de moneda y de jurisdicción."
+      ],
+      sources: [
+        "Contraloría General de la República — Informes Reactiva Perú (2020-2024).",
+        "Petroperú — Estados financieros 2018-2024; auditorías de Procuraduría Especializada.",
+        "OjoPúblico, Convoca — Series sobre Reactiva y Petroperú (2020-2024)."
+      ]
+    }
+  },
+
+  {
     id: "dreyfus-1869",
     year: 1869,
     title: "El Contrato Dreyfus",
@@ -610,10 +666,10 @@ window.CORRUPCION_DATA = [
     }
   },
   {
-    id: "talara-1954",
-    year: 1954,
-    title: "La IPC, la página 11 y el golpe que vino con ella",
-    era: "República Aristocrática",
+    id: "talara-1968",
+    year: 1968,
+    title: "La página 11, el contrabando militar y el golpe de Velasco",
+    era: "Militarismo",
     type: "Sobornos políticos",
     summary: [
       "La International Petroleum Company —subsidiaria canadiense de Standard Oil de New Jersey— operó los yacimientos peruanos de La Brea y Pariñas durante medio siglo pagando regalías que oscilaban en torno al 2% del valor de producción, mientras Venezuela y México cobraban cerca del 50%. El Acta de Talara firmada en 1954 bajo Odría 'regularizó' la situación a favor de la empresa.",
@@ -717,6 +773,62 @@ window.CORRUPCION_DATA = [
       ]
     }
   },
+  {
+    id: "primer-garcia-1988",
+    year: 1988,
+    title: "BCCI, Mirage y Mantilla: el primer aprismo en Hacienda",
+    era: "Transición democrática",
+    type: "Sobornos políticos",
+    summary: [
+      "Alan García asumió la presidencia en julio de 1985 con 36 años, el respaldo entusiasta de un APRA que llegaba al Ejecutivo por primera vez en su historia y un mandato declarado de 'salvar al Perú'. Cinco años después, dejaba el cargo con inflación acumulada superior al millón por ciento, bonos externos en default, una guerra interna fuera de control y una agenda de investigaciones contra él que demoraría tres décadas en cerrarse.",
+      "Los expedientes documentaron tres ejes: el caso BCCI (sobornos de 3 millones de dólares por depósitos de reservas del BCR en Panamá), los aviones Mirage 2000 con el traficante Abdul-Rahman El-Assir, y el sistema de financiamiento partidario operado por Agustín Mantilla, ministro del Interior, con seis millones de dólares en cuentas en las Islas Vírgenes y un proveedor israelí de armas."
+    ],
+    inline: { kind: "photo", label: "Lima · 1989", caption: "Marcha contra la inflación, plaza San Martín" },
+    media: [
+      { kind: "portrait", label: "Alan García",     caption: "Mensaje a la nación, 1987" },
+      { kind: "portrait", label: "A. Mantilla",     caption: "Ministro del Interior, 1987-1990" }
+    ],
+    extended: [
+      "El gobierno aprista de 1985-1990 combinó una política económica heterodoxa —límite del 10% de las exportaciones para el pago de deuda externa, controles de cambio múltiples, subsidios cruzados, monopolio estatal de las compras de moneda— con un sistema de favores a un grupo limitado de empresarios conocidos como 'los doce apóstoles'. La política funcionó dos años: el PIB creció 9.5% en 1986 y 6.9% en 1987. Después colapsó. La inflación pasó del 60% anual a más del 7,000% para 1990. Pero antes del colapso, el sistema produjo casos de corrupción de alto vuelo que tardarían décadas en investigarse.",
+      "El caso BCCI fue el más documentado internacionalmente. El Bank of Credit and Commerce International, banco con sede en Pakistán y operaciones en Panamá, recibió depósitos por 250 millones de dólares de reservas del Banco Central de Reserva del Perú entre 1985 y 1986. Cuando el BCCI fue cerrado simultáneamente en catorce países en julio de 1991 por lavado y fraude, el fiscal de Manhattan Robert Morgenthau investigó las operaciones peruanas. El 1 de agosto de 1991 reportó que el presidente del BCR Leonel Figueroa y el gerente Héctor Neyra habían recibido sobornos por tres millones de dólares en dos cuentas offshore por arreglar el depósito panameño. Morgenthau sostuvo que García conocía y aprobó las transacciones. El caso fue desestimado por la primera corte penal peruana en 1991 —los jueces habían sido nombrados durante el propio gobierno de García o tenían vínculos sólidos con el APRA—. El autogolpe de Fujimori del 5 de abril de 1992 selló las apelaciones pendientes.",
+      "El caso Mirage tuvo trayectoria paralela. La fiscalía documentó reuniones de García con el traficante de armas Abderraman El-Assir y la compra a Francia de catorce aviones Mirage 2000 que el Perú nunca llegó a operar; el sobrecosto vs. el precio de reventa estimado fue de 300 millones de dólares. El caso del tren eléctrico de Lima sumó siete millones de dólares en una cuenta del Barclays Bank de Gran Caimán perteneciente a Alfredo Zanatti, según testimonio del fiscal italiano Vittorio Paraggio en 1993. El caso Mantilla, finalmente, mostró el aparato de financiamiento partidario. Agustín Mantilla, ministro del Interior entre 1987 y 1990, fue captado en video en marzo de 2000 recibiendo 30,000 dólares de Vladimiro Montesinos para financiar la campaña aprista debilitada. Dos compañías incorporadas en las Islas Vírgenes a nombre de Mantilla y su hermano movieron más de seis millones de dólares en la sucursal Miami del Union Bank de Suiza, depositados originalmente por el israelí Discount Bank en 1990 —el banco preferido del traficante de armas Zvi Sudit. García negó toda vinculación con Mantilla, Zanatti, Figueroa y Neyra; escribió en el exilio una autodefensa titulada 'El mundo de Maquiavelo'. Los casos peruanos contra él se desestimaron eventualmente por prescripción y por una resolución favorable de la CIDH. Cuando García volvió a la presidencia en 2006-2011, los expedientes ya estaban en el archivo. Los nuevos —Petroaudios, Caso Construir, Lava Jato— empezaban a abrirse."
+    ],
+    facts: [
+      { label: "Sobornos BCCI",         value: "USD 3 millones (Figueroa-Neyra) sobre depósito de 250 millones" },
+      { label: "Sobreprecio Mirage",    value: "≈ USD 300 millones (estimación fiscal)" },
+      { label: "Tren eléctrico Lima",   value: "USD 7 millones a cuenta Barclays Gran Caimán" },
+      { label: "Cuentas Mantilla / Sudit", value: "USD 6 millones en Islas Vírgenes (UBS Miami)" }
+    ],
+    actors: [
+      "Alan García (presidente, 1985-1990)",
+      "Agustín Mantilla (ministro del Interior, 1987-1990)",
+      "Leonel Figueroa y Héctor Neyra (BCR, sobornados por BCCI)",
+      "Abderraman El-Assir (traficante de armas, caso Mirage)",
+      "Alfredo Zanatti (amigo de García, cuenta Gran Caimán)",
+      "Robert Morgenthau (fiscal de Manhattan, denuncia BCCI 1991)",
+      "Fernando Olivera (presidente de la Comisión Olivera, 1990-1991)"
+    ],
+    sources: [
+      "Quiroz, A. — Historia de la corrupción en el Perú, cap. 6 (Los medios de Alan García).",
+      "Comisión Olivera del Congreso — Informe sobre Mirage y BCCI (1991).",
+      "Paraggio, V. — Declaración como fiscal italiano sobre Tralima (Lima, noviembre 1993).",
+      "Morgenthau, R. — Audiencias del caso BCCI en el Senado de EE.UU. (1991-1992)."
+    ],
+    parallel: {
+      headline: "Lava Jato confirma a García: la Caja 2 de Odebrecht y los pagos de campaña",
+      period: "2017 — 2024",
+      body: [
+        "Cuando los ejecutivos de Odebrecht confesaron en 2016-2017 los pagos a funcionarios peruanos entre 2005 y 2014, los nombres de la familia García volvieron al primer plano. Jorge Barata declaró pagos a la campaña presidencial de García en 2006 a través de Luis Nava (su jefe de gabinete). El Ministerio Público abrió en 2017 una investigación por presunto lavado de activos. En abril de 2019, cuando la policía llegó a su domicilio en Miraflores para detenerlo en cumplimiento de orden judicial, García se disparó. La autopsia confirmó suicidio.",
+        "Los casos del primer García (1985-1990) y los casos del segundo (2006-2011) están separados por una década pero comparten arquitectura. Tres elementos persistentes: financiamiento partidario opaco (BCCI / Odebrecht), comisiones sobre compras militares o de infraestructura (Mirage / Interoceánica), y operadores intermedios que centralizan los pagos (Mantilla / Nava). La diferencia técnica es que la documentación de Lava Jato fue producida por el propio sistema brasileño bajo acuerdo formal, mientras que la del primer García vino fragmentariamente desde fuentes estadounidenses, italianas y suizas. El sistema sobrevivió tres décadas; el político no. Y eso, exactamente, es lo que Quiroz subrayó en el cierre de su libro: 'la persistencia histórica de la corrupción sistémica ha estado íntimamente ligada a una tradición institucional y política, centrada en un Poder Ejecutivo patrimonial, que minaba los pesos y contrapesos necesarios'."
+      ],
+      sources: [
+        "Procuraduría Ad Hoc del caso Lava Jato — Declaraciones de Jorge Barata (2017-2019).",
+        "Sentencia y resoluciones sobre el caso Nava-García (2019-2024).",
+        "Convoca, IDL-Reporteros — Series sobre Lava Jato Perú 2017-2024."
+      ]
+    }
+  },
+
   {
     id: "autogolpe-1992",
     year: 1992,
@@ -826,6 +938,60 @@ window.CORRUPCION_DATA = [
       ]
     }
   },
+  {
+    id: "petroaudios-2008",
+    year: 2008,
+    title: "Petroaudios: el segundo García y la primera fuga",
+    era: "Post-Fujimori",
+    type: "Sobornos políticos",
+    summary: [
+      "El 5 de octubre de 2008, el programa Cuarto Poder transmitió grabaciones de un operador político —Rómulo León Alegría, ex-aprista cercano al presidente Alan García— negociando porcentajes sobre concesiones petroleras con un ejecutivo de la empresa noruega Discover Petroleum. Los audios incluían frases de antología sobre la mecánica del cobro y nombres específicos del entorno presidencial.",
+      "El gabinete completo del primer ministro Jorge del Castillo renunció dos días después. La fiscalía abrió investigación. Los implicados se fragmentaron por embajadas, demoras judiciales y prescripción. Quince años después, ninguna sentencia firme. Es la versión 2008 de la mecánica que ya operaba en 1869: la concesión de un recurso estratégico vendida antes del proceso formal."
+    ],
+    media: [
+      { kind: "video",    label: "Cuarto Poder · 5 oct 2008", caption: "Emisión de los petroaudios" },
+      { kind: "portrait", label: "Rómulo León Alegría",       caption: "Operador aprista, ex-ministro de Pesquería" }
+    ],
+    extended: [
+      "El esquema documentado por los petroaudios involucraba cinco lotes petroleros costa afuera que Perú-Petro adjudicaría en 2008 a Discover Petroleum, empresa noruega que había llegado al Perú dos años antes con una capacidad técnica acreditada limitada pero con contactos políticos sólidos. Las grabaciones —obtenidas por el contraalmirante (r) Manuel Núñez por motivos de pugna interna en el aparato de Hidrocarburos y entregadas a la prensa— capturaron a Rómulo León Alegría (ex-ministro de Pesquería de García, operador histórico del partido) negociando con el ejecutivo Alberto Quimper porcentajes sobre las concesiones. León hablaba de pagos a 'amigos del Presidente', mencionaba a 'Albertito' (Quimper, presidente de Perú-Petro) y a otros funcionarios.",
+      "El gobierno reaccionó en dos fases. Primero, el primer ministro Jorge del Castillo presentó la renuncia de todo el gabinete el 9 de octubre. García aceptó. Yehude Simon asumió la jefatura de un nuevo gabinete. Segundo, la fiscalía abrió investigaciones y se anularon las adjudicaciones a Discover Petroleum. Rómulo León fue detenido en preventiva; Quimper fue cesado de Perú-Petro y luego detenido. La defensa intentó —y consiguió— retrasar el proceso con incidentes procesales sucesivos. Para 2015, León estaba en libertad. Quimper también. El caso siguió en juicio por años hasta que la fiscalía solicitó penas en 2024 que aún no habían producido sentencia firme.",
+      "La conexión con Alan García nunca se formalizó judicialmente, pero la cercanía política y familiar de Rómulo León al presidente era pública. Más adelante, durante las investigaciones de Lava Jato (2017-2019), surgieron evidencias de pagos paralelos al entorno presidencial por otros canales (Odebrecht, OAS), sumando una capa adicional al caso. Cuando García se suicidó en abril de 2019 al llegar la policía a detenerlo por la línea de investigación de Lava Jato, el caso petroaudios quedó como antesala formal del colapso posterior. Quiroz lo había anticipado en el epílogo de la edición de 2019 de su libro: 'Hacia el final del gobierno de García, la Contraloría había detectado más de 10,000 casos de funcionarios implicados en presuntas irregularidades administrativas, entre enero de 2009 y julio de 2011, aunque su procesamiento se ha visto limitado por escasos recursos a disposición de la Fiscalía de la Nación'. La línea de continuidad entre el primer y el segundo gobierno de García —entre los expedientes BCCI/Mirage de 1991 y los petroaudios de 2008— no es accidental. Es el mismo sistema operando en dos décadas distintas."
+    ],
+    facts: [
+      { label: "Fecha de la emisión",        value: "5 de octubre de 2008 (Cuarto Poder)" },
+      { label: "Concesiones canceladas",     value: "5 lotes petroleros costa afuera" },
+      { label: "Renuncia del gabinete completo", value: "9 de octubre de 2008 (Del Castillo)" },
+      { label: "Estado al 2024",             value: "Sin sentencia firme; algunas prescripciones" }
+    ],
+    actors: [
+      "Alan García (presidente, 2006-2011)",
+      "Jorge del Castillo (primer ministro, renunciante)",
+      "Rómulo León Alegría (operador aprista, ex-ministro)",
+      "Alberto Quimper (presidente de Perú-Petro)",
+      "Discover Petroleum (empresa noruega)",
+      "Contraalmirante (r) Manuel Núñez (fuente original de las grabaciones)"
+    ],
+    sources: [
+      "Quiroz, A. — Historia de la corrupción en el Perú, epílogo (Incertidumbres de la anticorrupción).",
+      "Cuarto Poder, América TV — Emisión del 5 de octubre de 2008.",
+      "Procuraduría Especializada Anticorrupción — Carpetas fiscales Petroaudios (2008-2024).",
+      "Contraloría General de la República — Informes 2009-2011."
+    ],
+    parallel: {
+      headline: "Petroperú, Lote 192 y los nuevos petroaudios del 2024",
+      period: "2022 — 2024",
+      body: [
+        "El mecanismo de adjudicación con conversaciones previas vuelve a aparecer en la gestión actual de los recursos petroleros peruanos. Las negociaciones del Lote 192 (Loreto) con CNPC y otras operadoras desde 2020, los contratos de la nueva refinería de Talara con Técnicas Reunidas (sobrecostos por 5,000 millones de dólares al 2023), y los acuerdos con consorcios para el Lote Z-2B han sido cuestionados por la Contraloría por opacidad en los procesos previos a la firma formal. En 2023, audios filtrados a IDL-Reporteros mostraron a operadores políticos de Petroperú discutiendo condiciones que aún no se habían publicado oficialmente.",
+        "La diferencia con los petroaudios de 2008 es la dirección del flujo: en 2008 una empresa extranjera quería entrar al mercado peruano y negociaba comisiones para conseguir la adjudicación. En 2024 una empresa estatal en crisis (Petroperú) negocia rescates y subsidios estatales con un círculo limitado de contratistas y operadores políticos. Pero la mecánica de captura es idéntica: la decisión esencial se toma antes del proceso formal, las comisiones se acuerdan en conversaciones privadas, y la opacidad protege a los actores hasta que una filtración —un cuarto poder, un IDL, un OjoPúblico— la rompe. Cuando Quiroz advirtió en 2019 sobre 'subsistentes y poderosos intereses creados' listos a arrasar los avances anticorrupción, no pensaba en Discover Petroleum específicamente. Pensaba en la mecánica que Discover usó, y que sigue disponible para cualquier nuevo operador que la quiera replicar."
+      ],
+      sources: [
+        "Petroperú — Estados financieros 2018-2024 y reportes de auditoría.",
+        "Contraloría General — Informes sobre Lote 192 y Refinería de Talara (2018-2024).",
+        "IDL-Reporteros, OjoPúblico — Series sobre Petroperú y contratos petroleros 2022-2024."
+      ]
+    }
+  },
+
   {
     id: "lavajato-2018",
     year: 2018,
