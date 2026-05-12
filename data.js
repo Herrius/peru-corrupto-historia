@@ -54,7 +54,20 @@ window.CORRUPCION_DATA = [
       "Juan, J. y Ulloa, A. — Discurso y reflexiones políticas (1748-49) / Noticias secretas de América (Londres, 1826).",
       "Guamán Poma de Ayala, F. — Nueva corónica y buen gobierno (c. 1615).",
       "Aponte, J. de — Representación al rey sobre la reformación del Perú (1622)."
-    ]
+    ],
+    parallel: {
+      headline: "Mochasueldos y 'Los Niños' en el Congreso",
+      period: "2021 — 2024",
+      body: [
+        "El corregidor toledano era un funcionario modestamente pagado por la Corona que monetizaba el cargo cobrando una tajada del tributo y del comercio forzado que él mismo administraba. La práctica del 'mochasueldo' descubierta en el Congreso peruano entre 2022 y 2024 reproduce el diseño con precisión: el congresista contrata personal con presupuesto público y exige a sus trabajadores devolver mensualmente entre 30% y 50% del sueldo a cambio de mantenerlos en el puesto.",
+        "Para julio de 2024 la Fiscalía investigaba a más de veinticinco congresistas — entre ellos María Cordero Jon Tay (Fuerza Popular, condenada), Magaly Ruiz, Rosselli Amuruz y Jorge Flores Ancachi — por este esquema. El caso paralelo 'Los Niños' añadió la otra mitad del corregidor: votar como bloque y designar autoridades en ministerios a cambio de favores políticos y económicos durante el gobierno de Pedro Castillo (2021-2022). Quinientos años después, el mecanismo —cargo público convertido en franquicia personal— se mantiene; lo que cambió es que la operación ahora se filma con celular en lugar de quedar archivada en el Consejo de Indias. El archivo final, sin embargo, sigue siendo parecido: la mayoría de los procesos avanza con lentitud, las sanciones rara vez alcanzan al núcleo del esquema, y el siguiente periodo legislativo encuentra a la institución intacta."
+      ],
+      sources: [
+        "Fiscalía de la Nación — Carpetas fiscales caso 'Mochasueldos', 2022-2024.",
+        "Comisión de Ética del Congreso — Informes sobre María Cordero, Magaly Ruiz, Rosselli Amuruz, Jorge Flores Ancachi.",
+        "IDL-Reporteros y Sudaca — Reportajes 'Los Niños' (2022-2023)."
+      ]
+    }
   },
   {
     id: "visitas-1700",

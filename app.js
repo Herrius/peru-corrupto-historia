@@ -135,6 +135,17 @@
       `<li>${escapeHtml(s)}</li>`
     ).join("");
 
+    const parallelHtml = ev.parallel ? `
+      <aside class="detail__parallel">
+        <div class="detail__parallel-kicker">— Eco contemporáneo · ${escapeHtml(ev.parallel.period || "")}</div>
+        <h4 class="detail__parallel-title">${escapeHtml(ev.parallel.headline || "")}</h4>
+        ${(ev.parallel.body || []).map(p => `<p class="detail__parallel-body">${escapeHtml(p)}</p>`).join("")}
+        ${ev.parallel.sources && ev.parallel.sources.length ? `
+          <ul class="detail__parallel-sources">
+            ${ev.parallel.sources.map(s => `<li>${escapeHtml(s)}</li>`).join("")}
+          </ul>` : ""}
+      </aside>` : "";
+
     const eraRange = ERA_RANGE[ev.era] || "";
 
     return `
@@ -154,6 +165,8 @@
         <h4 class="detail__section-label">Contexto y mecánica</h4>
         ${extendedParas || '<p class="detail__lede"><em>Sin contenido extendido aún.</em></p>'}
       </div>
+
+      ${parallelHtml}
 
       ${factsHtml ? `
       <div class="detail__section">
