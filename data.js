@@ -399,8 +399,8 @@ window.CORRUPCION_DATA = [
     era: "Reconstrucción",
     type: "Contratos públicos",
     summary: [
-      "Tras la Guerra del Pacífico, el Perú no podía pagar su deuda externa. El Contrato Grace canceló la deuda a cambio de entregar a los tenedores de bonos los ferrocarriles del Estado por 66 años.",
-      "Para unos, salvó la economía; para otros, fue la entrega definitiva de la infraestructura nacional a intereses extranjeros, con sobornos documentados a parlamentarios."
+      "Michael P. Grace fue, en palabras de Quiroz, 'un verdadero y mejorado discípulo del magnate Henry Meiggs'. Donde Meiggs sobornaba al menudeo y al peso, Grace operaba con un sistema austero, recompensas calculadas y relojes de oro. Su carta confidencial a sus sucesores en la oficina de Lima decía: 'sabemos por experiencia que a menos que las insinuaciones se hagan con cautela, frecuentemente recibirán demandas de acomodamiento financiero poco razonables'.",
+      "El contrato firmado en 1889 condonó £51 millones de deuda externa peruana a cambio de los ferrocarriles del Estado por 66 años, el guano restante (3 millones de toneladas) y 33 anualidades de £80,000. Tres comisiones especiales, sobornos documentados a parlamentarios y, sobre todo, un decreto ejecutivo del 8 de abril de 1889 que convocó elecciones especiales para reemplazar a los diputados opositores liderados por Quimper, garantizaron su aprobación."
     ],
     media: [
       { kind: "portrait", label: "Michael P. Grace",   caption: "Apoderado de los tenedores de bonos" },
@@ -408,21 +408,43 @@ window.CORRUPCION_DATA = [
       { kind: "photo",    label: "FC del Sur",         caption: "Estación de Arequipa, c. 1895" }
     ],
     extended: [
-      "[PLACEHOLDER] Contexto post-guerra: territorio mutilado, deuda impagable, ningún consenso interno. Cáceres asume la presidencia con la consigna de 'reconstruir', pero la única reconstrucción posible es la del crédito externo.",
-      "[PLACEHOLDER] Términos del contrato: condonación de £51 millones a cambio de ferrocarriles por 66 años, navegación del lago Titicaca, 3 millones de toneladas de guano y 33 anualidades de £80,000. Comisiones reportadas a 14 parlamentarios.",
-      "[PLACEHOLDER] La Peruvian Corporation —creada por los tenedores— operó la red ferroviaria hasta los años 70. Pocas veces un solo contrato definió tantas décadas de geografía económica."
+      "El contexto era extremo. El Perú perdió la Guerra del Pacífico con una deuda externa impaga desde 1876, su territorio salitrero anexado por Chile, Lima ocupada por dos años y medio, su flota destruida. La élite económica peruana se había agrupado en torno a Francisco García Calderón durante la ocupación; tras la guerra emergió Andrés Avelino Cáceres, héroe de la resistencia en la sierra, como caudillo militar dominante. González Prada lo caracterizó con dos retratos sucesivos: el héroe de Pucará y el presidente que se entregó a 'la rapiña casera'. El propio cónsul francés escribió en 1893 que el gobierno cacerista era un 'gouvernement de bandits'.",
+      "La oposición civilista al contrato fue dura. El senador Manuel Candamo lideró la facción mayoritaria en ambas cámaras contra una entrega de ferrocarriles a 'extranjeros' que recordaría la dominación de la East India Company sobre la India. José María Quimper, junto con un grupo amplio de congresistas, exigió que cualquier acuerdo pasara por licitación abierta. Grace contraatacó con un método que Quiroz documenta minuciosamente: relojes de oro encargados en Nueva York para los parlamentarios y funcionarios que ayudaran 'a nuestra causa'; préstamos personales al primer ministro Pedro del Solar (2,000 libras según las cuentas que Billinghurst publicó después); pagos al líder parlamentario Alejandro Arenas, al ministro José Aranibar, a los parlamentarios Martín Álvarez Delgado (Cuzco) y Wenceslao Venegas (Callao), a los periodistas Rafael Galván y E. J. Casanave, y a los técnicos ministeriales Simón Yrigoyen y Narciso Alayza.",
+      "Cuando los votos seguían sin alcanzar, el ejecutivo dio el golpe institucional decisivo. El decreto del 8 de abril de 1889, firmado por Solar y Cáceres, convocó a elecciones especiales para reemplazar a los diputados encabezados por Quimper, congresistas elegidos legalmente que se oponían al contrato. La fórmula —descabezar a la oposición legislativa para garantizar la aprobación de un contrato de Estado— se votó con la mayoría reconfigurada. Jorge Basadre, en su Historia de la República, resumió la operación en dos palabras: 'corrió dinero'. La Peruvian Corporation, formada en 1890 para suceder al Comité de Tenedores, recibió un tercio de las acciones del ferrocarril a La Oroya y 3% de comisión sobre las acciones nuevas repartidas a los antiguos tenedores. Operó los ferrocarriles peruanos hasta los años 70. Quiroz sostiene, sin endulzar nada, que el contrato fue 'muchísimo mejor que el Contrato Dreyfus' y que tuvo un papel importante en la recuperación financiera. Pero también que su firma involucró corrupción documentada y que esa corrupción 'se sumó al alto costo que el país tuvo que pagar para recuperar su calificación crediticia'."
     ],
     facts: [
       { label: "Deuda condonada",       value: "£51 millones" },
-      { label: "Concesión",             value: "Ferrocarriles por 66 años" },
-      { label: "Guano comprometido",    value: "3 millones de toneladas" },
-      { label: "Sobornos reportados",   value: "≈ 14 parlamentarios" }
+      { label: "Concesión ferroviaria", value: "66 años (Peruvian Corporation)" },
+      { label: "Guano comprometido",    value: "3 millones de toneladas + 33 anualidades de £80,000" },
+      { label: "Operación clave",       value: "Decreto del 8/4/1889 sustituyó a diputados opositores" }
     ],
-    actors: ["Michael P. Grace", "Andrés A. Cáceres", "Tenedores de bonos", "Peruvian Corporation"],
+    actors: [
+      "Michael P. Grace (apoderado de los tenedores de bonos)",
+      "Andrés A. Cáceres (presidente 1886-1890, 1894-1895)",
+      "Pedro del Solar (primer ministro, beneficiario de préstamos personales)",
+      "Manuel Candamo (líder civilista de la oposición)",
+      "José María Quimper (líder parlamentario opositor, descabezado por decreto)",
+      "Peruvian Corporation (operadora ferroviaria hasta los años 1970)"
+    ],
     sources: [
-      "[PLACEHOLDER] Miller, R. — The Peruvian Corporation in Peru.",
-      "[PLACEHOLDER] Basadre, J. — Historia de la República, vol. IX."
-    ]
+      "Quiroz, A. — Historia de la corrupción en el Perú, cap. 4 (El Contrato Grace).",
+      "Basadre, J. — Historia de la República del Perú, vol. IX.",
+      "Miller, R. — The Peruvian Corporation in Peru.",
+      "González Prada, M. — Pájinas libres (1894) y Horas de lucha (1908)."
+    ],
+    parallel: {
+      headline: "Megapuerto de Chancay (COSCO) y los contratos sin licitación",
+      period: "2019 — 2024",
+      body: [
+        "El Contrato Grace estableció el modelo del 'país-empresa': un solo contratista privado adquiere por décadas una infraestructura estratégica nacional bajo condiciones que el Congreso de turno no debate en profundidad. El paralelo más nítido en 2024 es la concesión del megapuerto de Chancay a la china COSCO Shipping. La empresa firmó en 2019 una concesión por 30 años con el Estado peruano, pero en 2022 la Autoridad Portuaria Nacional reconoció haberle otorgado 'derechos exclusivos' que el Indecopi luego cuestionó en 2024 al detectar que la cláusula bloqueaba a otros operadores. El gobierno respondió con un decreto de urgencia para 'corregir' el contrato a favor de COSCO; el caso terminó frente al Tribunal Constitucional.",
+        "El segundo paralelo es la Hidrovía Amazónica, adjudicada en 2017 al consorcio Cohidro (Sinohydro-COHIDRO) para hacer navegables los ríos Amazonas, Marañón, Ucayali y Huallaga, por 600 millones de dólares y 20 años. Comunidades indígenas y la propia Defensoría del Pueblo cuestionaron el estudio de impacto ambiental, los términos económicos y las modificaciones unilaterales posteriores. Como en el Contrato Grace, la justificación gubernamental es siempre la misma: 'sin esto, no hay financiamiento'. Y como entonces, la pregunta queda: ¿qué pierde el Estado en condiciones que no pudo o no quiso negociar mejor? Quiroz dejó la frase como advertencia: el contrato fue funcional, pero el costo de la corrupción siempre se sumó después al precio del rescate."
+      ],
+      sources: [
+        "OEFA, Indecopi, Autoridad Portuaria Nacional — Expedientes sobre Megapuerto Chancay (2022-2024).",
+        "Defensoría del Pueblo — Informe sobre Hidrovía Amazónica (2018, actualizado 2022).",
+        "OjoPúblico, Convoca — Series sobre concesiones COSCO y Sinohydro (2023-2024)."
+      ]
+    }
   },
   {
     id: "leguia-1920",
@@ -431,8 +453,8 @@ window.CORRUPCION_DATA = [
     era: "República Aristocrática",
     type: "Captura del Estado",
     summary: [
-      "Augusto B. Leguía gobernó once años con un Estado convertido en franquicia familiar. Concesiones petroleras, contratos de obras públicas y aduanas pasaron por filtros personales del presidente y su entorno.",
-      "Su yerno y sus hijos administraron buena parte de los pagos de la 'Patria Nueva'. La comisión investigadora estimó comisiones por el 15% del presupuesto nacional."
+      "Once años (1919-1930) en que el aparato del Estado peruano se convirtió en franquicia familiar. El asesor estadounidense William W. Cumberland, contratado por el propio Leguía para dirigir el Banco Central de Reserva, escribió después: 'Leguía permitió a todos sus asociados aprovecharse de la corrupción a sus anchas. Arruinó las finanzas del Perú tan exhaustivamente como si él mismo hubiese sido el corrupto'.",
+      "Las cifras de Quiroz confirman la magnitud: la corrupción de la década de 1920 fue seis veces la de 1910-1919 y quince veces la de 1900-1909. Pasó del 28% al 72% del gasto público, y del 1.1% al 3.8% del PBI. El Oncenio fue, por margen amplio, el periodo más corrupto del siglo XX peruano antes del fujimorato."
     ],
     inline: { kind: "photo", label: "Lima · 1928", caption: "Inauguración de la av. Leguía (hoy Arequipa)" },
     media: [
@@ -440,21 +462,43 @@ window.CORRUPCION_DATA = [
       { kind: "poster",   label: "Patria Nueva",     caption: "Propaganda oficial del régimen" }
     ],
     extended: [
-      "[PLACEHOLDER] El modelo de la 'Patria Nueva': obras públicas masivas, endeudamiento agresivo con la banca norteamericana, modernización urbana y control férreo del Congreso a través de reelecciones constitucionales.",
-      "[PLACEHOLDER] El círculo familiar: Juan Leguía (hijo), Augusto Leguía Swayne, Foundation Co., Vanderlip. Comisiones por contrato de obra: 8-18%. El caso emblemático: el contrato de la Foundation Co. para el saneamiento de Lima.",
-      "[PLACEHOLDER] Comisión investigadora de 1930-1931: identificó al menos US$ 35 millones desviados. Leguía murió en prisión en 1932 sin condena firme. Los expedientes circulan aún hoy entre historiadores."
+      "La 'Patria Nueva' funcionaba con cuatro motores. Primero, un sistema de contratistas norteamericanos privilegiados: la Foundation Company (obras urbanas y de salubridad), Snare & Co. (carreteras y puertos), el ingeniero Charles W. Sutton (proyectos de irrigación). Los ministros operaban como agentes intermedios; el funcionario que aceleraba los pagos cobraba un 'derecho' del 4%. Segundo, un endeudamiento masivo con la banca de Nueva York que financió las obras: 106 millones de dólares en bonos entre 1927 y 1928. Tercero, la familia presidencial directamente colocada en los flujos. Cuarto, un aparato represivo —policía secreta dirigida por el 'doctor' Bernardo Fernández Oliva, ministro de Gobierno Germán Leguía y Martínez 'El Tigre'— que silenciaba a los críticos.",
+      "El caso de Juan Leguía Swayne, el hijo más joven del presidente, es el más extraordinariamente documentado de la historia peruana porque las audiencias del Senado de Estados Unidos en 1932 y 1934 expusieron las cuentas con detalle forense. Frederick Strauss y Henry Breck, banqueros de J.W. Seligman & Co., revelaron que para facilitar la aprobación de los bonos peruanos habían pagado comisiones del 0.5% al 0.75% del valor nominal —aproximadamente 415,000 dólares— a Juan Leguía. Un análisis posterior de su cuenta corriente con Seligman mostró depósitos por aproximadamente un millón de dólares en total. Juan Leguía gastaba entre 200,000 y 300,000 dólares anuales durante varios años. En 1934, las audiencias del Senado por la Electric Boat Company expusieron el mecanismo paralelo en compras militares: el comandante Luis Aubry recibía 3% de comisión sobre las ventas y negociaba 'comisiones locales' a tres funcionarios peruanos clave. Cada submarino vendido por la Electric Boat dejaba 15,000 dólares de soborno; en el contrato finalmente cancelado de 1929 la oferta a Juan Leguía era de 20,000 dólares por nave.",
+      "El testimonio de Lawrence Spear, vicepresidente de Electric Boat, ante el Senado de EE.UU. resume el sistema con claridad cínica: 'Lo que los estadounidenses llamaban un soborno no era considerado así en América del Sur. Allí, esa transacción era, más bien, una práctica general, una vieja costumbre española de aceitar las vías'. La caída llegó por agotamiento de modelo. El levantamiento de Arequipa del 22 de agosto de 1930, liderado por el comandante Luis M. Sánchez Cerro —ironía amarga, beneficiario previo de ascensos del propio régimen— derrocó a Leguía. El Tribunal de Sanción Nacional creado el 31 de agosto recibió 664 acusaciones formales, procesó solo 75 y produjo menos de diez condenas. José B. Ugarte, director del Ministerio del Gobierno, estimó que aproximadamente 105 millones de soles habían sido mal utilizados en la década. Padre e hijo Leguía murieron antes de sentencia firme. Pero el sistema —presidencialismo absoluto + obras públicas con sobreprecio + endeudamiento externo agresivo + familia presidencial en la caja— quedó como plantilla disponible para futuros usuarios. Quiroz lo dijo en una sola línea: 'algo tan difundido fue incluso exacerbado por el régimen dictatorial de Leguía, en forma similar al accionar de Alberto Fujimori en la década de 1990'."
     ],
     facts: [
-      { label: "Duración",            value: "1919 — 1930 (11 años)" },
-      { label: "Comisiones estimadas",value: "≈ 15% del gasto público anual" },
-      { label: "Endeudamiento",       value: "US$ 100 millones en bonos en EE.UU." },
-      { label: "Caída",               value: "Golpe de Sánchez Cerro, agosto 1930" }
+      { label: "Duración",                  value: "1919 — 1930 (11 años)" },
+      { label: "Corrupción / gasto público", value: "28% (1910-19) → 72% (1920-29)" },
+      { label: "Bonos en EE.UU.",           value: "106 millones de USD (1927-28)" },
+      { label: "Comisión a Juan Leguía",    value: "≈ 415,000 USD (cuenta en Seligman)" }
     ],
-    actors: ["A. B. Leguía", "Juan Leguía Swayne", "Foundation Company", "International Petroleum Co."],
+    actors: [
+      "Augusto B. Leguía (presidente, 1919-1930)",
+      "Juan Leguía Swayne (hijo, comisionista, sobornado por Seligman y Electric Boat)",
+      "Germán Leguía y Martínez 'El Tigre' (ministro de Gobierno, represor)",
+      "Foundation Company, Snare & Co., Electric Boat, J.W. Seligman & Co. (contratistas y bancos)",
+      "William W. Cumberland (asesor estadounidense, denunciante posterior)",
+      "Comandante Luis M. Sánchez Cerro (golpista de 1930)"
+    ],
     sources: [
-      "[PLACEHOLDER] Karno, H. — Augusto B. Leguía: The Oligarchy and the Modernization of Peru.",
-      "[PLACEHOLDER] Comisión investigadora del Senado, Informe final, 1931."
-    ]
+      "Quiroz, A. — Historia de la corrupción en el Perú, cap. 4 (Escándalos del Oncenio).",
+      "U.S. Senate — Hearings on Sale of Foreign Bonds (1932) y on the Munitions Industry (1934).",
+      "Tribunal de Sanción Nacional — Informe final, 1931 (Bonta Chávez, Ugarte).",
+      "Cumberland, W. W. — Reminiscences (manuscrito en U.S. National Archives)."
+    ],
+    parallel: {
+      headline: "Pedro Castillo y el modelo presidencial-familiar reciclado",
+      period: "2021 — 2024",
+      body: [
+        "El modelo Leguía —familia, círculo cercano y un grupo de contratistas privilegiados operando los flujos del Estado bajo un presidente con poder concentrado— reapareció con velocidad inusual durante el corto gobierno de Pedro Castillo (julio 2021 – diciembre 2022). Las investigaciones fiscales documentaron que su sobrina Yenifer Paredes, su cuñada Yenifer Espinoza, y un grupo de operadores —Bruno Pacheco (exsecretario de la Presidencia), Salatiel Marrufo (Vivienda), Karelim López— operaban una red de cobros sobre adjudicaciones de obras públicas. Los Vladiaudios de Sarratea (la 'casa de Breña' donde funcionaba un gabinete paralelo) mostraron el reparto previo de contratos, en una mecánica idéntica a la de la Foundation Company en 1925.",
+        "La diferencia técnica con Leguía es la duración. Leguía tuvo once años para consolidar el sistema; Castillo, dieciséis meses antes del autogolpe fallido del 7 de diciembre de 2022. Pero el patrón fue el mismo: presidente sin partido institucional, gabinete paralelo en una casa privada, contratistas pre-seleccionados, congresistas movidos con dinero o cargos, y familia presidencial directamente en la caja. La diferencia política es que Leguía cayó por golpe militar y murió antes de sentencia; Castillo fue depuesto por sus propios ministros y el Congreso en menos de cuatro horas, está hoy en prisión preventiva con cinco procesos en curso y su pareja Lilia Paredes se refugió en la embajada mexicana. El sistema institucional aprendió a defenderse más rápido; la lógica del cargo público como franquicia, no."
+      ],
+      sources: [
+        "Fiscalía de la Nación — Carpetas fiscales contra Pedro Castillo, Bruno Pacheco, Yenifer Paredes (2022-2024).",
+        "Comisión de Fiscalización del Congreso — Informe 'Vladiaudios de Sarratea' (2022).",
+        "IDL-Reporteros, Cuarto Poder, Panorama — Series 2022."
+      ]
+    }
   },
   {
     id: "talara-1954",
