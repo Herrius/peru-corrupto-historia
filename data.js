@@ -611,12 +611,12 @@ window.CORRUPCION_DATA = [
   {
     id: "autogolpe-1992",
     year: 1992,
-    title: "Autogolpe y el SIN",
+    title: "Autogolpe del 5 de abril y la captura del Estado",
     era: "Transición democrática",
     type: "Captura del Estado",
     summary: [
-      "El 5 de abril de 1992, Alberto Fujimori disolvió el Congreso e intervino el Poder Judicial. Bajo el pretexto de combatir el terrorismo, el Servicio de Inteligencia Nacional, comandado por Vladimiro Montesinos, se convirtió en aparato paralelo del Estado.",
-      "El SIN compraba congresistas, jueces y propietarios de medios. La arquitectura institucional de la corrupción de los noventa se monta en estos meses: cuentas en el extranjero, planillas paralelas, contratos militares con comisiones."
+      "El plan estaba listo desde 1988: un grupo de oficiales militares había diseñado un golpe contra García que finalmente no se ejecutó. Vladimiro Montesinos —abogado defensor de narcotraficantes, ex-capitán expulsado del Ejército en 1978, informante de la CIA en los setenta— recogió ese plan, modificó dos elementos clave y lo aplicó cuatro años después con un presidente distinto.",
+      "Las modificaciones de Montesinos: políticas económicas neoliberales en lugar de programas militares, y 'democracia dirigida' en lugar de dictadura abierta. El 5 de abril de 1992 Fujimori disolvió el Congreso, intervino el Poder Judicial y entregó al SIN la operación cotidiana del Estado. La inmensa mayoría de las instituciones que defendieron al Perú frente a Sendero Luminoso entre 1992 y 1995 fueron las mismas que, en paralelo, montaron el sistema de corrupción más extenso documentado de la historia republicana."
     ],
     inline: { kind: "photo", label: "5 de abril · 1992", caption: "Tanques frente al Congreso de la República" },
     media: [
@@ -624,52 +624,98 @@ window.CORRUPCION_DATA = [
       { kind: "document", label: "Decreto Ley 25418", caption: "Decreto de 'gobierno de emergencia'" }
     ],
     extended: [
-      "[PLACEHOLDER] Anatomía del autogolpe: el rol de Hermoza Ríos en el comando militar, la captura simultánea del Palacio de Justicia y del Congreso, la planificación logística por el SIN desde 1991.",
-      "[PLACEHOLDER] La 'arquitectura paralela': cuentas en Suiza y Caimán, planillas dobles en el SIN, sistemas de pago a militares de alto rango, comisiones por compras militares a Rusia y Bielorrusia.",
-      "[PLACEHOLDER] La nueva Constitución de 1993, redactada bajo presión, blindó el modelo. La caída no llegaría por presión institucional sino por el golpe documental de los vladivideos en 2000."
+      "La planificación del autogolpe se hizo en el cuartel general del ejército. El general José Valdivia, comandante de la Segunda Región Militar (Lima), y el coronel Alberto Pinto Cárdenas, jefe de inteligencia del ejército, ejecutaron las demostraciones de fuerza la noche del domingo 5 de abril mientras Fujimori transmitía el mensaje grabado por TV. Los comandantes de las otras regiones militares fueron convocados a Lima esa misma noche, como medida preventiva contra un contragolpe. El Congreso fue cerrado indefinidamente; el Poder Judicial, intervenido por más de veinte días; las sedes de los principales medios, ocupadas casi dos días. Y los archivos del Palacio de Justicia y el Ministerio Público —que contenían información delicada sobre casos del primer García y del régimen militar anterior— fueron confiscados y retirados a un lugar secreto donde 'jamás volvieron a aparecer'.",
+      "El detonante específico fue Susana Higuchi. Pocos días antes del golpe, la esposa del presidente había denunciado públicamente a sus cuñados Rosa, Pedro y Santiago Fujimori por irregularidades en el manejo de donaciones japonesas. La esposa quedó después, en palabras de Quiroz, 'virtualmente prisionera en el palacio presidencial' mientras Fujimori la declaraba mentalmente inestable. Las ONG familiares APENKAI y AKEN, que su denuncia exponía, canalizaron durante los diez años siguientes aproximadamente 100 millones de dólares en donaciones japonesas y locales —de los cuales solo el 10% llegó a sus destinatarios originales. Fujimori construyó después el aparato familiar paralelo: Aritomi (cuñado) embajador en Tokio usando inmunidad diplomática para mover ingresos, los hijos educados en EE.UU. con al menos 460,000 dólares en efectivo de origen no justificado, y los hermanos administrando la red local.",
+      "Lo que vino después, entre abril de 1992 y noviembre de 2000, fue la operación sistemática de la 'arquitectura paralela'. Aproximadamente 250 decretos inconstitucionales firmados; aproximadamente 1,600 personas implicadas en complejas redes de corrupción; aproximadamente 404 millones de dólares drenados directamente por el círculo de Fujimori (ingresos documentados: 1 millón de dólares = 0.3% del total estimado); aproximadamente 246 millones de dólares vinculados a Montesinos en cuentas extranjeras descubiertas en Suiza y otros paraísos. La estimación total de Quiroz para los diez años: costo medio anual entre 14,000 y 20,000 millones de dólares (incluida la inversión extranjera perdida); 50% del gasto gubernamental; 4.5% del PBI. La Constitución de 1993, redactada por una asamblea de 80 representantes en un distrito electoral único, fortaleció al Ejecutivo, debilitó al Legislativo y permitió la reelección. El régimen no cayó por presión institucional. Cayó porque Montesinos guardaba videos de sus propias operaciones —los 2,300 'vladivideos'— y una de esas cintas se filtró el 14 de septiembre de 2000."
     ],
     facts: [
-      { label: "Fecha",                value: "5 de abril de 1992" },
-      { label: "Presupuesto del SIN",  value: "≈ US$ 1,000 millones (1992-2000)" },
-      { label: "Constitución",         value: "Nueva carta, 1993" },
-      { label: "Caída del régimen",    value: "Noviembre 2000" }
+      { label: "Fecha del autogolpe",       value: "5 de abril de 1992" },
+      { label: "Decretos inconstitucionales", value: "≈ 250 (1992-2000)" },
+      { label: "Costo medio anual",         value: "USD 14,000 - 20,000 millones (Quiroz)" },
+      { label: "% gasto público en corrupción", value: "≈ 50% (cuadro A.6)" }
     ],
-    actors: ["A. Fujimori", "V. Montesinos", "N. Hermoza Ríos", "Fuerzas Armadas"],
+    actors: [
+      "Alberto Fujimori (presidente, 1990-2000)",
+      "Vladimiro Montesinos (asesor presidencial, jefe de facto del SIN)",
+      "General Nicolás Hermoza Ríos (Comandante del Ejército, 1991-1998)",
+      "General José Valdivia (II Región Militar, ejecutor del autogolpe)",
+      "Coronel Alberto Pinto Cárdenas (inteligencia militar)",
+      "Susana Higuchi (denuncia detonante, virtual prisionera)",
+      "Familia Fujimori: Aritomi, Rosa, Pedro, Santiago, Juana Fujimori"
+    ],
     sources: [
-      "[PLACEHOLDER] Degregori, C. I. — La década de la antipolítica.",
-      "[PLACEHOLDER] CVR, Informe Final, tomo III."
-    ]
+      "Quiroz, A. — Historia de la corrupción en el Perú, cap. 7 (Conspiraciones corruptas).",
+      "Comisión de la Verdad y la Reconciliación — Informe Final (2003), tomo III.",
+      "Procuraduría Ad Hoc Anticorrupción — Expedientes 001-2001 a 2300-2010.",
+      "Bowen, S. y Holligan, J. — El espía imperfecto."
+    ],
+    parallel: {
+      headline: "El autogolpe fallido de Pedro Castillo (7/12/2022)",
+      period: "2022",
+      body: [
+        "La transmisión grabada de Fujimori en 1992 tenía meses de planificación, comando militar coordinado, jueces ya designados para el día siguiente y decretos preparados. La transmisión grabada de Pedro Castillo el 7 de diciembre de 2022 anunciando la disolución del Congreso fue, en cambio, un acto improvisado al borde de su tercera moción de vacancia, sin respaldo militar y sin un solo aliado institucional. Los comandantes militares y el alto mando policial rechazaron acatar la orden. El propio gabinete del presidente lo abandonó. Castillo fue detenido cuatro horas después por la propia escolta presidencial cuando intentaba refugiarse en la embajada mexicana.",
+        "El paralelo importa precisamente porque muestra la diferencia. El autogolpe de 1992 funcionó porque la sociedad civil estaba agotada por el terrorismo, los militares estaban dispuestos, los medios estaban capturables y la estructura institucional —jueces nombrados por el Ejecutivo bajo la Constitución de 1979— era frágil. En 2022 ninguna de las condiciones se replicaba: no hay un Sendero Luminoso justificando excepciones, los militares tienen 30 años más de procesamiento de su rol político tras la CVR, la prensa es difícil de capturar y la Junta Nacional de Justicia (creada en 2019) limita el control ejecutivo sobre los jueces. Quiroz murió en 2013 sin ver el desenlace, pero su tesis se confirma: las instituciones aprenden a defenderse cuando han sido lastimadas lo suficiente. Lo que no aprenden a defenderse es del cargo público como franquicia, que es el otro flanco de la corrupción peruana y sigue casi intacto."
+      ],
+      sources: [
+        "Fiscalía de la Nación — Acusación contra Pedro Castillo por rebelión, 2023.",
+        "Comisión Permanente del Congreso — Resolución de vacancia 7/12/2022.",
+        "Junta Nacional de Justicia — Ley 30916 (febrero 2019)."
+      ]
+    }
   },
   {
     id: "vladivideos-2000",
     year: 2000,
-    title: "Los vladivideos",
+    title: "Los Vladivideos y la caída cinematográfica",
     era: "Transición democrática",
     type: "Sobornos políticos",
     summary: [
-      "El 14 de septiembre de 2000, Canal N emitió un video donde Vladimiro Montesinos entregaba US$ 15,000 al congresista Alberto Kouri a cambio de cambiar de bancada. Era apenas el primero de más de 2,500 videos.",
-      "Las cintas documentaron, en formato casi notarial, la compra de congresistas, jueces, dueños de canales, generales y empresarios. Es probablemente el archivo de corrupción mejor documentado de América Latina."
+      "Vladimiro Montesinos grababa todas sus operaciones desde 'la salita del SIN' con cámaras ocultas como póliza personal contra traiciones. El 14 de septiembre de 2000, una de esas cintas —Kouri recibiendo 15,000 dólares para cambiar de bancada— se emitió por la pequeña estación de cable Canal N. El régimen no cayó: explotó. En sesenta y cinco días el presidente renunció por fax desde Tokio y el asesor estaba en fuga internacional.",
+      "El archivo capturado en sucesivas operaciones incluyó aproximadamente 2,300 videos analizados por las comisiones del Congreso, 700 adicionales bajo escrutinio judicial, y una contabilidad detallada de sobornos que documentó la compra de magistrados (Blanca Nélida Colán, Alejandro Rodríguez Medrano), de magnates de medios (Crousillat, Schütz, Winter, Delgado Parker, Calmell del Solar) y de cincuenta y cuatro congresistas oficialistas y tránsfugas."
     ],
     media: [
       { kind: "video",    label: "Kouri–Montesinos",   caption: "Sala del SIN, 5 may 2000" },
       { kind: "portrait", label: "V. Montesinos",     caption: "Asesor presidencial, jefe de facto del SIN" }
     ],
     extended: [
-      "[PLACEHOLDER] El archivo: 2,500+ videos VHS guardados por Montesinos como póliza personal. La 'salita del SIN' grabada con cámaras ocultas. Tarifas conocidas: congresista que cambia de bancada US$ 15K; juez que voltea sentencia, hasta US$ 100K.",
-      "[PLACEHOLDER] La cadena de filtración: el congresista Luis Iberico recibe la cinta de Matilde Pinchi Pinchi; la entrega a Canal N; la emisión inicia la caída. En 8 semanas, el régimen colapsa.",
-      "[PLACEHOLDER] Los procesos: más de 1,500 personas investigadas, casi 300 condenadas. La Procuraduría Anticorrupción se convierte en modelo institucional. Resta pendiente la pregunta: ¿se procesó al sistema o solo a sus operadores visibles?"
+      "El catálogo de sobornos documentados por los Vladivideos cubre prácticamente todas las instituciones del Estado peruano. Compra de magistrados: la fiscal de la Nación Blanca Nélida Colán archivó sistemáticamente acusaciones contra Montesinos durante toda su gestión (1992-2001); el juez de la Corte Suprema Alejandro Rodríguez Medrano convocaba a otros magistrados al SIN para dictar sentencias según instrucciones del asesor; aproximadamente cincuenta jueces de cortes superiores y provinciales colaboraron con la red. Compra de organismos electorales: José Portillo (ONPE) y Alipio Montes de Oca (JNE) visitaban regularmente al asesor en el SIN. Compra del Congreso: pagos mensuales de 10,000 a 20,000 dólares a parlamentarios oficialistas; tarifa de 60,000 dólares pagada a Alberto Kouri y a otros tránsfugas para cambiar de bancada tras las elecciones de 2000.",
+      "Los medios de comunicación constituyeron el capítulo más extenso. José Francisco y José Enrique Crousillat (América Televisión, canal 4) recibieron aproximadamente 600,000 dólares mensuales desde 1997, con refinanciamiento de deuda con el Banco Wiese y pagos a través de la Caja de Pensiones Militar Policial. Ernesto Schütz (Panamericana TV, canal 5) negoció en video más de 12 millones de dólares y se conformó con 9 millones. Los hermanos Samuel y Mendel Winter se apropiaron del canal 2 en 1996 tras la persecución contra Baruch Ivcher, despojado de su ciudadanía peruana por orden directa del régimen. Genaro Delgado Parker (canal 13) prometió despedir al periodista César Hildebrandt. La 'escuelita del SIN' —sesiones grabadas en las que Montesinos y los estrategas militares daban instrucciones editoriales a los magnates— funcionó como redacción central paralela.",
+      "Las compras militares fueron la fuente principal de los fondos. Tres grupos operaban: W21 Intertechnique (Venero y Duthurburu, 473 millones de dólares), Sutex/SEP International (Sudit y Stone, 248 millones) y los intereses de Joy Way en proveedores chinos (120 millones). El sistema de comisiones era estandarizado: 15% para los agentes + 15% adicional como 'comisión' para Montesinos, compartida con socios militares y políticos. La Caja de Pensiones Militar Policial perdió aproximadamente 500 millones de dólares entre 1992 y 1999 mediante ventas ficticias de bienes raíces sobrevalorados a la propia caja. El caso 'Vaticano' (Demetrio Chávez Peñaherrera, 1991-1993) documentó pagos de 50,000 dólares mensuales por permitir vuelos de narcotráfico desde el alto Huallaga. El cargamento de 174 kilos de cocaína descubierto en el avión presidencial DC-8 (mayo 1996) y los 162 kilos en el BAP Matarani confirman, según colaboradores eficaces, operaciones de exportación de droga gestionadas desde el SIN. Toda esa contabilidad sobrevivió porque Montesinos la filmó. El sistema de control que él inventó para protegerse fue también el sistema que lo derrumbó."
     ],
     facts: [
-      { label: "Videos hallados",       value: "≈ 2,500 cintas" },
-      { label: "Personas procesadas",   value: "≈ 1,500" },
-      { label: "Condenas firmes",       value: "≈ 270" },
-      { label: "Dinero recuperado",     value: "US$ 184 millones (a 2010)" }
+      { label: "Videos analizados",     value: "≈ 2,300 (Congreso) + 700 (judiciales)" },
+      { label: "Personas procesadas",   value: "≈ 1,250 (a julio 2003)" },
+      { label: "Dinero confiscado",     value: "USD 225 millones (más 1,000 millones en trámite)" },
+      { label: "Condenas Montesinos",   value: "+30 cargos, 25 años de prisión (a 2010)" }
     ],
-    actors: ["V. Montesinos", "A. Kouri", "Matilde Pinchi Pinchi", "Canal N / Luis Iberico"],
+    actors: [
+      "Vladimiro Montesinos (asesor presidencial, jefe de facto del SIN)",
+      "Matilde Pinchi Pinchi (asistente, colaboradora eficaz)",
+      "Alberto Kouri (congresista del primer vladivideo público)",
+      "Luis Iberico y Canal N (cadena de filtración)",
+      "Crousillat, Schütz, Winter, Delgado Parker (magnates de medios sobornados)",
+      "Blanca Nélida Colán (fiscal de la Nación coludida)",
+      "José Ugaz (procurador anticorrupción de la transición)"
+    ],
     sources: [
-      "[PLACEHOLDER] Bowen, S. & Holligan, J. — El espía imperfecto.",
-      "[PLACEHOLDER] Procuraduría Ad Hoc, expedientes 001-2001 a 2300-2010."
-    ]
+      "Quiroz, A. — Historia de la corrupción en el Perú, cap. 7 (Redes de corrupción).",
+      "Procuraduría Ad Hoc Anticorrupción — Expedientes 001-2001 a 2300-2010.",
+      "Bowen, S. y Holligan, J. — El espía imperfecto.",
+      "Skylight Pictures — State of Fear (documental con Vladivideos originales)."
+    ],
+    parallel: {
+      headline: "Cuellos Blancos del Puerto y los nuevos 'vladivideos'",
+      period: "2018 — 2024",
+      body: [
+        "La diferencia técnica entre 2000 y 2024 es el soporte: lo que Montesinos filmaba en VHS, hoy se graba en celulares y se intercambia por WhatsApp. Pero la lógica documental sigue siendo idéntica. Los audios del caso 'Cuellos Blancos del Puerto' (julio 2018) registraron al consejero del CNM César Hinostroza negociando ascensos, sentencias y favores con el juez supremo Walter Ríos y un grupo de fiscales y jueces. Los 'audios de Sarratea' (2022) capturaron en tiempo real el reparto previo de contratos en la casa de Breña que Pedro Castillo usaba como gabinete paralelo. Los audios del caso 'Mochasueldos' (2022-2024) muestran a congresistas como María Cordero Jon Tay exigiendo a sus trabajadores la devolución de parte del sueldo.",
+        "La diferencia política es que en 2000 el régimen colapsó en 65 días tras la emisión del vladivideo Kouri; en 2018-2024 los audios producen condenas individuales pero el sistema institucional sigue funcionando. La fiscalía Colán fue reemplazada; las fiscalías Patricia Benavides (2022-2023), Juan Carlos Villena (2023-2024) y Delia Espinoza (2024) han sido todas objeto de cuestionamientos por captura política. La Junta Nacional de Justicia que reemplazó al CNM en 2019 enfrenta en 2024 un intento de inhabilitación por el Congreso. Como advirtió Quiroz al cerrar su libro: 'los avances anticorrupción pueden pasar a ser permanentes o ser, más bien, arrasados una vez más por subsistentes y poderosos intereses creados'. Veinticuatro años después, la balanza sigue oscilando."
+      ],
+      sources: [
+        "IDL-Reporteros — Audios CNM (julio 2018) y Mochasueldos (2022-2024).",
+        "Fiscalía de la Nación — Carpetas fiscales caso Cuellos Blancos del Puerto y Mochasueldos.",
+        "Junta Nacional de Justicia — Informes y resoluciones 2019-2024."
+      ]
+    }
   },
   {
     id: "lavajato-2018",
