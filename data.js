@@ -22,30 +22,38 @@ window.CORRUPCION_DATA = [
     era: "Virreinato",
     type: "Cargos vendibles",
     summary: [
-      "Las reformas del virrey Francisco de Toledo institucionalizaron la mita: el trabajo forzoso en Potosí y Huancavelica. La asignación de cuotas se convirtió, casi en el mismo acto, en un mercado paralelo entre corregidores y caciques.",
-      "El tributo colonial se transformó en franquicia rentable para funcionarios de la Corona. Las denuncias —que existieron— quedaron archivadas durante décadas en el Consejo de Indias."
+      "El virrey Francisco de Toledo no inventó la codicia, pero sí la arquitectura que la haría imparable. Entre 1569 y 1581 ordenó el cobro del tributo indígena, fijó la mita minera para Potosí y Huancavelica, y delegó toda la operación en los corregidores de indios: funcionarios pagados modestamente por la Corona, pero con licencia tácita para comerciar dentro de sus distritos.",
+      "Sobre esa licencia se construyó el primer gran ciclo de corrupción peruano. Dos siglos después, cuando Antonio de Ulloa llegue a denunciarlo, encontrará el mismo diseño en pie: el cargo público convertido en concesión privada y la denuncia como género literario sin consecuencias."
     ],
     inline: { kind: "document", label: "Cédula real · 1581", caption: "Ordenanzas de Toledo, fragmento" },
     media: [
       { kind: "portrait", label: "Virrey F. de Toledo", caption: "Francisco de Toledo, V virrey del Perú" },
       { kind: "photo",    label: "Potosí · Cerro Rico",  caption: "Cerro Rico de Potosí, grabado anónimo" }
     ],
-    // ---- PLACEHOLDER · reemplazar ----
     extended: [
-      "[PLACEHOLDER] Contexto extendido del caso. Aquí va una descripción más larga del entorno político y económico que permitió el repartimiento de indios: la presión de la Corona por aumentar la producción argentífera, la lógica del sistema tributario colonial y el rol de los corregidores como mediadores forzosos.",
-      "[PLACEHOLDER] Mecánica concreta de la corrupción: cuáles eran los precios de mercado por exonerar a una comunidad, qué intermediarios participaban, cómo se documentaba —o se ocultaba— la operación en los libros del cabildo.",
-      "[PLACEHOLDER] Consecuencias de mediano plazo: despoblamiento, levantamientos locales, formación de redes clientelares que sobrevivirían a la propia administración toledana. Cierre con una observación sobre cómo este patrón anticipa lógicas modernas de captura."
+      "Toledo asumió el virreinato con un mandato claro: maximizar la producción argentífera del Cerro Rico. Para lograrlo necesitaba dos cosas que la Corona no podía darle directamente —mano de obra masiva y administración local barata— y las obtuvo creando dos instituciones que sobrevivirían a su gobierno por más de dos siglos: la mita minera, que reclutaba cuotas obligatorias de trabajadores indígenas, y el corregimiento de indios, que entregaba a un funcionario el cobro del tributo y la justicia ordinaria dentro de un distrito. El diseño combinaba poder político, recaudatorio y comercial en una sola persona. En la teoría era eficiencia. En la práctica, como advertirían Guamán Poma de Ayala hacia 1615 y el sargento Juan de Aponte en 1622, era una franquicia.",
+      "El mecanismo concreto se documentó hasta el cansancio. Los corregidores cobraban el tributo a más indios de los que oficialmente reportaban —doble contabilidad protegida por la complicidad pagada de caciques y curas— y completaban su ingreso con el reparto forzado: venta obligatoria de mercancías y mulas a precios exorbitantes, casi siempre a crédito que jamás se cobraba en condiciones normales. La 'plata piña' (sin sellar, sin quintar) salía del circuito oficial hacia el contrabando, vía Panamá o, más tarde, Buenos Aires. Cuando un corregidor terminaba su mandato, el juez de residencia encargado de auditarlo solía pertenecer al mismo círculo de patronazgo, o cobraba para que la pesquisa se diluyera en tecnicismos. Antonio de Ulloa y Jorge Juan, comisionados por Madrid en 1735, calcularon que el sistema enriquecía a virreyes, oidores y corregidores en proporciones que iban del medio millón al millón de pesos por gestión.",
+      "Las consecuencias se miden en dos escalas. En la corta, la rebelión de Túpac Amaru II en 1780 atacó frontalmente al corregidor y al reparto, y obligó a las reformas borbónicas a abolir formalmente el cargo en 1784 sustituyéndolo por el sistema de intendencias. En la larga, el modelo institucional sobrevivió a su nombre: los subdelegados de las intendencias reprodujeron las mismas prácticas, la venta de oficios persistió hasta 1812, y el patrimonialismo del Ejecutivo —el virrey y su séquito decidiendo quién accede a qué renta— se transfirió intacto a la República. Según los cálculos de Quiroz, entre 1700 y 1719 los costos de la corrupción colonial llegaron al 88% del gasto público registrado. No fue un periodo excepcional: fue el cimiento."
     ],
     facts: [
-      { label: "Período activo",    value: "1573 — c. 1640" },
-      { label: "Población forzada", value: "≈ 13,500 mitayos anuales en Potosí" },
-      { label: "Tributo extraído",  value: "≈ 60% de la plata producida" },
-      { label: "Sanciones",         value: "Ninguna documentada" }
+      { label: "Período activo",          value: "1573 — 1812 (venta de oficios)" },
+      { label: "Instituciones creadas",   value: "Mita minera, corregimiento, tributo indígena" },
+      { label: "Pico de costo histórico", value: "≈ 88% del gasto público (1700-1719)" },
+      { label: "Abolición formal",        value: "Corregimientos: 1784 · Venalidad: 1812" }
     ],
-    actors: ["Francisco de Toledo", "Corregidores de indios", "Caciques regionales", "Consejo de Indias"],
+    actors: [
+      "Francisco de Toledo (V virrey, arquitecto del sistema)",
+      "Corregidores de indios (operadores locales)",
+      "Caciques regionales (intermediarios cómplices)",
+      "Felipe Guamán Poma de Ayala (primer denunciante, c. 1615)",
+      "Juan de Aponte (memorial al rey, 1622)",
+      "Antonio de Ulloa y Jorge Juan (Discurso y reflexiones políticas, 1748-49)"
+    ],
     sources: [
-      "[PLACEHOLDER] Quiroz, A. — Historia de la corrupción en el Perú, IEP, 2013, cap. II.",
-      "[PLACEHOLDER] Bakewell, P. — Miners of the Red Mountain, 1984."
+      "Quiroz, A. — Historia de la corrupción en el Perú, IEP, 3ª ed. 2019, cap. 1.",
+      "Juan, J. y Ulloa, A. — Discurso y reflexiones políticas (1748-49) / Noticias secretas de América (Londres, 1826).",
+      "Guamán Poma de Ayala, F. — Nueva corónica y buen gobierno (c. 1615).",
+      "Aponte, J. de — Representación al rey sobre la reformación del Perú (1622)."
     ]
   },
   {
