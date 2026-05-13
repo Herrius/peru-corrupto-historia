@@ -53,9 +53,19 @@
     if (!item) return "";
     const kind = item.kind || "photo";
     const glyph = item.glyph || (item.label || "").split(" ")[0].slice(0, 4).toUpperCase();
+    const hasImage = !!item.src;
+    const bgMod = item.bgMode ? ` ph--bg-${item.bgMode}` : "";
+    const cls = `ph ph--${kind}${hasImage ? " ph--has-image" : ""}${bgMod}`;
+    const altText = item.alt || item.caption || item.label || "";
+
+    const imageLayer = hasImage
+      ? `<img class="ph__img" src="${escapeAttr(item.src)}" alt="${escapeAttr(altText)}" />
+         <div class="ph__tint"></div>`
+      : `<div class="ph__shape"></div>`;
+
     return `
-      <figure class="ph ph--${kind}" data-glyph="${escapeHtml(glyph)}">
-        <div class="ph__shape"></div>
+      <figure class="${cls}" data-glyph="${escapeHtml(glyph)}">
+        ${imageLayer}
         <div class="ph__grain"></div>
         <span class="ph__label">${escapeHtml(item.label || "")}</span>
       </figure>
@@ -74,11 +84,13 @@
     const eraRange = ERA_RANGE[ev.era] || "";
 
     return `
-      <article class="case" data-era="${escapeAttr(ev.era)}" data-type="${escapeAttr(ev.type)}" data-id="${escapeAttr(ev.id)}" data-screen-label="${String(index + 2).padStart(2, "0")} ${ev.year} ${ev.title}" tabindex="0" role="button" aria-label="Abrir detalle de ${escapeAttr(ev.year)}, ${escapeAttr(ev.title)}">
+      <article class="case" data-era="${escapeAttr(ev.era)}" data-type="${escapeAttr(ev.type)}" data-id="${escapeAttr(ev.id)}" data-screen-label="${String(index + 2).padStart(2, "0")} ${ev.year} ${ev.title}">
         <div class="case__center">
           <div class="case__year-ghost">${ev.year}</div>
           <div class="case__eyebrow">${escapeHtml(ev.era)} · ${escapeHtml(eraRange)}</div>
-          <h3 class="case__title">${escapeHtml(ev.title)}</h3>
+          <h3 class="case__title">
+            <button class="case__title-btn" type="button" data-open-detail="${escapeAttr(ev.id)}">${escapeHtml(ev.title)}</button>
+          </h3>
           ${summaryParas}
           ${inline}
           <div class="case__tags">
@@ -247,22 +259,17 @@
     $("#detail-close").addEventListener("click", closeDetail);
     $("#detail-overlay").addEventListener("click", closeDetail);
 
-    // delegación: click en cualquier .case o en su botón "Leer más"
+    // delegación: solo abre detalle desde elementos con data-open-detail (título o "Leer ficha completa")
     document.addEventListener("click", (e) => {
       const btn = e.target.closest("[data-open-detail]");
       if (btn) {
         e.preventDefault();
         e.stopPropagation();
         openDetail(btn.dataset.openDetail);
-        return;
-      }
-      const caseEl = e.target.closest(".case");
-      if (caseEl && caseEl.dataset.id) {
-        openDetail(caseEl.dataset.id);
       }
     });
 
-    // teclado: Enter / Space sobre case abre; flechas dentro del panel navegan
+    // teclado: Escape cierra el panel; flechas navegan entre casos
     document.addEventListener("keydown", (e) => {
       if (currentDetailId) {
         if (e.key === "Escape") closeDetail();
@@ -272,9 +279,6 @@
           const target = e.key === "ArrowRight" ? list[idx + 1] : list[idx - 1];
           if (target) openDetail(target.id);
         }
-      } else if ((e.key === "Enter" || e.key === " ") && e.target.classList.contains("case")) {
-        e.preventDefault();
-        openDetail(e.target.dataset.id);
       }
     });
   }
@@ -449,6 +453,87 @@
   function escapeAttr(s) { return escapeHtml(s); }
 
   /* ============================================================
+     LIGHTBOX — visor de imagen ampliada
+     ============================================================ */
+  function setupLightbox() {
+    const overlay = $("#lightbox-overlay");
+    const box = $("#lightbox");
+    const img = $("#lightbox-img");
+    const caption = $("#lightbox-caption");
+    const closeBtn = $("#lightbox-close");
+    let lastFocus = null;
+
+    function open(srcEl) {
+      const src = srcEl.dataset.full || srcEl.getAttribute("src");
+      const alt = srcEl.getAttribute("alt") || "";
+      lastFocus = document.activeElement;
+      img.src = src;
+      img.alt = alt;
+
+      // Caption: prefer figcaption sibling, fallback to alt
+      let cap = "";
+      const fig = srcEl.closest("figure");
+      if (fig && fig.nextElementSibling && fig.nextElementSibling.classList.contains("ph__caption")) {
+        cap = fig.nextElementSibling.innerHTML;
+      } else if (alt) {
+        cap = alt;
+      }
+      caption.innerHTML = cap;
+
+      box.classList.add("is-open");
+      overlay.classList.add("is-open");
+      box.setAttribute("aria-hidden", "false");
+      overlay.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+      closeBtn.focus();
+    }
+
+    function close() {
+      box.classList.remove("is-open");
+      overlay.classList.remove("is-open");
+      box.setAttribute("aria-hidden", "true");
+      overlay.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+      img.src = "";
+      if (lastFocus && typeof lastFocus.focus === "function") lastFocus.focus();
+    }
+
+    closeBtn.addEventListener("click", close);
+    overlay.addEventListener("click", close);
+    box.addEventListener("click", (e) => {
+      // click fuera de la imagen cierra
+      if (e.target === box || e.target.classList.contains("lightbox__figure")) close();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && box.classList.contains("is-open")) close();
+    });
+
+    // delegación: cualquier imagen .ph__img abre el lightbox
+    document.addEventListener("click", (e) => {
+      const target = e.target.closest(".ph__img, [data-lightbox]");
+      if (!target) return;
+      e.preventDefault();
+      e.stopPropagation();
+      open(target);
+    });
+
+    // accesibilidad teclado en figuras con imagen
+    document.querySelectorAll(".ph--has-image").forEach((fig) => {
+      fig.setAttribute("tabindex", "0");
+      fig.setAttribute("role", "button");
+      fig.setAttribute("aria-label", "Ampliar imagen");
+      fig.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          const im = fig.querySelector(".ph__img");
+          if (im) open(im);
+        }
+      });
+    });
+  }
+
+  /* ============================================================
      INIT
      ============================================================ */
   document.addEventListener("DOMContentLoaded", () => {
@@ -458,5 +543,6 @@
     setupDrawer();
     setupDetail();
     setupScrollSpy();
+    setupLightbox();
   });
 })();

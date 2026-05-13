@@ -1,0 +1,18 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+*~
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Mockups y assets descartados (no referenciados en data.js)
+uploads/00-hero/
+uploads/pasted-*.png
+
+# Backups y temporales
+*.bak
+*.tmp

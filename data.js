@@ -1,4 +1,4 @@
-/* Casos de corrupción en el Perú (1532–2025) — 15 casos
+/* Casos de corrupción en el Perú (1532–2025) — 20 casos
  *
  * Campos:
  *   id, year, title, era, type
@@ -25,10 +25,28 @@ window.CORRUPCION_DATA = [
       "En 1581, el virrey Francisco de Toledo terminó de organizar el Perú colonial con un sistema que iba a marcar al país por siglos. Obligó a los pueblos indígenas a trabajar en las minas (la mita), inventó un impuesto que solo pagaban los nativos (el tributo) y puso a un funcionario en cada zona para cobrarlos: el corregidor.",
       "El truco estaba en el sueldo del corregidor: era bajo a propósito. La Corona daba por sentado que el funcionario iba a 'complementar' lo que ganaba quedándose con parte del dinero recaudado. Doscientos años después, cuando el científico Antonio de Ulloa fue a denunciar el robo, encontró el sistema intacto. Hoy los historiadores lo señalan como el origen de la corrupción peruana."
     ],
-    inline: { kind: "document", label: "Cédula real · 1581", caption: "Ordenanzas de Toledo, fragmento" },
+    inline: {
+      kind: "document",
+      label: "Leyes de Indias · 1681",
+      caption: "Frontispicio de la Recopilación de Leyes de Indias (1681). El derecho colonial codificó el sistema de Toledo: mita, tributo, corregidor. Grabado anónimo, dominio público.",
+      src: "uploads/toledo-leyes-indias-1681.jpg",
+      alt: "Frontispicio alegórico de la Recopilación de Leyes de los Reynos de las Indias, 1681, con columnas de Hércules y escudo Habsburgo"
+    },
     media: [
-      { kind: "portrait", label: "Virrey F. de Toledo", caption: "Francisco de Toledo, V virrey del Perú" },
-      { kind: "photo",    label: "Potosí · Cerro Rico",  caption: "Cerro Rico de Potosí, grabado anónimo" }
+      {
+        kind: "portrait",
+        label: "Virrey F. de Toledo",
+        caption: "Francisco de Toledo, V virrey del Perú (1569–1581). Diseñó el sistema mita–tributo–corregidor que duró 200 años. Óleo anónimo, siglo XVI · Museo Nacional de Antropología del Perú.",
+        src: "uploads/toledo-virrey-retrato.jpg",
+        alt: "Retrato del virrey Francisco Álvarez de Toledo, óleo anónimo del siglo XVI"
+      },
+      {
+        kind: "photo",
+        label: "Virgen del Cerro · 1720",
+        caption: "La Virgen del Cerro de Potosí (1720). La montaña que devora indígenas también es Virgen María. Sincretismo andino al servicio del extractivismo. Anónimo cusqueño · Museo Nacional de Arte, La Paz.",
+        src: "uploads/toledo-virgen-cerro-potosi-1720.jpg",
+        alt: "La Virgen del Cerro de Potosí, pintura andina anónima de 1720, con la montaña antropomorfizada como cuerpo de la Virgen María"
+      }
     ],
     extended: [
       "Toledo llegó al Perú en 1569 con una misión clara desde España: sacar la mayor cantidad de plata posible del Cerro Rico de Potosí. Para eso necesitaba dos cosas —muchísima mano de obra y gente que cobrara impuestos en cada pueblo— y diseñó dos instituciones para resolverlo. La mita: cada comunidad indígena debía mandar, por turnos, un número fijo de hombres a trabajar en las minas casi sin paga y en condiciones que mataban a muchos. Y el corregidor: un español puesto a cargo de varios pueblos indígenas, con poder de policía, juez y cobrador de impuestos al mismo tiempo.",
@@ -60,7 +78,7 @@ window.CORRUPCION_DATA = [
       period: "2021 — 2024",
       body: [
         "El corregidor colonial tenía un truco simple: el sueldo oficial era bajo, pero el cargo le daba acceso a dinero del Estado que podía 'manejar' como si fuera propio. Hoy ese truco se llama mochasueldo. Entre 2022 y 2024 se descubrió que docenas de congresistas peruanos exigían a sus propios trabajadores devolverles entre el 30% y el 50% del sueldo cada mes; si no aceptaban, perdían el puesto. La Fiscalía investigó a más de 25 congresistas, entre ellos María Cordero (ya condenada), Magaly Ruiz y Rosselli Amuruz.",
-        "El otro caso paralelo se llamó 'Los Niños': un grupo de congresistas que votaba en bloque a favor del gobierno de Pedro Castillo a cambio de que les dejaran nombrar a sus amigos en ministerios. La mecánica de fondo es la misma que la del corregidor: usar el puesto público como negocio privado. Lo que cambia en 500 años son las herramientas —antes barras de plata, hoy transferencias bancarias— y la velocidad de la denuncia, porque ahora todo se filma con celular. Lo que no cambia es el archivo final: la mayoría de los casos avanza lento, las sanciones rara vez llegan a los jefes del esquema, y el siguiente congreso encuentra el sistema intacto."
+        "El otro caso paralelo se llamó 'Los Niños': un grupo de congresistas que votaba en bloque a favor del gobierno de Pedro Castillo a cambio de que les dejaran nombrar a sus amigos en ministerios. La mecánica de fondo es la misma que la del corregidor: usar el puesto público como negocio privado. Lo que cambia en 493 años son las herramientas —antes barras de plata, hoy transferencias bancarias— y la velocidad de la denuncia, porque ahora todo se filma con celular. Lo que no cambia es el archivo final: la mayoría de los casos avanza lento, las sanciones rara vez llegan a los jefes del esquema, y el siguiente congreso encuentra el sistema intacto."
       ],
       sources: [
         "Fiscalía de la Nación — Carpetas fiscales caso 'Mochasueldos', 2022-2024.",
@@ -80,8 +98,21 @@ window.CORRUPCION_DATA = [
       "En tres años, Castelldosrius armó la red de contrabando francés más grande del Pacífico de aquella época. Su asesor cobraba el 25% de cada cargamento ilegal —solo en tres barcos, tres millones de pesos. Madrid lo separó del cargo en 1709, algo casi sin precedentes para un virrey. Pero ya era tarde: el cálculo final fue que en diez años los franceses se habían llevado cien millones de pesos en plata peruana."
     ],
     media: [
-      { kind: "portrait", label: "Castelldosrius", caption: "Manuel de Oms, virrey 1707-1710" },
-      { kind: "document", label: "Cargos del fiscal", caption: "Acusación del Consejo de Indias, 1709" }
+      {
+        kind: "portrait",
+        label: "Castelldosrius · 1707",
+        caption: "Manuel de Oms y de Santa Pau, I marqués de Castelldosrius (1651–1710). Llegó al Perú quebrado y en dos años montó la red de contrabando francés más grande del Pacífico. Retrato anónimo s.XVIII.",
+        src: "uploads/castelldosrius-virrey-retrato.jpg",
+        alt: "Retrato del marqués de Castelldosrius, virrey del Perú entre 1707 y 1710"
+      },
+      {
+        kind: "document",
+        bgMode: "paper",
+        label: "Frézier · París, 1716",
+        caption: "Portada de la 'Relation du voyage de la Mer du Sud' de Amédée-François Frézier, ingeniero militar enviado por Luis XIV a espiar los puertos peruanos (1712–1714). Dedicado al Duque de Orleans, Regente de Francia. París, 1716 — el manual del contrabando del que Castelldosrius cobraba el 25%.",
+        src: "uploads/castelldosrius-frezier-relation-1716.webp",
+        alt: "Portada del libro 'Relation du voyage de la Mer du Sud aux côtes du Chily et du Pérou' de Amédée-François Frézier, París 1716"
+      }
     ],
     extended: [
       "Felipe V, el primer rey Borbón de España, nombró a Castelldosrius virrey en 1702 como recompensa por su trabajo como embajador en Francia. Pero el viaje al Perú se demoró cuatro años por la guerra naval contra Inglaterra. Durante esa espera, Castelldosrius lo perdió casi todo: sus tierras en Barcelona cayeron en manos del enemigo, sus deudas crecieron y para cuando por fin se embarcó en 1706, viajaba acompañado de una corte enorme —familiares, sirvientes y dependientes franceses— que iba a tener que mantener en Lima.",
@@ -135,8 +166,21 @@ window.CORRUPCION_DATA = [
       "En 1662, una carta anónima al rey lo resumió perfectamente: 'las cartas que denunciaban a los funcionarios malos no llegaban al rey porque las entregaban a los mismos funcionarios que estaban siendo denunciados'. Tres siglos y medio después, la frase sigue sonando familiar."
     ],
     media: [
-      { kind: "document", label: "Expediente · Larecaja", caption: "Auto de visita archivado, c. 1702" },
-      { kind: "poster",   label: "Real Audiencia",        caption: "Sello de la Real Audiencia de Lima" }
+      {
+        kind: "document",
+        label: "Guamán Poma · La Audiencia · 1615",
+        caption: "La Real Audiencia dibujada por Felipe Guamán Poma de Ayala en 1615. El cronista indígena denunció desde adentro la jerarquía judicial: jueces y auditados, 'lobos y canes' del mismo rebaño. Nueva Corónica y Buen Gobierno, fol. 488 · Real Biblioteca Danesa, Copenhague.",
+        src: "uploads/visitas-audiencia-real-guaman-poma-1615.png",
+        alt: "Dibujo de la Real Audiencia (1615) por Felipe Guamán Poma de Ayala: el presidente y oidores en el centro, fiscal, alguacil y alcaldes alrededor"
+      },
+      {
+        kind: "poster",
+        bgMode: "light",
+        label: "Escudo colonial · Lima",
+        caption: "Escudo colonial de Lima otorgado por Carlos V (1537): tres coronas reales, águilas Habsburgo y el lema 'Hoc signum vere regum est'. Bajo este sello la Real Audiencia 'auditaba' a sus propios miembros.",
+        src: "uploads/visitas-escudo-lima-colonial.svg",
+        alt: "Antiguo escudo colonial de Lima con tres coronas doradas, dos águilas negras y lema en latín 'Hoc signum vere regum est'"
+      }
     ],
     extended: [
       "El sistema venía de la España medieval: cualquier funcionario, al terminar su cargo, debía pasar por un 'juicio de residencia' donde cualquier vecino podía presentar quejas en su contra. Era una idea buena. El problema estaba en los detalles. El juez que viajaba desde Lima para auditar al corregidor de un pueblo era hospedado, alimentado y agasajado por ese mismo corregidor durante semanas. Al final, escribía un informe favorable. Felipe Guamán Poma de Ayala, el cronista indígena, ya lo describía en 1615 con una metáfora cruda: el juez y el auditado eran 'lobos y canes' del mismo rebaño.",
@@ -186,9 +230,22 @@ window.CORRUPCION_DATA = [
       "Las reformas borbónicas subieron la alcabala —el impuesto al comercio dentro del virreinato— del 4% al 6%. Pero el Estado no lo cobraba directamente. Subastaba el cobro a particulares llamados 'asentistas': el que ofrecía más pagaba por adelantado y se quedaba con todo lo que recaudara durante su mandato. La tasa oficial era 6%. La que terminaba pagando el comerciante en la calle era 12% o 14%, una vez sumados los sobornos al cobrador local.",
       "El sistema enriqueció a un grupo cerrado de familias —Salas, Mendoza, Ureta— que rotaron los contratos durante décadas. Y acumuló un malestar popular que estalló en 1780 con la rebelión de Túpac Amaru II. La modernización fiscal de los Borbones creó, sin querer, su propio enemigo."
     ],
-    inline: { kind: "photo", label: "Aduana · Quito 1765", caption: "Protesta de los Estancos, grabado popular" },
+    inline: {
+      kind: "photo",
+      label: "Sangarará · 4 noviembre 1780",
+      caption: "Batalla de Sangarará: la primera gran victoria de la rebelión de Túpac Amaru II contra el ejército colonial. El malestar fiscal acumulado por las alcabalas y los asentistas borbónicos —tasa nominal 6%, tasa real 12-14%— estalló aquí en armas.",
+      src: "uploads/alcabalas-sangarara-tupac-amaru.jpg",
+      alt: "Pintura de la batalla de Sangarará (1780): Túpac Amaru II a caballo encabezando a los rebeldes indígenas frente a la iglesia en llamas"
+    },
     media: [
-      { kind: "document", label: "Asiento de alcabala", caption: "Subasta de cobro, archivo virreinal" }
+      {
+        kind: "poster",
+        bgMode: "light",
+        label: "Sello borbónico · papel sellado",
+        caption: "Escudo de armas de los Borbones impreso sobre papel sellado del virreinato. Bajo este timbre se firmaban las cédulas de alcabala y los contratos de asiento que subastaban el cobro de impuestos a particulares. El sello del rey legitimaba la corona y los corregidores cobraban el 14%.",
+        src: "uploads/alcabalas-escudo-borbon-papel-sellado.jpg",
+        alt: "Escudo de armas de la casa de Borbón impreso sobre papel sellado del virreinato del Perú, siglo XVIII"
+      }
     ],
     extended: [
       "España necesitaba plata urgente. Carlos III estaba pagando al mismo tiempo la Guerra de los Siete Años, la reconstrucción de su flota y la modernización de las colonias. La forma más rápida de conseguir dinero era subir los impuestos al comercio en América. La alcabala —un impuesto viejo, de origen medieval— pasó del 4% al 6%. Y se cambió la forma de cobrarla. En lugar de que un funcionario asalariado del Estado recaudara, la Corona subastaba el derecho. El que ganaba la subasta pagaba el monto ofrecido por adelantado a Madrid y se quedaba con todo lo que pudiera cobrar durante su periodo. A ese ganador se le llamaba 'asentista'.",
@@ -239,10 +296,28 @@ window.CORRUPCION_DATA = [
       "En 1758, España envió al Perú a uno de sus mejores hombres: Antonio de Ulloa, científico y marino, con la misión de poner orden en Huancavelica, la mina de mercurio más importante del imperio (el mercurio servía para procesar la plata). Lo que encontró fue un sistema de robo organizado: cuentas falsas, derrumbes provocados para esconder pérdidas, oficiales que vendían el mercurio por su cuenta. Y un soborno fijo de 10,000 pesos al año que el gobernador del lugar debía entregarle al virrey Amat.",
       "Ulloa se negó a pagar. Lo destituyeron en 1764. El soborno no estaba escrito en ningún papel oficial. Pero estaba tasado al centavo, como si fuera un impuesto más."
     ],
-    inline: { kind: "photo", label: "Huancavelica · siglo XVIII", caption: "Mina de Santa Bárbara, grabado de época" },
+    inline: {
+      kind: "photo",
+      label: "Carceleta · Mina Belén",
+      caption: "Carceleta colonial de la Mina del Mercurio (Mina Belén), Santa Bárbara, Huancavelica. Aquí se encerraba a los mineros mitayos que se negaban a entrar a la mina del azogue, llamada por los cronistas 'la mina de la muerte'.",
+      src: "uploads/amat-huancavelica-carceleta-mina.jpg",
+      alt: "Carceleta colonial de piedra en la mina de Santa Bárbara, Huancavelica — prisión donde se castigaba a los mitayos que se resistían al trabajo forzado"
+    },
     media: [
-      { kind: "portrait", label: "Virrey Amat y Junyent", caption: "Manuel Amat, virrey 1761-1776" },
-      { kind: "document", label: "Discurso · 1749", caption: "Discurso y reflexiones políticas, manuscrito" }
+      {
+        kind: "portrait",
+        label: "Virrey Amat · 1773",
+        caption: "Don Manuel de Amat y Junyent, virrey del Perú 1761–1776. Heredó un soborno tasado al centavo y destituyó al funcionario que se negó a pagarlo. Óleo de Pedro José Díaz, Lima 1773 · Museu Nacional d'Art de Catalunya, Barcelona.",
+        src: "uploads/amat-virrey-pedro-diaz-1773.jpg",
+        alt: "Retrato del virrey Manuel de Amat y Junyent en 1773 por el pintor peruano Pedro José Díaz, vestido de gala con la Cruz de San Genaro"
+      },
+      {
+        kind: "portrait",
+        label: "Antonio de Ulloa",
+        caption: "Antonio de Ulloa (1716–1795), marino y científico español. Gobernador-reformador de Huancavelica entre 1758 y 1764. Se negó a pagar el soborno tasado del cargo; el virrey Amat lo destituyó y lo desterró a Luisiana. Coautor del 'Discurso y reflexiones políticas' (1749).",
+        src: "uploads/amat-ulloa-retrato.jpg",
+        alt: "Retrato de Antonio de Ulloa, marino y reformador ilustrado español del siglo XVIII"
+      }
     ],
     extended: [
       "España, bajo los Borbones, intentó modernizar la administración de sus colonias entre 1700 y 1790. Subieron impuestos, reorganizaron las cuentas, redujeron la venta de cargos públicos. En teoría, el aparato debía cobrar lo justo y entregarlo entero. En la práctica, cobraba el doble: una tasa oficial que aparecía en los libros, y una tasa real —la que incluía los sobornos al funcionario, los regalos al corregidor, las comisiones al juez auditor y el 'premio' tradicional del virrey. Para arreglar todo eso, Madrid mandó al Perú a Antonio de Ulloa, marino científico que ya conocía bien el virreinato y que ya había escrito un informe secreto al rey detallando lo que estaba mal.",
@@ -294,9 +369,28 @@ window.CORRUPCION_DATA = [
       "El nuevo Estado peruano estaba quebrado. Dos enviados de San Martín fueron a Londres a pedir prestado y consiguieron 1.8 millones de libras con un banquero llamado Kinder. Pero entre comisiones, intereses adelantados y mal manejo, solo llegó al Perú la mitad. En 1826, el país declaró que no podía pagar. Fue el primer default de la historia republicana. Y así nació lo que Quiroz llamó 'la innovación hispanoamericana': usar la deuda externa para esconder corrupción."
     ],
     media: [
-      { kind: "photo",    label: "Callao · 1824",        caption: "Vista del puerto del Callao, acuarela" },
-      { kind: "document", label: "Empréstito inglés",    caption: "Bono del empréstito de 1824 (£1.2M)" },
-      { kind: "portrait", label: "Bernardo de Monteagudo", caption: "Ministro general, gobierno de Bolívar" }
+      {
+        kind: "portrait",
+        label: "Lord Cochrane",
+        caption: "Thomas Cochrane, X conde de Dundonald (1775–1860), almirante británico al servicio de la independencia chilena y peruana. Saqueó las reservas de plata del Callao como pago propio. Cuando San Martín le exigió devolverlas, respondió que era 'su salario de guerra'.",
+        src: "uploads/aduana-cochrane-retrato.jpg",
+        alt: "Retrato del almirante británico Thomas Cochrane, X conde de Dundonald, durante su servicio naval en Chile y Perú"
+      },
+      {
+        kind: "document",
+        bgMode: "paper",
+        label: "El Peruano · 1825",
+        caption: "Primera edición de El Peruano (1825), diario oficial fundado al año siguiente del empréstito de Londres. La república nació con 1.8 millones de libras de deuda y la mitad del dinero ya 'extraviada' antes de llegar al país.",
+        src: "uploads/aduana-el-peruano-1825.jpg",
+        alt: "Portada de la primera edición del diario oficial El Peruano, 1825"
+      },
+      {
+        kind: "portrait",
+        label: "Bernardo de Monteagudo",
+        caption: "Bernardo de Monteagudo (1789–1825), ministro general de San Martín y luego de Bolívar. Operó las confiscaciones de bienes realistas y la negociación con Cochrane. Retrato del siglo XIX.",
+        src: "uploads/aduana-monteagudo-retrato.jpg",
+        alt: "Retrato de Bernardo de Monteagudo, ministro general durante la independencia del Perú"
+      }
     ],
     extended: [
       "El 'saqueo patriota' tuvo tres etapas. Primero, las confiscaciones de Monteagudo entre 1821 y 1822: tomaron propiedades de españoles y criollos realistas valoradas en dos millones de pesos y las repartieron como premio entre los oficiales del ejército independentista. Saquearon también los tesoros de las iglesias, no para 'salvar la patria' sino —según los testimonios de la época— para pagar espías y obras públicas inútiles. Segundo, las expropiaciones de Bolívar entre 1824 y 1825 a los que se refugiaron en la fortaleza del Real Felipe del Callao. Bolívar fue 'agradecido' por un Congreso servil con más de un millón de pesos. Su ministro Sánchez Carrión recibió haciendas. Tercero, el almirante chileno Cochrane se llevó las reservas de plata peruanas como cobro por sus servicios militares.",
@@ -347,10 +441,29 @@ window.CORRUPCION_DATA = [
       "El guano era el petróleo del siglo XIX. Las islas frente a la costa peruana acumulaban toneladas de excremento de aves que valía oro como fertilizante en Europa. El Estado peruano era dueño, pero no sabía venderlo. Así que firmaba contratos con casas comerciales europeas —los 'consignatarios'— para que vendieran el guano por él a cambio de una comisión. La inglesa Gibbs dominó esos contratos durante dos décadas. Después llegó la 'Compañía Nacional' (Pardo, Canevaro, Barreda, Elías) que se quedó con el siguiente contrato sin licitación.",
       "Pero el escándalo más grave del período no fue el guano: fue la Consolidación de la deuda interna entre 1850 y 1854, durante el gobierno de José Rufino Echenique. En solo doce meses, la deuda 'reconocida' por el Estado pasó de 5 a 24 millones de pesos, gracias a expedientes falsos tramitados por la familia y los ministros del presidente. De ese dinero, el 16% fue directo a funcionarios corruptos, el 30% a intermediarios, y el 50% se 'lavó' convirtiéndolo en deuda externa nueva."
     ],
-    inline: { kind: "photo", label: "Islas de Chincha · 1860", caption: "Extracción de guano, fotografía estereoscópica" },
+    inline: {
+      kind: "photo",
+      label: "Chincha · 1865",
+      caption: "Las islas de Chincha en su pico extractivo: cargueros europeos esperando depósitos de guano. La fertilidad de las aves marinas peruanas financió el primer estado fiscal republicano. Dibujo de 1865.",
+      src: "uploads/consignatarios-chincha-guano-1865.jpg",
+      alt: "Islas de Chincha durante la extracción intensiva de guano hacia 1865, con cargueros europeos y trabajadores chinos en el muelle"
+    },
     media: [
-      { kind: "poster",   label: "Anthony Gibbs & Sons",  caption: "Aviso comercial, Londres, 1856" },
-      { kind: "portrait", label: "Domingo Elías",         caption: "Consignatario y candidato presidencial" }
+      {
+        kind: "photo",
+        bgMode: "dark",
+        label: "Depósito de guano",
+        caption: "Capas de guano de aves marinas acumuladas sobre las islas peruanas. El recurso que España extrajo en plata, la república independiente lo extrajo en excremento fosilizado.",
+        src: "uploads/consignatarios-deposito-guano.jpg",
+        alt: "Depósitos masivos de guano sobre las islas peruanas, fotografía histórica"
+      },
+      {
+        kind: "portrait",
+        label: "Domingo Elías",
+        caption: "Domingo Elías (1805–1867), consignatario del guano, hacendado y candidato presidencial. Encarnación del modelo: el contratista que controla la materia prima y luego compra al Estado.",
+        src: "uploads/consignatarios-domingo-elias.jpg",
+        alt: "Retrato fotográfico de Domingo Elías, consignatario del guano y político peruano del siglo XIX"
+      }
     ],
     extended: [
       "El sistema de consignaciones existió por una razón sencilla: el Estado peruano de 1842 no tenía la red comercial ni el personal técnico para vender guano directamente en Liverpool o Hamburgo. La solución fue contratar agentes europeos que adelantaban dinero al Estado y luego se cobraban con la venta. La comisión oficial era de 5% a 7%. La real, una vez sumados los 'gastos accesorios' (que nadie auditaba), subía al 15%. Estos agentes eran al mismo tiempo prestamistas, vendedores y operadores políticos. Gibbs y Murrieta funcionaban como bancos extraoficiales del Perú. Los consignatarios peruanos (Pardo, Canevaro, Barreda, Elías) se volvieron candidatos presidenciales o financistas de candidatos. En 1851 el cónsul estadounidense escribió que Echenique 'había gastado personalmente en ganar las elecciones mucho más de lo que iba a ganar como presidente'. Los consignatarios pusieron la diferencia y cobraron después.",
@@ -402,10 +515,29 @@ window.CORRUPCION_DATA = [
       "La Consolidación de la deuda interna empezó bien: era una reforma necesaria para ordenar los reclamos acumulados contra el Estado desde la independencia. Pero bajo el gobierno de José Rufino Echenique (1851-1855) se convirtió en el escándalo financiero mejor documentado de los primeros años de la República. En solo doce meses, la deuda 'reconocida' por el Estado pasó de 5 a 24 millones de pesos.",
       "Tres años después, otro funcionario llamado Mendiburu viajó a Londres y convirtió el 46% de esa deuda interna falsa en deuda externa nueva. La operación funcionó tan bien para los ladrones que se volvió, según Quiroz, 'la costosa innovación hispanoamericana': usar la deuda pública para lavar dinero de origen corrupto."
     ],
-    inline: { kind: "document", label: "Expediente Novoa", caption: "Vale de consolidación por 948,500 pesos" },
+    inline: {
+      kind: "document",
+      bgMode: "paper",
+      label: "Caricatura · Williez",
+      caption: "Caricatura política de Williez contra el gobierno de Echenique (c.1855). El expediente Novoa (948,500 pesos por una hacienda confiscada) y los Borbones del Sumario fueron caricaturizados antes de ser juzgados. Las cortes nunca llegaron.",
+      src: "uploads/consolidacion-caricatura-williez.jpg",
+      alt: "Caricatura política del siglo XIX contra el régimen de José Rufino Echenique"
+    },
     media: [
-      { kind: "portrait", label: "José Rufino Echenique", caption: "Presidente del Perú, 1851-1855" },
-      { kind: "portrait", label: "Juan Crisóstomo Torrico", caption: "Ministro de Guerra, operador del esquema" }
+      {
+        kind: "portrait",
+        label: "Echenique · 1851",
+        caption: "José Rufino Echenique (1808–1887), presidente del Perú 1851–1855. Bajo su gobierno la deuda 'reconocida' pasó de 5 a 24 millones de pesos en doce meses; el 16% fue a funcionarios, el 30% a intermediarios.",
+        src: "uploads/consolidacion-echenique-retrato.jpg",
+        alt: "Retrato del presidente peruano José Rufino Echenique en uniforme militar"
+      },
+      {
+        kind: "portrait",
+        label: "Torrico · ministro",
+        caption: "Juan Crisóstomo Torrico, ministro de Guerra y principal operador del esquema. Por sus manos pasó el expediente Novoa (948,500 pesos por una hacienda confiscada) entre muchos otros.",
+        src: "uploads/consolidacion-torrico-retrato.jpg",
+        alt: "Retrato de Juan Crisóstomo Torrico, militar y ministro peruano del siglo XIX"
+      }
     ],
     extended: [
       "La Ley del 16 de marzo de 1850 abrió un proceso para reconocer las deudas viejas que el Estado peruano tenía pendientes: confiscaciones de la guerra de independencia, préstamos forzosos, salarios no pagados a funcionarios, créditos del periodo colonial. La idea era razonable: ordenar décadas de reclamos. Pero la ley tenía dos defectos graves que después documentaría la Junta de Examen Fiscal. Primero, no exigía pruebas estrictas: cualquiera podía presentar un reclamo y ver si pasaba. Segundo, los certificados emitidos podían transferirse libremente, lo que los convirtió en objeto de especulación. Cuando Echenique asumió la presidencia en abril de 1851, el sistema estaba servido para abusos.",
@@ -459,8 +591,21 @@ window.CORRUPCION_DATA = [
       "El contrato firmado el 5 de julio incluyó un acuerdo secreto y un reparto previo. Antes de la firma, Dreyfus distribuyó acciones por 60 millones de francos entre peruanos clave para asegurar que el Congreso aprobara: el hijo del expresidente Echenique (100,000 francos), el diplomático Rivero (500,000), el cónsul Cisneros (190,000) y varios más. Cuando la Corte Suprema declaró el contrato inconstitucional en noviembre, el Ejecutivo simplemente la ignoró."
     ],
     media: [
-      { kind: "portrait", label: "Auguste Dreyfus",   caption: "Casa Dreyfus & Hnos., París" },
-      { kind: "document", label: "Contrato · 1869",   caption: "Foja primera del contrato Dreyfus" }
+      {
+        kind: "portrait",
+        label: "Auguste Dreyfus",
+        caption: "Auguste Dreyfus (1827–1897), jefe de la casa Dreyfus Frères et Cie., París. Distribuyó 60 millones de francos en acciones antes de firmar el contrato del guano para asegurar la aprobación del Congreso peruano.",
+        src: "uploads/dreyfus-auguste-retrato.jpg",
+        alt: "Retrato fotográfico de Auguste Dreyfus, financiero francés"
+      },
+      {
+        kind: "document",
+        bgMode: "paper",
+        label: "Contrato Dreyfus · 1869",
+        caption: "Foja del Contrato Dreyfus suscrito el 5 de julio de 1869 entre el gobierno peruano y la casa Dreyfus Frères. Declarado inconstitucional por la Corte Suprema en noviembre del mismo año; el Ejecutivo simplemente la ignoró.",
+        src: "uploads/dreyfus-contrato-portada.jpg",
+        alt: "Portada del Contrato Dreyfus de 1869 entre el gobierno peruano y la casa Dreyfus Frères et Cie de París"
+      }
     ],
     extended: [
       "Piérola tenía 25 años y era pariente lejano del expresidente Echenique, además de hijo del ministro de Hacienda del corrupto gobierno de 1852-53. Lo nombró Balta por recomendación directa de Echenique. La idea original del préstamo vino del abogado Fernando Palacios. Pero el Ejecutivo le añadió dos detalles importantes: contactar a Dreyfus desde diciembre de 1868 —antes de la licitación oficial— y mandar al hijo de Echenique a París con instrucciones de firmar lo que ya estaba pre-acordado. El contrato comprometía 2 millones de toneladas de guano, adelantos mensuales de 700,000 soles al gobierno, y la cobertura de la deuda externa heredada de 1865.",
@@ -512,10 +657,28 @@ window.CORRUPCION_DATA = [
       "Henry Meiggs era un constructor estadounidense que llegó al Perú en 1868. Llevaba dos cuadernos —uno verde, uno rojo— donde anotaba con detalle a qué autoridad sobornaba, cuánto y cuándo. Le contó a un banquero británico cómo funcionaba su método: 'dejar que las autoridades más altas se vendan y pongan su propio precio'. Después, simplemente sumaba lo pagado al costo total de la obra. El que terminaba pagando los sobornos era el Estado.",
       "Entre 1868 y 1871, Meiggs se quedó con siete contratos de ferrocarriles, 700 millas en total, por 120 millones de soles. Los sobornos sumaron más de 11 millones —entre el 8% y el 10% del costo total. El Estado pagaba con bonos que se vendían en Europa cada vez más baratos. En 1876 el Perú entró en default. Tres años después, sin reservas y sin barcos de guerra terminados, perdió la Guerra del Pacífico."
     ],
-    inline: { kind: "photo", label: "Ferrocarril Central · 1872", caption: "Inauguración del FC Lima–La Oroya" },
+    inline: {
+      kind: "photo",
+      label: "FC Central · Lima–Oroya",
+      caption: "El Ferrocarril Central del Perú (Lima–La Oroya), una de las siete obras que Meiggs adjudicó vía sobornos por más de 11 millones de soles. El Estado pagaba con bonos respaldados por guano que en Europa se cotizaban cada vez más bajos.",
+      src: "uploads/crisis-guano-fc-central.jpg",
+      alt: "Ferrocarril Central del Perú entre Lima y La Oroya, obra adjudicada al contratista Henry Meiggs en el siglo XIX"
+    },
     media: [
-      { kind: "portrait", label: "Henry Meiggs",    caption: "El 'Pizarro yanqui', contratista de ferrocarriles" },
-      { kind: "poster",   label: "Bonos · 1875",   caption: "Emisión de bonos respaldados por guano" }
+      {
+        kind: "portrait",
+        label: "Henry Meiggs",
+        caption: "Henry Meiggs (1811–1877), contratista estadounidense conocido como el 'Pizarro yanqui'. Llevaba dos cuadernos —uno verde, uno rojo— donde anotaba sobornos a autoridades peruanas. Recomendaba 'dejar que las autoridades más altas se vendan y pongan su propio precio'.",
+        src: "uploads/crisis-guano-meiggs-retrato.jpg",
+        alt: "Retrato fotográfico de Henry Meiggs, contratista estadounidense de ferrocarriles en el Perú"
+      },
+      {
+        kind: "portrait",
+        label: "José Balta · presidente",
+        caption: "José Balta (1814–1872), presidente del Perú durante el contrato Dreyfus y las obras de Meiggs. Fue asesinado en julio de 1872 en medio de la revolución de los hermanos Gutiérrez. La crisis del guano lo enterró con la república.",
+        src: "uploads/dreyfus-balta-presidente.jpg",
+        alt: "Retrato del presidente peruano José Balta"
+      }
     ],
     extended: [
       "Meiggs llegó al Perú en 1868 con respaldo de empresarios arequipeños y construyó el ferrocarril Arequipa-Mollendo con un arreglo extraordinariamente ventajoso: cobraba por milla construida, en efectivo, sin tener que poner garantías. Desde ahí armó su sistema de captura del proceso de contratos públicos. Un empresario llamado Manuel Argumaniz Muñoz, que postuló y perdió frente a Meiggs por el contrato del ferrocarril Jauja-Lima, dejó memorias inéditas que lo describen así: Meiggs ganaba 'echando oro hasta a los porteros del Ministerio'. Argumaniz cuenta también que una señora limeña 'con conexiones' lo visitó para sugerirle que pagara: era una costumbre tan arraigada que sin ella, no se conseguía nada.",
@@ -568,9 +731,28 @@ window.CORRUPCION_DATA = [
       "El contrato firmado en 1889, tras la derrota en la Guerra del Pacífico, perdonó 51 millones de libras de deuda externa peruana. A cambio, los acreedores se quedaron con los ferrocarriles del Estado por 66 años, los 3 millones de toneladas de guano que quedaban y 33 pagos anuales de 80,000 libras. Para que el Congreso lo aprobara hizo falta un decreto del Ejecutivo que reemplazó a los diputados opositores con elecciones especiales convocadas a propósito."
     ],
     media: [
-      { kind: "portrait", label: "Michael P. Grace",   caption: "Apoderado de los tenedores de bonos" },
-      { kind: "document", label: "Peruvian Corp.",     caption: "Acta de constitución, Londres 1890" },
-      { kind: "photo",    label: "FC del Sur",         caption: "Estación de Arequipa, c. 1895" }
+      {
+        kind: "portrait",
+        label: "Michael P. Grace",
+        caption: "Michael P. Grace (1842–1920), apoderado de los tenedores de bonos británicos y operador del contrato que lleva su nombre. Quiroz lo llamó 'un discípulo mejorado de Meiggs': donde Meiggs sobornaba a bulto, Grace operaba con cálculo, austeridad y relojes de oro como regalo.",
+        src: "uploads/grace-michael-retrato.jpg",
+        alt: "Retrato fotográfico de Michael P. Grace, operador del Contrato Grace en el Perú"
+      },
+      {
+        kind: "photo",
+        bgMode: "paper",
+        label: "W.R. Grace & Co. · Callao",
+        caption: "Nuevo local de W.R. Grace & Co. en el Callao (1926). Tres décadas después del Contrato, la firma ya era el operador comercial más grande del Perú: ferrocarriles, navieras, banca, azúcar, mercurio. Lo que empezó como rescate de deuda terminó como red de control.",
+        src: "uploads/grace-wr-co-callao-1926.png",
+        alt: "Edificio de la firma W.R. Grace & Co. en el Callao, fotografía de 1926"
+      },
+      {
+        kind: "photo",
+        label: "FC del Sur · Arequipa (hoy)",
+        caption: "Estación del Ferrocarril del Sur en Arequipa, fotografía de 2007. El edificio data de c.1870 — la misma estructura que el Contrato Grace cedió a la Peruvian Corporation en 1889. Los acreedores ingleses se quedaron con los ferrocarriles peruanos durante 66 años; el edificio sigue en pie, hoy operado por PeruRail.",
+        src: "uploads/grace-arequipa-estacion.jpg",
+        alt: "Edificio histórico de la estación de Arequipa, construido en el siglo XIX, fotografiado en 2007"
+      }
     ],
     extended: [
       "El contexto era brutal. El Perú había perdido la Guerra del Pacífico en 1883, su deuda externa estaba impaga desde 1876, Chile se había quedado con las provincias del salitre, Lima había estado ocupada dos años y medio, su flota estaba destruida. La élite económica se había agrupado durante la ocupación alrededor de Francisco García Calderón. Después de la guerra apareció Andrés Avelino Cáceres, el héroe militar de la resistencia en la sierra. González Prada lo describió con dos retratos: el héroe de Pucará y el presidente entregado a 'la rapiña casera'. El cónsul francés en Lima dejó por escrito en 1893 que el gobierno de Cáceres era un 'gobierno de bandidos'.",
@@ -621,10 +803,35 @@ window.CORRUPCION_DATA = [
       "Augusto B. Leguía gobernó el Perú durante once años (1919-1930) y convirtió al Estado en negocio familiar. El asesor estadounidense William Cumberland, al que el propio Leguía había contratado para dirigir el Banco Central, escribió después: 'Leguía permitió a todos sus amigos aprovecharse de la corrupción a sus anchas. Arruinó las finanzas del Perú como si él mismo hubiera sido el corrupto'.",
       "Los números son claros. La corrupción de los años veinte fue seis veces la de la década anterior y quince veces la de 1900-1909. Pasó del 28% al 72% del gasto público, y del 1.1% al 3.8% del PBI. El Oncenio de Leguía fue, sin margen para discusión, el periodo más corrupto del siglo XX peruano antes del fujimorato."
     ],
-    inline: { kind: "photo", label: "Lima · 1928", caption: "Inauguración de la av. Leguía (hoy Arequipa)" },
+    inline: {
+      kind: "photo",
+      label: "Firma · Constitución 1920",
+      caption: "Augusto B. Leguía firmando la Constitución de 1920. La carta magna fundacional del Oncenio: amplió las facultades del Ejecutivo, redibujó el calendario electoral a favor del presidente y abrió la puerta al endeudamiento masivo con Wall Street. Once años después, la mansión presidencial sería saqueada por la misma gente que vio esta firma.",
+      src: "uploads/leguia-firma-constitucion-1920.jpg",
+      alt: "Augusto B. Leguía firmando la Constitución del Perú de 1920, momento fundacional del Oncenio"
+    },
     media: [
-      { kind: "portrait", label: "Augusto B. Leguía", caption: "Retrato oficial, segunda presidencia" },
-      { kind: "poster",   label: "Patria Nueva",     caption: "Propaganda oficial del régimen" }
+      {
+        kind: "portrait",
+        label: "Augusto B. Leguía",
+        caption: "Augusto B. Leguía (1863–1932), presidente del Perú durante once años (1919–1930). Convirtió al Estado en negocio familiar. La corrupción de los años veinte multiplicó por 6 a la década anterior y por 15 a la de 1900–1909.",
+        src: "uploads/leguia-retrato-oficial.jpg",
+        alt: "Retrato oficial de Augusto B. Leguía, presidente del Perú entre 1919 y 1930"
+      },
+      {
+        kind: "photo",
+        label: "Plaza San Martín · 1921",
+        caption: "Construcción de la Plaza San Martín en Lima, 1921. Obra emblemática del Oncenio: financiada con deuda externa de Wall Street, ejecutada por la Foundation Company, con 'derecho' del 4% para el funcionario que aceleraba pagos.",
+        src: "uploads/leguia-plaza-san-martin-1921.jpg",
+        alt: "Plaza San Martín de Lima en construcción en 1921 durante el Oncenio de Leguía"
+      },
+      {
+        kind: "photo",
+        label: "Saqueo · 1930",
+        caption: "Saqueo de la casa de Leguía en Lima, agosto de 1930. La población irrumpió en la mansión presidencial al día siguiente de la caída del régimen. Once años de Patria Nueva terminaron así. Tres años después, las audiencias del Senado de EE.UU. expusieron las cuentas del hijo del presidente.",
+        src: "uploads/leguia-saqueo-casa-1930.jpg",
+        alt: "Saqueo de la residencia de Augusto B. Leguía en Lima tras su caída en agosto de 1930"
+      }
     ],
     extended: [
       "La 'Patria Nueva' de Leguía funcionaba con cuatro motores. Primero, un grupo de contratistas estadounidenses con trato preferente: la Foundation Company (obras urbanas y de saneamiento), Snare & Co. (carreteras y puertos), el ingeniero Charles W. Sutton (proyectos de riego). Los ministros eran intermediarios; el funcionario que aceleraba los pagos cobraba un 4% como 'derecho'. Segundo, deuda masiva con bancos de Nueva York: 106 millones de dólares en bonos solo entre 1927 y 1928. Tercero, la familia del presidente directamente colocada en los flujos de dinero. Cuarto, una policía secreta dirigida por el 'doctor' Fernández Oliva y un ministro de Gobierno apodado 'El Tigre' (primo del presidente) que silenciaba a los críticos.",
@@ -676,8 +883,22 @@ window.CORRUPCION_DATA = [
       "Catorce años después, el 13 de agosto de 1968, el funcionario peruano Carlos Loret de Mola anunció en televisión que faltaba una página del contrato firmado con IPC: la famosa 'página 11', donde se establecía el precio que la empresa pagaba por el petróleo. Real o fabricado, el escándalo le dio al general Velasco Alvarado la justificación para dar un golpe de Estado el 3 de octubre. Pero según Quiroz, el motivo verdadero fue otro: enterrar una investigación sobre contrabando que comprometía a la cúpula del propio ejército."
     ],
     media: [
-      { kind: "photo",    label: "Refinería Talara",   caption: "Refinería de la IPC, Talara, c. 1953" },
-      { kind: "document", label: "Página once",        caption: "Anexo desaparecido del Acta de Talara" }
+      {
+        kind: "photo",
+        bgMode: "dark",
+        label: "Refinería · Talara (hoy)",
+        caption: "Refinería de Talara, Piura, fotografía de 2014 tomada por EITI (la iniciativa global de transparencia en industrias extractivas). Sobre estos mismos pozos operó la International Petroleum Company entre 1913 y 1968 pagando regalías del 2%, frente al 50% que cobraban Venezuela y México. La 'página once' detonó la expropiación; las instalaciones quedaron, los términos cambiaron.",
+        src: "uploads/talara-refineria.jpg",
+        alt: "Vista aérea de la refinería de Talara, Piura, en 2014, hoy operada por Petroperú"
+      },
+      {
+        kind: "document",
+        bgMode: "paper",
+        label: "Talara · Estampilla 1936",
+        caption: "Estampilla peruana de 1936 con la torre petrolera de Talara. Cuando se imprimió, la International Petroleum Company ya operaba los yacimientos peruanos pagando regalías del 2%. Treinta y dos años después, la 'página once' justificaría el golpe de Velasco.",
+        src: "uploads/talara-stamp-1936.jpg",
+        alt: "Estampilla peruana de 1936 con la imagen de un pozo petrolero en Talara"
+      }
     ],
     extended: [
       "Antes de la 'página 11' hay otro escándalo más grande que Quiroz considera el verdadero detonante del golpe: el contrabando masivo a través de barcos de la marina peruana durante el primer gobierno de Belaúnde (1963-1968). En febrero de 1968, la revista Caretas y luego el diario El Comercio destaparon los aterrizajes clandestinos de la empresa Ripsa S.A. en pistas del desierto al sur de Lima. Una comisión de diputados encabezada por el aprista Héctor Vargas Haya recibió más de 500 páginas de denuncias. Vargas Haya calculó en su libro 'Contrabando' (1976) que entre 1963 y 1967 se perdieron por evasión y soborno aduanero unos 11,800 millones de soles anuales, o unos 440 millones de dólares al año. Eso era el 14% o 15% del ingreso nacional anual.",
@@ -730,8 +951,20 @@ window.CORRUPCION_DATA = [
       "EPSA (alimentos), Pescaperú, Petroperú, Mineroperú, ECASA y muchas otras siglas controlaron sectores enteros de la economía sin auditoría real: el Congreso estaba cerrado y la prensa había sido expropiada en 1974. Cuando estalló el escándalo de EPSA en octubre de 1974, arrestaron a más de cien empleados y renunciaron dos ministros, pero las pérdidas ya las habían pagado los ciudadanos."
     ],
     media: [
-      { kind: "poster",   label: "ENCI · 1976",       caption: "Logo institucional de la empresa estatal" },
-      { kind: "photo",    label: "Cola por aceite",   caption: "Lima, fila de abastecimiento, 1977" }
+      {
+        kind: "portrait",
+        label: "Velasco · 1971",
+        caption: "Juan Velasco Alvarado (1909–1977), presidente del Gobierno Revolucionario de la Fuerza Armada entre 1968 y 1975. Cerró el Congreso, expropió la prensa y nacionalizó la economía. La corrupción del docenio militar alcanzó el 42% del gasto público — el porcentaje más alto del siglo XX peruano.",
+        src: "uploads/enci-velasco-1971.jpg",
+        alt: "Retrato oficial del general Juan Velasco Alvarado en 1971, presidente del Gobierno Revolucionario peruano"
+      },
+      {
+        kind: "portrait",
+        label: "Tantaleán Vanini · Pescaperú",
+        caption: "Gral. Javier Tantaleán Vanini, jefe de Pescaperú y miembro del círculo de Velasco. Gastó fondos de la empresa estatal en jets privados, un equipo de fútbol (Defensor Lima) y lujos personales. El caso paradigmático de la captura del Estado bajo el docenio militar: una empresa pública convertida en cuenta corriente del general que la presidía.",
+        src: "uploads/enci-tantalean-vanini.jpg",
+        alt: "Retrato del general Javier Tantaleán Vanini, jefe de Pescaperú durante el gobierno militar peruano"
+      }
     ],
     extended: [
       "El golpe militar de 1968 cerró el Congreso. El Ejecutivo asumió por decreto todo el poder legislativo y judicial. Reorganizó la Corte Suprema con una ley inconstitucional que le permitía al propio gobierno nombrar a los jueces. Y en 1974 expropió todos los medios de comunicación masivos. Sin Congreso, sin prensa libre y con jueces controlados, denunciar la corrupción era prácticamente imposible. Quiroz lo resumió así: 'destapar escándalos en estas condiciones quedó limitado por el control dictatorial del Poder Judicial y los medios'. La idea de 'espíritu de cuerpo' dentro del ejército impedía que un oficial denunciara a otro.",
@@ -783,10 +1016,30 @@ window.CORRUPCION_DATA = [
       "Alan García llegó a la presidencia en julio de 1985 con 36 años, el respaldo entusiasta del APRA —que ganaba el Ejecutivo por primera vez en su historia— y la promesa de 'salvar al Perú'. Cinco años después, dejaba el cargo con una inflación acumulada de más de un millón por ciento, la deuda externa en default, una guerra interna descontrolada y una lista de investigaciones en su contra que iban a tardar tres décadas en cerrarse.",
       "Los expedientes principales fueron tres: el caso BCCI (un soborno de 3 millones de dólares por depositar reservas del Banco Central en un banco de Panamá), los aviones Mirage 2000 negociados con el traficante de armas Abdul-Rahman El-Assir, y la red de financiamiento partidario dirigida por su ministro del Interior Agustín Mantilla, con 6 millones de dólares en cuentas en las Islas Vírgenes a través de un proveedor israelí de armas."
     ],
-    inline: { kind: "photo", label: "Lima · 1989", caption: "Marcha contra la inflación, plaza San Martín" },
+    inline: {
+      kind: "photo",
+      bgMode: "light",
+      label: "5 000 000 intis · 1991",
+      caption: "Billete de 5 millones de intis emitido en 1991. La hiperinflación del primer aprismo borró la moneda: en cinco años, la inflación acumulada superó el millón por ciento. Cada uno de estos billetes valía menos que el papel en el que se imprimía.",
+      src: "uploads/primer-garcia-cinco-millones-intis.jpg",
+      alt: "Billete peruano de 5 millones de intis emitido en 1991 durante la hiperinflación del primer gobierno aprista"
+    },
     media: [
-      { kind: "portrait", label: "Alan García",     caption: "Mensaje a la nación, 1987" },
-      { kind: "portrait", label: "A. Mantilla",     caption: "Ministro del Interior, 1987-1990" }
+      {
+        kind: "photo",
+        label: "Alan García · Moncloa · 1987",
+        caption: "Alan García con Felipe González en el Palacio de la Moncloa, 30 de enero de 1987. Año y medio antes del estallido del caso BCCI, García recorría capitales europeas presentándose como el líder joven del 'no pago' de la deuda externa. Llegó a los 36 años prometiendo 'salvar al Perú'; dejó el país con un millón por ciento de inflación acumulada y tres procesos abiertos: BCCI, Mirage y Mantilla.",
+        src: "uploads/primer-garcia-moncloa-1987.jpg",
+        alt: "Alan García abrazando al presidente español Felipe González en el Palacio de la Moncloa, 30 de enero de 1987, durante el primer gobierno aprista"
+      },
+      {
+        kind: "poster",
+        bgMode: "light",
+        label: "1 000 000 intis · 1990",
+        caption: "Billete de un millón de intis (1990). La inflación de los años 1985–1990 fue, según Quiroz, una de las dos peores del siglo XX peruano. La moneda 'inti' fue reemplazada por el 'nuevo sol' al año siguiente.",
+        src: "uploads/primer-garcia-millon-intis-1990.jpg",
+        alt: "Billete peruano de un millón de intis de 1990, símbolo de la hiperinflación del primer gobierno de Alan García"
+      }
     ],
     extended: [
       "El gobierno aprista de 1985-1990 combinó dos estrategias. Por un lado, una política económica fuera de los manuales: el Perú solo pagaría el 10% de sus exportaciones como deuda externa, habría múltiples tipos de cambio controlados, subsidios cruzados, monopolio estatal de la compra de dólares. Por otro lado, un sistema de favores para un grupo cerrado de empresarios conocido como 'los doce apóstoles'. La estrategia funcionó dos años: el PBI creció 9.5% en 1986 y 6.9% en 1987. Después colapsó. La inflación, que había estado en 60% anual, pasó a más del 7,000% para 1990. Antes del colapso, el sistema produjo casos de corrupción que tardarían décadas en investigarse.",
@@ -836,13 +1089,32 @@ window.CORRUPCION_DATA = [
     era: "Transición democrática",
     type: "Captura del Estado",
     summary: [
-      "El plan venía de antes. En 1988, un grupo de oficiales militares había diseñado un golpe contra Alan García que finalmente no se ejecutó. Vladimiro Montesinos —abogado de narcotraficantes, excapitán expulsado del Ejército en 1978, informante de la CIA en los años setenta— tomó ese plan, le cambió dos elementos y lo aplicó cuatro años después con otro presidente.",
-      "Los cambios de Montesinos fueron: políticas económicas liberales en lugar de programas militares, y una 'democracia dirigida' (con fachada democrática) en lugar de una dictadura abierta. El 5 de abril de 1992, Fujimori disolvió el Congreso, intervino el Poder Judicial y le entregó al SIN (Servicio de Inteligencia Nacional) el manejo diario del Estado. Las mismas instituciones que defendieron al Perú contra Sendero Luminoso entre 1992 y 1995 fueron, en paralelo, las que montaron el sistema de corrupción más extenso documentado de la historia republicana."
+      "El autogolpe del 5 de abril de 1992 no fue solo una crisis institucional. Fue el acto legal que habilitó la red de corrupción más grande y mejor documentada de la historia republicana. Fujimori disolvió el Congreso, intervino el Poder Judicial y le entregó al SIN —Servicio de Inteligencia Nacional— el manejo diario del Estado. Sin contrapesos, sin fiscalía, sin prensa libre y sin Congreso, el camino quedó abierto.",
+      "Entre 1992 y el año 2000, el círculo de Fujimori desvió aproximadamente 404 millones de dólares; su asesor Vladimiro Montesinos acumuló otros 246 millones en cuentas en Suiza y paraísos fiscales. Las cifras que Quiroz reconstruyó: el 50% del gasto público perdido en corrupción, 4.5% del PBI, entre 14,000 y 20,000 millones de dólares de costo medio anual. El régimen no cayó por presión institucional: cayó porque Montesinos grababa todas sus reuniones como póliza personal —los 2,300 'vladivideos'— y uno de ellos se filtró el 14 de septiembre del 2000."
     ],
-    inline: { kind: "photo", label: "5 de abril · 1992", caption: "Tanques frente al Congreso de la República" },
+    inline: {
+      kind: "photo",
+      label: "Congreso de la República",
+      caption: "El Palacio del Congreso de la República, Lima. La madrugada del 5 de abril de 1992 los tanques rodearon este edificio mientras Fujimori anunciaba la disolución por cadena nacional. Bajo la 'emergencia', el SIN tomó el manejo diario del Estado.",
+      src: "uploads/autogolpe-congreso-edificio.jpg",
+      alt: "Edificio del Palacio del Congreso de la República del Perú en Lima"
+    },
     media: [
-      { kind: "portrait", label: "A. Fujimori",      caption: "Mensaje a la nación, 5 abr 1992" },
-      { kind: "document", label: "Decreto Ley 25418", caption: "Decreto de 'gobierno de emergencia'" }
+      {
+        kind: "portrait",
+        label: "A. Fujimori",
+        caption: "Alberto Fujimori, presidente del Perú 1990–2000. El 5 de abril de 1992 disolvió el Congreso, intervino el Poder Judicial y entregó el manejo del Estado al SIN de Montesinos. Diez años después, los Vladivideos mostrarían el resultado.",
+        src: "uploads/autogolpe-fujimori-retrato.jpg",
+        alt: "Retrato del presidente Alberto Fujimori del Perú"
+      },
+      {
+        kind: "document",
+        bgMode: "paper",
+        label: "El Peruano · gazette",
+        caption: "Diario oficial El Peruano (1976). El Decreto Ley 25418 del 6 de abril de 1992 —'gobierno de emergencia y reconstrucción nacional'— fue publicado en este diario al día siguiente del autogolpe. Toda la arquitectura constitucional del Perú quedó suspendida en un boletín.",
+        src: "uploads/autogolpe-el-peruano-1976.png",
+        alt: "Portada del diario oficial El Peruano usado como ejemplo de gaceta gubernamental peruana"
+      }
     ],
     extended: [
       "El autogolpe se planeó en el cuartel general del ejército. El general José Valdivia (comandante de la Región Militar de Lima) y el coronel Alberto Pinto Cárdenas (jefe de inteligencia del ejército) ejecutaron las demostraciones de fuerza la noche del domingo 5 de abril mientras Fujimori transmitía un mensaje grabado por televisión. Los comandantes militares de otras regiones fueron convocados a Lima esa misma noche, como precaución contra un contragolpe. El Congreso quedó cerrado indefinidamente; el Poder Judicial intervenido por más de veinte días; las sedes de los principales medios ocupadas casi dos días. Y los archivos del Palacio de Justicia y el Ministerio Público —que contenían información sobre casos del primer García y del régimen militar anterior— fueron confiscados y llevados a un lugar secreto donde 'nunca volvieron a aparecer'.",
@@ -895,8 +1167,21 @@ window.CORRUPCION_DATA = [
       "El archivo final, recuperado en operaciones sucesivas, incluyó cerca de 2,300 videos analizados por el Congreso y otros 700 bajo investigación judicial. Documentaron la compra de magistrados (la fiscal Blanca Nélida Colán, el juez supremo Alejandro Rodríguez Medrano), de dueños de canales de televisión (los Crousillat, Schütz, los hermanos Winter, Delgado Parker, Calmell del Solar) y de 54 congresistas oficialistas y tránsfugas."
     ],
     media: [
-      { kind: "video",    label: "Kouri–Montesinos",   caption: "Sala del SIN, 5 may 2000" },
-      { kind: "portrait", label: "V. Montesinos",     caption: "Asesor presidencial, jefe de facto del SIN" }
+      {
+        kind: "document",
+        bgMode: "paper",
+        label: "Plan Verde · 1989",
+        caption: "Fragmento del 'Plan Verde', informe de inteligencia militar de 1989 que diseñó el golpe que finalmente operaron Fujimori y Montesinos en 1992. La hoja de coordinación final muestra que el SIN era el cerebro: el presidente, la cara.",
+        src: "uploads/vladivideos-plan-verde.jpg",
+        alt: "Documento del Plan Verde, hoja de coordinación de inteligencia militar peruana de 1989"
+      },
+      {
+        kind: "photo",
+        label: "Memoria callejera · Lima 2012",
+        caption: "Sticker con el rostro de Montesinos pegado en un hidrante de Miraflores, Lima (2012). 'USURA-TQC' juega con su nombre y su condena por usura. Doce años después de la caída del régimen, el asesor presidencial cumplía múltiples condenas firmes y su cara seguía circulando por las calles como advertencia. La memoria urbana es la última instancia.",
+        src: "uploads/vladivideos-usura-doc-graffiti.jpg",
+        alt: "Sticker callejero de estilo propaganda con el rostro de Vladimiro Montesinos y el texto USURA-TQC pegado en un hidrante rojo en Miraflores, Lima, 2012"
+      }
     ],
     extended: [
       "Los sobornos documentados por los Vladivideos tocaron prácticamente todas las instituciones del Estado. Magistrados: la fiscal de la Nación Blanca Nélida Colán archivó sistemáticamente todas las acusaciones contra Montesinos durante diez años; el juez supremo Alejandro Rodríguez Medrano convocaba a otros jueces al SIN para que dictaran sentencias según las instrucciones del asesor; cerca de cincuenta jueces de cortes superiores y provinciales colaboraron con la red. Organismos electorales: José Portillo (jefe de la ONPE) y Alipio Montes de Oca (jefe del JNE) visitaban a Montesinos en el SIN regularmente. Congreso: pagos mensuales de 10,000 a 20,000 dólares a parlamentarios oficialistas. Al congresista Alberto Kouri y a otros tránsfugas, después de las elecciones del 2000, les pagaron 60,000 dólares por cambiar de bancada.",
@@ -949,8 +1234,21 @@ window.CORRUPCION_DATA = [
       "El gabinete completo del primer ministro Jorge del Castillo renunció dos días después. La fiscalía abrió investigación. Los implicados se fueron quedando libres por embajadas, demoras y prescripciones. Quince años después no hay ni una sola sentencia firme. Es la versión 2008 de la misma mecánica que operaba en 1869 con el Contrato Dreyfus: vender la concesión de un recurso estratégico antes de hacer el proceso oficial."
     ],
     media: [
-      { kind: "video",    label: "Cuarto Poder · 5 oct 2008", caption: "Emisión de los petroaudios" },
-      { kind: "portrait", label: "Rómulo León Alegría",       caption: "Operador aprista, ex-ministro de Pesquería" }
+      {
+        kind: "photo",
+        bgMode: "dark",
+        label: "Petroaudios · 5 oct 2008",
+        caption: "Imagen difundida con la emisión de los petroaudios por el programa Cuarto Poder, 5 de octubre de 2008. Las grabaciones de Rómulo León negociando porcentajes sobre concesiones petroleras con la noruega Discover Petroleum tumbaron al gabinete completo.",
+        src: "uploads/petroaudios-cuarto-poder.jpg",
+        alt: "Fotograma de los petroaudios emitidos por Cuarto Poder en octubre de 2008"
+      },
+      {
+        kind: "portrait",
+        label: "Alan García · 2008",
+        caption: "Alan García durante su segundo gobierno (2006–2011). Los petroaudios estallaron en su quinto año y borraron a su gabinete completo. El operador era Rómulo León Alegría, ex-ministro suyo del primer gobierno y compañero de partido desde 1985.",
+        src: "uploads/primer-garcia-retrato.jpg",
+        alt: "Retrato del presidente peruano Alan García Pérez"
+      }
     ],
     extended: [
       "El esquema descubierto por los audios involucraba cinco lotes petroleros costa afuera que Perú-Petro iba a adjudicarle en 2008 a Discover Petroleum, una empresa noruega que había llegado al Perú dos años antes con poca experiencia técnica pero con buenos contactos políticos. Las grabaciones —obtenidas por el contraalmirante (r) Manuel Núñez como parte de una pelea interna en el sector y entregadas a la prensa— capturaron a Rómulo León Alegría (ex-ministro de Pesquería de García, operador histórico del partido) negociando porcentajes con el ejecutivo Alberto Quimper. León hablaba de pagos a 'amigos del Presidente', mencionaba a 'Albertito' (Quimper, que era presidente de Perú-Petro) y a otros funcionarios.",
@@ -1002,10 +1300,30 @@ window.CORRUPCION_DATA = [
       "Cuando la Policía Federal de Brasil destapó en marzo de 2014 el 'Caso Lava Jato' contra la constructora Odebrecht y otras empresas, nadie imaginaba que el caso más documentado iba a ser el peruano. En 2016, los ejecutivos brasileños firmaron un acuerdo de colaboración con la fiscalía y confesaron pagos por al menos 29 millones de dólares a funcionarios peruanos entre 2005 y 2014.",
       "El alcance es histórico: cinco presidentes implicados (Toledo, García, Humala, Kuczynski, y la candidata Keiko Fujimori). Cuatro de ellos pasaron por prisión preventiva o estuvieron detenidos en algún momento del proceso. Alan García se suicidó en abril de 2019 cuando los fiscales llegaron a detenerlo. Alejandro Toledo fue condenado en octubre de 2024 a veinte años de cárcel."
     ],
-    inline: { kind: "photo", label: "Interoceánica Sur", caption: "Tramo 2 de la Interoceánica, 2010" },
+    inline: {
+      kind: "photo",
+      bgMode: "dark",
+      label: "Lava Jato · montaje",
+      caption: "Operación Lava Jato: sede de Petrobras, Policía Federal, Sérgio Moro, Deltan Dallagnol y el logotipo de Odebrecht. La trama brasileña que destapó 29 millones de dólares en sobornos confesados a funcionarios peruanos entre 2005 y 2014.",
+      src: "uploads/lavajato-montaje.jpg",
+      alt: "Montaje visual de la Operación Lava Jato: edificios de Petrobras, Policía Federal de Brasil, Sérgio Moro y logo de Odebrecht"
+    },
     media: [
-      { kind: "poster",   label: "Odebrecht",         caption: "Logotipo corporativo de la constructora" },
-      { kind: "portrait", label: "M. Odebrecht",      caption: "Marcelo Odebrecht ante la PGR brasileña" }
+      {
+        kind: "poster",
+        bgMode: "light",
+        label: "Odebrecht · logo",
+        caption: "Logotipo corporativo de Odebrecht (2016). La 'División de Operaciones Estructuradas' que pagó sobornos en medio continente operaba como una unidad formal dentro de esta marca.",
+        src: "uploads/lavajato-odebrecht-logo.png",
+        alt: "Logotipo corporativo de la constructora brasileña Odebrecht"
+      },
+      {
+        kind: "portrait",
+        label: "Marcelo Odebrecht",
+        caption: "Marcelo Bahia Odebrecht, CEO de la constructora homónima y operador de la 'División de Operaciones Estructuradas': la caja paralela que pagaba sobornos a funcionarios de medio continente.",
+        src: "uploads/lavajato-odebrecht-retrato.jpg",
+        alt: "Retrato fotográfico de Marcelo Bahia Odebrecht, CEO de Odebrecht"
+      }
     ],
     extended: [
       "La 'Caja 2' de Odebrecht era una división formal de la empresa, dirigida desde 2006 por la llamada 'División de Operaciones Estructuradas' bajo Marcelo Odebrecht. Manejaba una caja paralela que se alimentaba con sobreprecios en contratos públicos —entre el 3% y el 5% del valor adjudicado— y se usaba para pagar sobornos a funcionarios y comisiones a operadores políticos. Los pagos viajaban a cuentas en Antigua, Barbados, Andorra y Suiza, controladas por testaferros como Josef Maiman, Adolfo Toledo Manrique (hermano del expresidente) y Jorge Barata, el jefe local de Odebrecht en Lima durante una década.",
@@ -1058,8 +1376,21 @@ window.CORRUPCION_DATA = [
       "El escándalo no fue una excepción del sistema: fue el sistema operando con normalidad. Al ciudadano común le tocaba la cola, la cifra de muertos y la incertidumbre. Al funcionario le tocaba el acceso por tener el cargo. La indignación pública que ya había derrocado al presidente Manuel Merino en noviembre de 2020 se profundizó y terminó, cuatro meses después, en el voto que llevó a Pedro Castillo a la presidencia."
     ],
     media: [
-      { kind: "document", label: "Lista de 487",      caption: "Padrón filtrado de vacunados irregulares" },
-      { kind: "photo",    label: "Plaza San Martín",  caption: "Marchas de noviembre 2020" }
+      {
+        kind: "photo",
+        bgMode: "light",
+        label: "Sinopharm · vacuna",
+        caption: "Vial de la vacuna Sinopharm contra el COVID-19. De los 1,200 viales del ensayo clínico que llegaron al Perú entre septiembre y diciembre de 2020, 487 dosis 'extra' acabaron en presidentes, ministros, embajadores y allegados — antes que en cualquier trabajador de salud.",
+        src: "uploads/vacunagate-sinopharm-vacuna.jpg",
+        alt: "Vial de la vacuna Sinopharm contra el COVID-19, fabricada en China"
+      },
+      {
+        kind: "portrait",
+        label: "Vizcarra · primer vacunado",
+        caption: "Martín Vizcarra, presidente del Perú 2018–2020. Recibió dosis de Sinopharm en secreto en octubre de 2020 mientras aún era presidente y mientras el sistema sanitario peruano enfrentaba el colapso. La primera dosis fuera de protocolo abrió la lista de los 487. El Congreso lo inhabilitó por diez años en 2021 por este caso.",
+        src: "uploads/vacunagate-vizcarra-2018.jpg",
+        alt: "Retrato oficial del presidente Martín Vizcarra del Perú en 2018"
+      }
     ],
     extended: [
       "La cronología fue así. En enero de 2020 llegó al Perú la farmacéutica china Sinopharm para hacer ensayos clínicos de su candidata vacuna BBIBP-CorV. La Universidad Peruana Cayetano Heredia (UPCH) era la contraparte académica. Hacia octubre de 2020 —cuando el resto del país enfrentaba la segunda ola con el sistema de salud colapsado y oxígeno racionado— las dosis 'de cortesía' empezaron a circular dentro del círculo presidencial. El expresidente Vizcarra, ya inhabilitado por el Congreso pero todavía influyente, fue vacunado el 2 de octubre. Su esposa Maribel Díaz también. La operación se hizo con discreción administrativa: la Cancillería estaba negociando en paralelo con Sinopharm la compra oficial de la vacuna, lo que ponía a los funcionarios involucrados en un evidente conflicto de interés.",

@@ -44,6 +44,26 @@ body {
 button { font-family: inherit; cursor: pointer; }
 img { max-width: 100%; display: block; }
 
+/* Ocultar scrollbars internos visualmente — mantener funcionalidad de mouse wheel, touch y teclado.
+   El scrollbar principal del navegador (html/body) se mantiene. */
+.col-left,
+.scroll-area,
+.detail__body,
+.drawer__body,
+.lightbox {
+  scrollbar-width: none;        /* Firefox */
+  -ms-overflow-style: none;     /* IE / Edge legacy */
+}
+.col-left::-webkit-scrollbar,
+.scroll-area::-webkit-scrollbar,
+.detail__body::-webkit-scrollbar,
+.drawer__body::-webkit-scrollbar,
+.lightbox::-webkit-scrollbar {
+  display: none;                /* Chrome, Safari, WebKit */
+  width: 0;
+  height: 0;
+}
+
 /* grano global sutil */
 body::before {
   content: "";
@@ -347,20 +367,9 @@ body::before {
 }
 .case.is-hidden { display: none; }
 
-/* hover / click affordance: todo el caso es clickeable */
-.case { cursor: pointer; }
-.case::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: transparent;
-  pointer-events: none;
-  transition: background 0.2s ease;
-}
-.case:hover::after {
-  background: rgba(168, 35, 28, 0.025);
-}
-.case:hover .case__title { color: var(--accent); }
+/* hover / click affordance: solo el título-botón y "Leer ficha" abren la ficha */
+.case { cursor: default; }
+.case__lede { cursor: text; }
 .case__readmore {
   margin-top: 28px;
   display: inline-flex;
@@ -440,6 +449,35 @@ body::before {
   text-transform: uppercase;
   margin: 0 0 28px;
   text-wrap: balance;
+}
+.case__title-btn {
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  text-align: left;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  display: inline;
+  text-decoration: none;
+  background-image: linear-gradient(var(--accent), var(--accent));
+  background-size: 0% 2px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  transition: color 0.2s ease, background-size 0.3s ease;
+}
+.case__title-btn:hover,
+.case__title-btn:focus-visible {
+  color: var(--accent);
+  background-size: 100% 2px;
+  outline: none;
+}
+.case__title-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
 }
 
 .case__lede {
@@ -531,6 +569,122 @@ body::before {
   position: absolute;
   inset: 0;
   z-index: 2;
+}
+
+/* Imagen real dentro del placeholder — tratamiento editorial Nivel 1 */
+.ph__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 38% 50%;
+  z-index: 1;
+  filter: grayscale(0.65) contrast(1.18) brightness(0.9) sepia(0.18) saturate(0.85);
+}
+.ph__tint {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background:
+    radial-gradient(120% 90% at 50% 45%, rgba(10,8,7,0) 55%, rgba(10,8,7,0.7) 100%),
+    linear-gradient(180deg, rgba(10,8,7,0.18) 0%, rgba(10,8,7,0) 35%, rgba(10,8,7,0) 70%, rgba(10,8,7,0.6) 100%);
+}
+.ph__tint::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--accent);
+  mix-blend-mode: multiply;
+  opacity: 0.14;
+}
+.ph--has-image { background: #0a0807; }
+.ph--has-image .ph__shape { display: none; }
+.ph--has-image .ph__grain { opacity: 0.55; }
+/* ocultar pseudo-decoraciones de cada kind cuando hay imagen real */
+.ph--has-image.ph--portrait::before,
+.ph--has-image.ph--document::before,
+.ph--has-image.ph--document::after,
+.ph--has-image.ph--poster::before { display: none !important; }
+/* documento con imagen: mostrar completo, fondo crema visible alrededor */
+.ph--has-image.ph--document { background: #ECE6D2; }
+.ph--has-image.ph--document .ph__img {
+  object-fit: contain;
+  filter: contrast(1.1) brightness(0.95) sepia(0.05);
+}
+.ph--has-image.ph--document .ph__tint {
+  background:
+    radial-gradient(120% 90% at 50% 45%, rgba(20,15,10,0) 60%, rgba(20,15,10,0.25) 100%);
+}
+.ph--has-image.ph--document .ph__label {
+  color: var(--paper);
+  background: rgba(20,15,10,0.7);
+}
+
+/* poster con imagen (escudos heráldicos, sellos): fondo oscuro para que respiren los colores */
+.ph--has-image.ph--poster {
+  background:
+    radial-gradient(120% 90% at 50% 45%, #1c1814 0%, #0e0b08 100%);
+}
+.ph--has-image.ph--poster .ph__img {
+  object-fit: contain;
+  padding: 8% 12%;
+  filter: drop-shadow(0 4px 20px rgba(0,0,0,0.4));
+}
+.ph--has-image.ph--poster .ph__tint {
+  background:
+    radial-gradient(120% 90% at 50% 45%, rgba(168,35,28,0) 60%, rgba(168,35,28,0.18) 100%);
+}
+
+/* ============================================================
+   Variantes de fondo (bgMode) para imágenes con transparencia,
+   escudos, sellos, dibujos a línea, grabados en negro, etc.
+   Uso: data.js → item.bgMode = "light" | "dark" | "paper"
+   ============================================================ */
+
+/* bg light: papel crema editorial — ideal para escudos oscuros, sellos, dibujos en tinta */
+.ph--has-image.ph--bg-light {
+  background:
+    radial-gradient(120% 90% at 50% 45%, #F2EBDA 0%, #DDD3BD 100%);
+}
+.ph--has-image.ph--bg-light .ph__img {
+  object-fit: contain;
+  padding: 8% 12%;
+  filter: drop-shadow(0 6px 18px rgba(60,40,20,0.18));
+}
+.ph--has-image.ph--bg-light .ph__tint {
+  background:
+    radial-gradient(120% 90% at 50% 45%, rgba(168,35,28,0) 65%, rgba(168,35,28,0.10) 100%),
+    linear-gradient(180deg, rgba(20,15,10,0) 70%, rgba(20,15,10,0.18) 100%);
+}
+.ph--has-image.ph--bg-light .ph__label {
+  color: #1A1714;
+  background: rgba(255, 250, 240, 0.78);
+}
+.ph--has-image.ph--bg-light .ph__grain { opacity: 0.35; mix-blend-mode: multiply; }
+
+/* bg paper: variante crema más cálida (para documentos manuscritos) */
+.ph--has-image.ph--bg-paper {
+  background: #ECE6D2;
+}
+.ph--has-image.ph--bg-paper .ph__img {
+  object-fit: contain;
+  filter: contrast(1.05) brightness(0.97);
+}
+.ph--has-image.ph--bg-paper .ph__label {
+  color: #1A1714;
+  background: rgba(255,255,255,0.7);
+}
+
+/* bg dark: fondo profundo — ideal para grabados con tono medio o láminas blancas */
+.ph--has-image.ph--bg-dark {
+  background:
+    radial-gradient(120% 90% at 50% 45%, #1c1814 0%, #0a0807 100%);
+}
+.ph--has-image.ph--bg-dark .ph__img {
+  object-fit: contain;
+  padding: 6% 8%;
 }
 
 /* tipo: photo (paisaje, 4:3 / 16:9) — gradiente tono sepia + estrías */
@@ -776,6 +930,48 @@ body::before {
   letter-spacing: 0;
   font-size: 14px;
   font-family: var(--font-body);
+}
+.closing__credits strong a,
+.closing__link {
+  color: var(--ink);
+  text-decoration: none;
+  background-image: linear-gradient(var(--accent), var(--accent));
+  background-size: 0% 2px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  transition: color 0.2s ease, background-size 0.3s ease;
+}
+.closing__credits strong a:hover,
+.closing__link:hover,
+.closing__credits strong a:focus-visible,
+.closing__link:focus-visible {
+  color: var(--accent);
+  background-size: 100% 2px;
+  outline: none;
+}
+.closing__author-note {
+  margin-top: 48px;
+  padding-top: 28px;
+  border-top: 1px solid var(--rule-soft);
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 1.55;
+  letter-spacing: 0.01em;
+  color: var(--mid);
+  max-width: 640px;
+  text-wrap: pretty;
+}
+.closing__author-note a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(168, 35, 28, 0.4);
+  transition: text-decoration-color 0.2s ease;
+}
+.closing__author-note a:hover {
+  text-decoration-color: var(--accent);
 }
 
 /* ============================================================
@@ -1328,4 +1524,105 @@ body::before {
   .logo__wordmark { font-size: 14px; }
   .logo__mark { width: 28px; height: 28px; font-size: 14px; }
   .col-left { padding: 36px 24px; }
+}
+
+/* ============================================================
+   LIGHTBOX — visor de imagen ampliada
+   ============================================================ */
+.ph--has-image { cursor: zoom-in; }
+.ph--has-image:hover .ph__tint { opacity: 0.85; transition: opacity 0.25s ease; }
+
+.lightbox-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(8, 6, 5, 0.92);
+  z-index: 90;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+.lightbox-overlay.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 95;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 40px 40px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+.lightbox.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+.lightbox__figure {
+  position: relative;
+  max-width: min(1400px, 100%);
+  max-height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+.lightbox__img {
+  display: block;
+  max-width: 100%;
+  max-height: calc(100vh - 160px);
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6);
+  background: #0a0807;
+}
+.lightbox__caption {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 1.45;
+  letter-spacing: 0.02em;
+  color: var(--paper);
+  opacity: 0.85;
+  max-width: 720px;
+  text-align: center;
+  text-wrap: pretty;
+}
+.lightbox__caption em {
+  font-style: italic;
+  opacity: 0.7;
+}
+.lightbox__close {
+  position: absolute;
+  top: 20px;
+  right: 24px;
+  z-index: 96;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--paper);
+  background: transparent;
+  border: 1px solid rgba(245, 240, 230, 0.4);
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+.lightbox__close:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+@media (max-width: 640px) {
+  .lightbox { padding: 56px 16px 24px; }
+  .lightbox__img { max-height: calc(100vh - 140px); }
+  .lightbox__close { top: 14px; right: 14px; }
 }
