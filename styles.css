@@ -149,6 +149,29 @@ body::before {
 .menu-btn:hover { color: var(--accent); }
 .menu-btn:hover .ast { transform: translateY(-1px) rotate(45deg); transition: transform 0.25s; }
 
+.topbar__controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+}
+.lang-toggle {
+  background: transparent;
+  border: 1px solid var(--ink);
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 5px 9px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  line-height: 1;
+}
+.lang-toggle:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+
 /* ============================================================
    LAYOUT
    ============================================================ */

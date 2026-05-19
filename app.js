@@ -1,5 +1,5 @@
 /* ============================================================
-   Historia Corrupta — lógica del prototipo
+   Historia Corrupta — lógica del prototipo (bilingüe ES/EN)
    - Render de casos en 3 columnas
    - Scroll-spy en el índice de eras
    - Drawer con filtros (era ∩ tipo)
@@ -8,9 +8,82 @@
 (function () {
   "use strict";
 
+  /* ============================================================
+     LANGUAGE DETECTION
+     Trust <html lang> from each HTML file (most portable: works on
+     Cloudflare Pages, local server, and file://).
+     ============================================================ */
+  const LANG = document.documentElement.lang === "en" ? "en" : "es";
+
   const DATA = window.CORRUPCION_DATA || [];
 
-  const ERAS = [
+  /* ============================================================
+     UI STRINGS (per language)
+     ============================================================ */
+  const UI = {
+    es: {
+      menu: "MENÚ",
+      close: "Cerrar",
+      closeX: "Cerrar ✕",
+      menuTitle: "Menú · Filtros",
+      filterEraLabel: "Filtrar por era",
+      filterTypeLabel: "Filtrar por tipo de corrupción",
+      casesVisible: "casos visibles",
+      clearFilters: "Limpiar filtros",
+      readFull: "Leer ficha completa",
+      prevLabel: "← Anterior",
+      nextLabel: "Siguiente →",
+      start: "Inicio",
+      end: "Fin",
+      noMatches: "Ningún caso coincide con los filtros activos.",
+      sectionContext: "Contexto y mecánica",
+      sectionFacts: "Datos clave",
+      sectionActors: "Actores",
+      sectionSources: "Fuentes consultadas",
+      parallelKickerDefault: "Eco contemporáneo",
+      placeholder: "Contenido de ejemplo — reemplazar en",
+      noExtended: "Sin contenido extendido aún.",
+      allFilter: "Todas",
+      allFilterMasc: "Todos",
+      enlargeImage: "Ampliar imagen",
+      langToggleTo: "EN",
+      langToggleAriaLabel: "Switch to English"
+    },
+    en: {
+      menu: "MENU",
+      close: "Close",
+      closeX: "Close ✕",
+      menuTitle: "Menu · Filters",
+      filterEraLabel: "Filter by era",
+      filterTypeLabel: "Filter by type of corruption",
+      casesVisible: "cases visible",
+      clearFilters: "Clear filters",
+      readFull: "Read full case",
+      prevLabel: "← Previous",
+      nextLabel: "Next →",
+      start: "Start",
+      end: "End",
+      noMatches: "No cases match the active filters.",
+      sectionContext: "Context and mechanics",
+      sectionFacts: "Key facts",
+      sectionActors: "Actors",
+      sectionSources: "Sources consulted",
+      parallelKickerDefault: "Contemporary echo",
+      placeholder: "Sample content — replace in",
+      noExtended: "No extended content yet.",
+      allFilter: "All",
+      allFilterMasc: "All",
+      enlargeImage: "Enlarge image",
+      langToggleTo: "ES",
+      langToggleAriaLabel: "Cambiar a español"
+    }
+  };
+  const T = UI[LANG];
+
+  /* ============================================================
+     ERA / TYPE LABELS per language (keys are logical, stable)
+     ============================================================ */
+  const ERA_KEYS = [
     "Virreinato",
     "Independencia",
     "Era del Guano",
@@ -20,7 +93,44 @@
     "Transición democrática",
     "Post-Fujimori"
   ];
-  const TYPES = [
+
+  const ERA_LABELS = {
+    es: {
+      "Virreinato": "Virreinato",
+      "Independencia": "Independencia",
+      "Era del Guano": "Era del Guano",
+      "Reconstrucción": "Reconstrucción",
+      "República Aristocrática": "Rep. Aristocrática",
+      "Militarismo": "Militarismo",
+      "Transición democrática": "Transición",
+      "Post-Fujimori": "Post-Fujimori"
+    },
+    en: {
+      "Virreinato": "Viceroyalty",
+      "Independencia": "Independence",
+      "Era del Guano": "Guano Era",
+      "Reconstrucción": "Reconstruction",
+      "República Aristocrática": "Aristocratic Rep.",
+      "Militarismo": "Military Rule",
+      "Transición democrática": "Democratic Transition",
+      "Post-Fujimori": "Post-Fujimori"
+    }
+  };
+  const ERA_LABELS_FULL = {
+    es: ERA_LABELS.es,
+    en: {
+      "Virreinato": "Viceroyalty",
+      "Independencia": "Independence",
+      "Era del Guano": "Guano Era",
+      "Reconstrucción": "Reconstruction",
+      "República Aristocrática": "Aristocratic Republic",
+      "Militarismo": "Military Rule",
+      "Transición democrática": "Democratic Transition",
+      "Post-Fujimori": "Post-Fujimori"
+    }
+  };
+
+  const TYPE_KEYS = [
     "Cargos vendibles",
     "Contratos públicos",
     "Sobornos políticos",
@@ -28,6 +138,25 @@
     "Fraude fiscal",
     "Captura del Estado"
   ];
+
+  const TYPE_LABELS = {
+    es: {
+      "Cargos vendibles": "Cargos vendibles",
+      "Contratos públicos": "Contratos públicos",
+      "Sobornos políticos": "Sobornos políticos",
+      "Manipulación judicial": "Manipulación judicial",
+      "Fraude fiscal": "Fraude fiscal",
+      "Captura del Estado": "Captura del Estado"
+    },
+    en: {
+      "Cargos vendibles": "Venal offices",
+      "Contratos públicos": "Public contracts",
+      "Sobornos políticos": "Political bribery",
+      "Manipulación judicial": "Judicial manipulation",
+      "Fraude fiscal": "Fiscal fraud",
+      "Captura del Estado": "State capture"
+    }
+  };
 
   const ERA_RANGE = {
     "Virreinato":              "1532–1821",
@@ -37,7 +166,7 @@
     "República Aristocrática": "1919–1968",
     "Militarismo":             "1968–1980",
     "Transición democrática":  "1980–2000",
-    "Post-Fujimori":           "2000–2025"
+    "Post-Fujimori":           "2000–2021"
   };
 
   const state = { era: "all", type: "all" };
@@ -46,20 +175,48 @@
   const $  = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
 
+  /* Path prefix for assets: /en/ is one level deeper, so prepend ../ */
+  const ASSET_PREFIX = LANG === "en" ? "../" : "";
+  function resolveSrc(src) {
+    if (!src) return src;
+    if (/^(https?:)?\/\//.test(src) || src.startsWith("/")) return src;
+    return ASSET_PREFIX + src;
+  }
+
+  /* Resolve i18n: returns the translated object for a case (or empty fallback) */
+  function tCase(ev) {
+    return (ev && ev.i18n && ev.i18n[LANG]) || (ev && ev.i18n && ev.i18n.es) || {};
+  }
+  /* Resolve i18n for a media/inline item: merge top-level (src/kind) with translated (label/caption/alt) */
+  function tMedia(item) {
+    if (!item) return null;
+    const localized = (item.i18n && item.i18n[LANG]) || (item.i18n && item.i18n.es) || {};
+    const merged = Object.assign({}, item, localized);
+    if (merged.src) merged.src = resolveSrc(merged.src);
+    return merged;
+  }
+  function eraLabel(era) {
+    return (ERA_LABELS[LANG] && ERA_LABELS[LANG][era]) || era;
+  }
+  function typeLabel(type) {
+    return (TYPE_LABELS[LANG] && TYPE_LABELS[LANG][type]) || type;
+  }
+
   /* ============================================================
      RENDER: casos
      ============================================================ */
   function renderPlaceholder(item) {
     if (!item) return "";
-    const kind = item.kind || "photo";
-    const glyph = item.glyph || (item.label || "").split(" ")[0].slice(0, 4).toUpperCase();
-    const hasImage = !!item.src;
-    const bgMod = item.bgMode ? ` ph--bg-${item.bgMode}` : "";
+    const it = tMedia(item);
+    const kind = it.kind || "photo";
+    const glyph = it.glyph || (it.label || "").split(" ")[0].slice(0, 4).toUpperCase();
+    const hasImage = !!it.src;
+    const bgMod = it.bgMode ? ` ph--bg-${it.bgMode}` : "";
     const cls = `ph ph--${kind}${hasImage ? " ph--has-image" : ""}${bgMod}`;
-    const altText = item.alt || item.caption || item.label || "";
+    const altText = it.alt || it.caption || it.label || "";
 
     const imageLayer = hasImage
-      ? `<img class="ph__img" src="${escapeAttr(item.src)}" alt="${escapeAttr(altText)}" />
+      ? `<img class="ph__img" src="${escapeAttr(it.src)}" alt="${escapeAttr(altText)}" />
          <div class="ph__tint"></div>`
       : `<div class="ph__shape"></div>`;
 
@@ -67,9 +224,9 @@
       <figure class="${cls}" data-glyph="${escapeHtml(glyph)}">
         ${imageLayer}
         <div class="ph__grain"></div>
-        <span class="ph__label">${escapeHtml(item.label || "")}</span>
+        <span class="ph__label">${escapeHtml(it.label || "")}</span>
       </figure>
-      <figcaption class="ph__caption">${escapeHtml(item.caption || "")}</figcaption>
+      <figcaption class="ph__caption">${escapeHtml(it.caption || "")}</figcaption>
     `;
   }
 
@@ -78,27 +235,32 @@
   }
 
   function renderCase(ev, index) {
-    const summaryParas = ev.summary.map(p => `<p class="case__lede">${escapeHtml(p)}</p>`).join("");
+    const tx = tCase(ev);
+    const summary = tx.summary || [];
+    const summaryParas = summary.map(p => `<p class="case__lede">${escapeHtml(p)}</p>`).join("");
     const inline = ev.inline ? `<div class="case__inline">${renderPlaceholder(ev.inline)}</div>` : "";
     const media = (ev.media || []).map(renderMediaItem).join("");
     const eraRange = ERA_RANGE[ev.era] || "";
+    const eraLbl = eraLabel(ev.era);
+    const typeLbl = typeLabel(ev.type);
+    const title = tx.title || "";
 
     return `
-      <article class="case" data-era="${escapeAttr(ev.era)}" data-type="${escapeAttr(ev.type)}" data-id="${escapeAttr(ev.id)}" data-screen-label="${String(index + 2).padStart(2, "0")} ${ev.year} ${ev.title}">
+      <article class="case" data-era="${escapeAttr(ev.era)}" data-type="${escapeAttr(ev.type)}" data-id="${escapeAttr(ev.id)}" data-screen-label="${String(index + 2).padStart(2, "0")} ${ev.year} ${title}">
         <div class="case__center">
           <div class="case__year-ghost">${ev.year}</div>
-          <div class="case__eyebrow">${escapeHtml(ev.era)} · ${escapeHtml(eraRange)}</div>
+          <div class="case__eyebrow">${escapeHtml(eraLbl)} · ${escapeHtml(eraRange)}</div>
           <h3 class="case__title">
-            <button class="case__title-btn" type="button" data-open-detail="${escapeAttr(ev.id)}">${escapeHtml(ev.title)}</button>
+            <button class="case__title-btn" type="button" data-open-detail="${escapeAttr(ev.id)}">${escapeHtml(title)}</button>
           </h3>
           ${summaryParas}
           ${inline}
           <div class="case__tags">
-            <span class="tag">${escapeHtml(ev.era)}</span>
-            <span class="tag tag--type">${escapeHtml(ev.type)}</span>
+            <span class="tag">${escapeHtml(eraLbl)}</span>
+            <span class="tag tag--type">${escapeHtml(typeLbl)}</span>
           </div>
           <button class="case__readmore" type="button" data-open-detail="${escapeAttr(ev.id)}">
-            Leer ficha completa
+            ${escapeHtml(T.readFull)}
           </button>
         </div>
         <div class="case__right">
@@ -121,40 +283,50 @@
   }
 
   function renderDetail(ev) {
-    const placeholderNote = (ev.extended || []).some(p => p.includes("[PLACEHOLDER]"))
-      ? `<p class="placeholder-note">Contenido de ejemplo — reemplazar en <code>data.js → ${escapeHtml(ev.id)} → extended/facts/actors/sources</code>.</p>`
+    const tx = tCase(ev);
+    const extended = tx.extended || [];
+    const facts = tx.facts || [];
+    const actors = tx.actors || [];
+    const sources = tx.sources || [];
+    const parallel = tx.parallel || null;
+    const title = tx.title || "";
+    const eraLbl = eraLabel(ev.era);
+    const typeLbl = typeLabel(ev.type);
+
+    const placeholderNote = extended.some(p => p.includes("[PLACEHOLDER]"))
+      ? `<p class="placeholder-note">${escapeHtml(T.placeholder)} <code>data.js → ${escapeHtml(ev.id)} → extended/facts/actors/sources</code>.</p>`
       : "";
 
     const heroMedia = (ev.inline || (ev.media && ev.media[0])) || null;
     const heroHtml = heroMedia ? `<div class="detail__hero">${renderPlaceholder(heroMedia)}</div>` : "";
 
-    const extendedParas = (ev.extended || []).map(p =>
+    const extendedParas = extended.map(p =>
       `<p class="detail__lede">${escapeHtml(p)}</p>`
     ).join("");
 
-    const factsHtml = (ev.facts || []).map(f => `
+    const factsHtml = facts.map(f => `
       <div class="fact-row">
         <div class="fact-row__label">${escapeHtml(f.label)}</div>
         <div class="fact-row__value">${escapeHtml(f.value)}</div>
       </div>
     `).join("");
 
-    const actorsHtml = (ev.actors || []).map(a =>
+    const actorsHtml = actors.map(a =>
       `<span class="actor-pill">${escapeHtml(a)}</span>`
     ).join("");
 
-    const sourcesHtml = (ev.sources || []).map(s =>
+    const sourcesHtml = sources.map(s =>
       `<li>${escapeHtml(s)}</li>`
     ).join("");
 
-    const parallelHtml = ev.parallel ? `
+    const parallelHtml = parallel ? `
       <aside class="detail__parallel">
-        <div class="detail__parallel-kicker">— ${escapeHtml(ev.parallel.kicker || "Eco contemporáneo")} · ${escapeHtml(ev.parallel.period || "")}</div>
-        <h4 class="detail__parallel-title">${escapeHtml(ev.parallel.headline || "")}</h4>
-        ${(ev.parallel.body || []).map(p => `<p class="detail__parallel-body">${escapeHtml(p)}</p>`).join("")}
-        ${ev.parallel.sources && ev.parallel.sources.length ? `
+        <div class="detail__parallel-kicker">— ${escapeHtml(parallel.kicker || T.parallelKickerDefault)} · ${escapeHtml(parallel.period || "")}</div>
+        <h4 class="detail__parallel-title">${escapeHtml(parallel.headline || "")}</h4>
+        ${(parallel.body || []).map(p => `<p class="detail__parallel-body">${escapeHtml(p)}</p>`).join("")}
+        ${parallel.sources && parallel.sources.length ? `
           <ul class="detail__parallel-sources">
-            ${ev.parallel.sources.map(s => `<li>${escapeHtml(s)}</li>`).join("")}
+            ${parallel.sources.map(s => `<li>${escapeHtml(s)}</li>`).join("")}
           </ul>` : ""}
       </aside>` : "";
 
@@ -162,11 +334,11 @@
 
     return `
       <div class="detail__year">${ev.year}</div>
-      <div class="detail__eyebrow">${escapeHtml(ev.era)} · ${escapeHtml(eraRange)}</div>
-      <h2 class="detail__title" id="detail-title">${escapeHtml(ev.title)}</h2>
+      <div class="detail__eyebrow">${escapeHtml(eraLbl)} · ${escapeHtml(eraRange)}</div>
+      <h2 class="detail__title" id="detail-title">${escapeHtml(title)}</h2>
       <div class="detail__tags">
-        <span class="tag">${escapeHtml(ev.era)}</span>
-        <span class="tag tag--type">${escapeHtml(ev.type)}</span>
+        <span class="tag">${escapeHtml(eraLbl)}</span>
+        <span class="tag tag--type">${escapeHtml(typeLbl)}</span>
       </div>
 
       ${heroHtml}
@@ -174,37 +346,37 @@
       ${placeholderNote}
 
       <div class="detail__section">
-        <h4 class="detail__section-label">Contexto y mecánica</h4>
-        ${extendedParas || '<p class="detail__lede"><em>Sin contenido extendido aún.</em></p>'}
+        <h4 class="detail__section-label">${escapeHtml(T.sectionContext)}</h4>
+        ${extendedParas || `<p class="detail__lede"><em>${escapeHtml(T.noExtended)}</em></p>`}
       </div>
 
       ${parallelHtml}
 
       ${factsHtml ? `
       <div class="detail__section">
-        <h4 class="detail__section-label">Datos clave</h4>
+        <h4 class="detail__section-label">${escapeHtml(T.sectionFacts)}</h4>
         <div class="fact-list">${factsHtml}</div>
       </div>` : ""}
 
       ${actorsHtml ? `
       <div class="detail__section">
-        <h4 class="detail__section-label">Actores</h4>
+        <h4 class="detail__section-label">${escapeHtml(T.sectionActors)}</h4>
         <div class="actor-list">${actorsHtml}</div>
       </div>` : ""}
 
       ${sourcesHtml ? `
       <div class="detail__section">
-        <h4 class="detail__section-label">Fuentes consultadas</h4>
+        <h4 class="detail__section-label">${escapeHtml(T.sectionSources)}</h4>
         <ul class="source-list">${sourcesHtml}</ul>
       </div>` : ""}
 
       <div class="detail__nav" id="detail-nav">
         <button class="detail__nav-btn prev" type="button" data-dir="-1">
-          <span class="detail__nav-hint">← Anterior</span>
+          <span class="detail__nav-hint">${escapeHtml(T.prevLabel)}</span>
           <span class="detail__nav-label">—</span>
         </button>
         <button class="detail__nav-btn next" type="button" data-dir="1">
-          <span class="detail__nav-hint">Siguiente →</span>
+          <span class="detail__nav-hint">${escapeHtml(T.nextLabel)}</span>
           <span class="detail__nav-label">—</span>
         </button>
       </div>
@@ -216,7 +388,10 @@
     if (!ev) return;
     currentDetailId = id;
 
-    $("#detail-crumb").innerHTML = `${escapeHtml(ev.era)} <span class="sep">/</span> ${escapeHtml(ev.type)}`;
+    const eraLbl = eraLabel(ev.era);
+    const typeLbl = typeLabel(ev.type);
+
+    $("#detail-crumb").innerHTML = `${escapeHtml(eraLbl)} <span class="sep">/</span> ${escapeHtml(typeLbl)}`;
     $("#detail-body").innerHTML = renderDetail(ev);
     $("#detail-body").scrollTop = 0;
 
@@ -248,8 +423,8 @@
 
     prevBtn.disabled = !prev;
     nextBtn.disabled = !next;
-    prevBtn.querySelector(".detail__nav-label").textContent = prev ? `${prev.year} · ${prev.title}` : "Inicio";
-    nextBtn.querySelector(".detail__nav-label").textContent = next ? `${next.year} · ${next.title}` : "Fin";
+    prevBtn.querySelector(".detail__nav-label").textContent = prev ? `${prev.year} · ${tCase(prev).title || ""}` : T.start;
+    nextBtn.querySelector(".detail__nav-label").textContent = next ? `${next.year} · ${tCase(next).title || ""}` : T.end;
 
     prevBtn.onclick = (e) => { e.stopPropagation(); if (prev) openDetail(prev.id); };
     nextBtn.onclick = (e) => { e.stopPropagation(); if (next) openDetail(next.id); };
@@ -259,7 +434,15 @@
     $("#detail-close").addEventListener("click", closeDetail);
     $("#detail-overlay").addEventListener("click", closeDetail);
 
-    // delegación: solo abre detalle desde elementos con data-open-detail (título o "Leer ficha completa")
+    // Update close button label
+    const closeBtn = $("#detail-close");
+    if (closeBtn) {
+      const textNode = closeBtn.childNodes[0];
+      if (textNode && textNode.nodeType === Node.TEXT_NODE) {
+        textNode.nodeValue = T.close + " ";
+      }
+    }
+
     document.addEventListener("click", (e) => {
       const btn = e.target.closest("[data-open-detail]");
       if (btn) {
@@ -269,7 +452,6 @@
       }
     });
 
-    // teclado: Escape cierra el panel; flechas navegan entre casos
     document.addEventListener("keydown", (e) => {
       if (currentDetailId) {
         if (e.key === "Escape") closeDetail();
@@ -313,11 +495,11 @@
       return b;
     };
 
-    eraGroup.appendChild(make("era", "all", "Todas"));
-    ERAS.forEach(e => eraGroup.appendChild(make("era", e, e)));
+    eraGroup.appendChild(make("era", "all", T.allFilter));
+    ERA_KEYS.forEach(e => eraGroup.appendChild(make("era", e, eraLabel(e))));
 
-    typeGroup.appendChild(make("type", "all", "Todos"));
-    TYPES.forEach(t => typeGroup.appendChild(make("type", t, t)));
+    typeGroup.appendChild(make("type", "all", T.allFilterMasc));
+    TYPE_KEYS.forEach(t => typeGroup.appendChild(make("type", t, typeLabel(t))));
   }
 
   function updateChipStates() {
@@ -347,7 +529,7 @@
   }
 
   /* ============================================================
-     SCROLL-SPY del índice de eras
+     SCROLL-SPY
      ============================================================ */
   function setupScrollSpy() {
     const cases = $$(".case");
@@ -369,15 +551,12 @@
       });
     }
 
-    // Observer: la era activa es la del primer caso visible
     const io = new IntersectionObserver((entries) => {
-      // recoger todas las entradas que actualmente intersectan
       const visibleCases = $$(".case").filter(c => {
         const r = c.getBoundingClientRect();
         return r.bottom > window.innerHeight * 0.2 && r.top < window.innerHeight * 0.6;
       });
       if (visibleCases.length) {
-        // tomar el primero por posición vertical
         visibleCases.sort((a, b) => a.getBoundingClientRect().top - b.getBoundingClientRect().top);
         setActive(visibleCases[0].dataset.era);
       }
@@ -387,22 +566,18 @@
     });
     cases.forEach(c => io.observe(c));
 
-    // Clicks en el índice → scroll al primer caso visible de esa era (respetando filtros)
     $$(".era-link").forEach(link => {
       link.addEventListener("click", () => {
         const era = link.dataset.eraTarget;
-        // priorizar casos no filtrados (no dimmed)
         const list = (eraToCases.get(era) || []);
         const target = list.find(c => !c.classList.contains("is-dimmed")) || list[0];
         if (!target) return;
         const top = window.scrollY + target.getBoundingClientRect().top - 60;
         window.scrollTo({ top, behavior: "smooth" });
-        // en mobile, cerrar el drawer izquierdo si está abierto
         $("#col-left").classList.remove("is-open");
       });
     });
 
-    // pulso inicial
     setTimeout(() => {
       const firstCase = cases[0];
       if (firstCase) setActive(firstCase.dataset.era);
@@ -410,7 +585,7 @@
   }
 
   /* ============================================================
-     DRAWER (menú + filtros)
+     DRAWER
      ============================================================ */
   function setupDrawer() {
     const drawer = $("#drawer");
@@ -440,6 +615,20 @@
   }
 
   /* ============================================================
+     LANGUAGE TOGGLE
+     ============================================================ */
+  function setupLangToggle() {
+    const btn = $("#lang-toggle");
+    if (!btn) return;
+    btn.textContent = T.langToggleTo;
+    btn.setAttribute("aria-label", T.langToggleAriaLabel);
+    btn.addEventListener("click", () => {
+      // Explicit index.html for portability across file://, local servers, and CF Pages
+      window.location.href = LANG === "es" ? "en/index.html" : "../index.html";
+    });
+  }
+
+  /* ============================================================
      UTIL: escape
      ============================================================ */
   function escapeHtml(s) {
@@ -453,7 +642,7 @@
   function escapeAttr(s) { return escapeHtml(s); }
 
   /* ============================================================
-     LIGHTBOX — visor de imagen ampliada
+     LIGHTBOX
      ============================================================ */
   function setupLightbox() {
     const overlay = $("#lightbox-overlay");
@@ -470,7 +659,6 @@
       img.src = src;
       img.alt = alt;
 
-      // Caption: prefer figcaption sibling, fallback to alt
       let cap = "";
       const fig = srcEl.closest("figure");
       if (fig && fig.nextElementSibling && fig.nextElementSibling.classList.contains("ph__caption")) {
@@ -501,7 +689,6 @@
     closeBtn.addEventListener("click", close);
     overlay.addEventListener("click", close);
     box.addEventListener("click", (e) => {
-      // click fuera de la imagen cierra
       if (e.target === box || e.target.classList.contains("lightbox__figure")) close();
     });
 
@@ -509,7 +696,6 @@
       if (e.key === "Escape" && box.classList.contains("is-open")) close();
     });
 
-    // delegación: cualquier imagen .ph__img abre el lightbox
     document.addEventListener("click", (e) => {
       const target = e.target.closest(".ph__img, [data-lightbox]");
       if (!target) return;
@@ -518,11 +704,10 @@
       open(target);
     });
 
-    // accesibilidad teclado en figuras con imagen
     document.querySelectorAll(".ph--has-image").forEach((fig) => {
       fig.setAttribute("tabindex", "0");
       fig.setAttribute("role", "button");
-      fig.setAttribute("aria-label", "Ampliar imagen");
+      fig.setAttribute("aria-label", T.enlargeImage);
       fig.addEventListener("keydown", (e) => {
         if (e.key === "Enter" || e.key === " ") {
           e.preventDefault();
@@ -534,9 +719,47 @@
   }
 
   /* ============================================================
+     EMPTY STATE TEXT UPDATE
+     ============================================================ */
+  function updateStaticText() {
+    const emptyEl = $(".empty-state");
+    if (emptyEl) emptyEl.textContent = T.noMatches;
+
+    const menuBtn = $("#open-menu");
+    if (menuBtn) {
+      const textNode = menuBtn.childNodes[0];
+      if (textNode && textNode.nodeType === Node.TEXT_NODE) {
+        textNode.nodeValue = T.menu + " ";
+      }
+    }
+
+    const closeMenuBtn = $("#close-menu");
+    if (closeMenuBtn) closeMenuBtn.textContent = T.closeX;
+
+    const drawerTitle = $("#drawer-title");
+    if (drawerTitle) drawerTitle.textContent = T.menuTitle;
+
+    const filterEraLabel = $('.drawer__section:nth-child(1) .drawer__label');
+    if (filterEraLabel) filterEraLabel.textContent = T.filterEraLabel;
+
+    const filterTypeLabel = $('.drawer__section:nth-child(2) .drawer__label');
+    if (filterTypeLabel) filterTypeLabel.textContent = T.filterTypeLabel;
+
+    const resetBtn = $("#reset-filters");
+    if (resetBtn) resetBtn.textContent = T.clearFilters;
+
+    const countLabel = $(".drawer__count span");
+    if (countLabel) {
+      countLabel.innerHTML = `<strong id="count-visible">0</strong> / <span id="count-total">0</span> ${T.casesVisible}`;
+    }
+  }
+
+  /* ============================================================
      INIT
      ============================================================ */
   document.addEventListener("DOMContentLoaded", () => {
+    updateStaticText();
+    setupLangToggle();
     renderAllCases();
     renderFilters();
     applyFilters();

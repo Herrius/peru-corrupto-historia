@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ============================================================
+       SEO basics
+       ============================================================ -->
+  <title>Historia Corrupta · 493 years of corruption in Peru</title>
+  <meta name="description" content="Editorial scrollytelling on 493 years of structural corruption in Peru, from the Viceroyalty (1532) to Vacunagate (2021). Twenty documented cases, one continuous line: names change, the method repeats." />
+  <meta name="author" content="Enrique Ubaldo Porras" />
+  <meta name="keywords" content="history, corruption, Peru, Quiroz, scrollytelling, Viceroyalty, Toledo, Leguía, Fujimori, Lava Jato" />
+  <meta name="theme-color" content="#A8231C" />
+
+  <!-- ============================================================
+       Open Graph (Facebook, WhatsApp, LinkedIn, Telegram)
+       ============================================================ -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Historia Corrupta" />
+  <meta property="og:title" content="Historia Corrupta · 493 years of corruption in Peru" />
+  <meta property="og:description" content="It's not a government. It's an architecture. Twenty documented cases from the Viceroyalty to 2021: a continuous line links colonial practices with today's scandals." />
+  <meta property="og:url" content="https://peru-corrupto-historia.pages.dev/en/" />
+  <meta property="og:image" content="https://peru-corrupto-historia.pages.dev/uploads/hero-fundacion-lima-effio-1897.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="810" />
+  <meta property="og:image:alt" content="Foundation of Lima, oil by José Effio, 1897 · Museo Nacional de Antropología, Arqueología e Historia del Perú" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PE" />
+
+  <!-- ============================================================
+       Twitter / X Card
+       ============================================================ -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Historia Corrupta · 493 years of corruption in Peru" />
+  <meta name="twitter:description" content="It's not a government. It's an architecture. Twenty cases from the Viceroyalty to 2021: names change, the method repeats." />
+  <meta name="twitter:image" content="https://peru-corrupto-historia.pages.dev/uploads/hero-fundacion-lima-effio-1897.jpg" />
+  <meta name="twitter:image:alt" content="Foundation of Lima, oil by José Effio, 1897" />
+
+  <!-- ============================================================
+       Alternates (i18n)
+       ============================================================ -->
+  <link rel="alternate" hreflang="es" href="https://peru-corrupto-historia.pages.dev/" />
+  <link rel="alternate" hreflang="en" href="https://peru-corrupto-historia.pages.dev/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://peru-corrupto-historia.pages.dev/" />
+  <link rel="canonical" href="https://peru-corrupto-historia.pages.dev/en/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@300;400;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       TOPBAR
+       ============================================================ -->
+  <header class="topbar">
+    <a class="logo" href="#top">
+      <span class="logo__mark">H<span class="logo__dot" style="color:var(--accent);">·</span></span>
+      <span class="logo__wordmark">Historia <em>Corrupta</em></span>
+    </a>
+    <div class="topbar__controls">
+      <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Cambiar a español">ES</button>
+      <button class="menu-btn" id="open-menu" type="button">
+        MENU <span class="ast">✱</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       LAYOUT
+       ============================================================ -->
+  <div class="layout" id="top">
+
+    <!-- Fixed left column -->
+    <aside class="col-left" id="col-left" aria-label="Eras index">
+      <h1 class="col-left__title">
+        Historia<br />Corrupta<span class="dot">.</span>
+      </h1>
+      <p class="col-left__bajada">
+        493 years of corruption in Peru.<br />
+        It's not a government. It's an architecture.
+      </p>
+
+      <nav class="era-index" id="era-index" aria-label="Eras index">
+        <span class="era-index__label">— Eras</span>
+        <button class="era-link" data-era-target="Virreinato">
+          Viceroyalty <span>1532–1821</span>
+        </button>
+        <button class="era-link" data-era-target="Independencia">
+          Independence <span>1821–1845</span>
+        </button>
+        <button class="era-link" data-era-target="Era del Guano">
+          Guano Era <span>1845–1879</span>
+        </button>
+        <button class="era-link" data-era-target="Reconstrucción">
+          Reconstruction <span>1883–1919</span>
+        </button>
+        <button class="era-link" data-era-target="República Aristocrática">
+          Aristocratic Rep. <span>1919–1968</span>
+        </button>
+        <button class="era-link" data-era-target="Militarismo">
+          Military Rule <span>1968–1980</span>
+        </button>
+        <button class="era-link" data-era-target="Transición democrática">
+          Transition <span>1980–2000</span>
+        </button>
+        <button class="era-link" data-era-target="Post-Fujimori">
+          Post-Fujimori <span>2000–2021</span>
+        </button>
+      </nav>
+    </aside>
+
+    <!-- Scroll area: hero + cases + closing -->
+    <div class="scroll-area" id="scroll-area">
+
+      <!-- HERO -->
+      <section class="hero" data-screen-label="01 Hero">
+        <div class="hero__center">
+          <div class="hero__eyebrow">— 1532 / 2021 · Editorial prototype</div>
+          <h2 class="hero__tesis">
+            493 years of the <em>same</em> story.
+          </h2>
+          <p class="hero__body">
+            One continuous line links the practices of the Viceroyalty with today's scandals.
+            Names, currencies and regimes change; the method repeats.
+          </p>
+          <p class="hero__body">
+            Twenty documented cases across 493 years. Read them in order, or filter
+            by era and type of corruption from the menu.
+          </p>
+          <div class="hero__cue">
+            Scroll
+            <span class="hero__cue-arrow"></span>
+          </div>
+        </div>
+        <div class="hero__right">
+          <figure class="ph ph--photo ph--photo-wide ph--has-image" data-glyph="ARCHIVE">
+            <img class="ph__img" src="../uploads/hero-fundacion-lima-effio-1897.jpg" alt="Foundation of Lima — oil by José Effio, 1897" />
+            <div class="ph__tint"></div>
+            <div class="ph__grain"></div>
+            <span class="ph__label">Archive · Foundation of Lima · 1535</span>
+          </figure>
+          <figcaption class="ph__caption">
+            Peruvian corruption does not begin with a government. It begins with the very
+            founding of the State. <em>Oil: José Effio, 1897 · Museo Nacional de Antropología, Arqueología e Historia del Perú.</em>
+          </figcaption>
+        </div>
+      </section>
+
+      <!-- Cases: injected by JS -->
+      <div id="cases-root"></div>
+
+      <!-- Empty state -->
+      <div class="empty-state">No cases match the active filters.</div>
+
+      <!-- CLOSING -->
+      <section class="closing" data-screen-label="03 Closing">
+        <div class="closing__inner">
+          <div class="closing__kicker">— To close</div>
+          <p class="closing__quote">
+            493 years on, the question is not <em>when it changed</em>. It's why it never did.
+          </p>
+          <div class="closing__credits">
+            <div>
+              Script and research
+              <strong>Experimental prototype</strong>
+            </div>
+            <div>
+              Date
+              <strong>May 2026</strong>
+            </div>
+            <div>
+              Sources
+              <strong>Quiroz · Convoca · Memorias de la Corrupción · IDL-Reporteros</strong>
+            </div>
+            <div>
+              Disclaimer
+              <strong>Approximate texts, not encyclopedic. Placeholder images.</strong>
+            </div>
+            <div>
+              Design and code
+              <strong>Enrique Ubaldo Porras</strong>
+            </div>
+            <div>
+              Contact
+              <strong><a class="closing__link" href="mailto:enriqueubaldo97@gmail.com">enriqueubaldo97@gmail.com</a></strong>
+            </div>
+          </div>
+          <p class="closing__author-note">
+            Experimental editorial prototype. If this kind of work interests you —scrollytelling, historical research, narrative design— <a href="mailto:enriqueubaldo97@gmail.com">drop me a line</a>.
+          </p>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       DETAIL PANEL (side modal)
+       ============================================================ -->
+  <div class="detail-overlay" id="detail-overlay" aria-hidden="true"></div>
+  <aside class="detail" id="detail" role="dialog" aria-modal="true" aria-labelledby="detail-title" aria-hidden="true">
+    <div class="detail__head">
+      <span class="detail__crumb" id="detail-crumb">—</span>
+      <button class="detail__close" id="detail-close" type="button">
+        Close
+        <svg viewBox="0 0 10 10" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.4">
+          <path d="M1 1 L9 9 M9 1 L1 9" />
+        </svg>
+      </button>
+    </div>
+    <div class="detail__body" id="detail-body">
+      <!-- injected by JS -->
+    </div>
+  </aside>
+
+  <!-- ============================================================
+       DRAWER — MENU + FILTERS
+       ============================================================ -->
+  <div class="drawer-overlay" id="drawer-overlay" aria-hidden="true"></div>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true">
+    <div class="drawer__head">
+      <h3 class="drawer__title" id="drawer-title">Menu · Filters</h3>
+      <button class="drawer__close" id="close-menu" type="button">Close ✕</button>
+    </div>
+    <div class="drawer__body">
+      <div class="drawer__section">
+        <p class="drawer__label">Filter by era</p>
+        <div class="chips" data-filter-group="era"></div>
+      </div>
+      <div class="drawer__section">
+        <p class="drawer__label">Filter by type of corruption</p>
+        <div class="chips" data-filter-group="type"></div>
+      </div>
+      <div class="drawer__count">
+        <span><strong id="count-visible">0</strong> / <span id="count-total">0</span> cases visible</span>
+        <button class="drawer__reset" id="reset-filters" type="button">Clear filters</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ============================================================
+       LIGHTBOX — enlarged image viewer
+       ============================================================ -->
+  <div class="lightbox-overlay" id="lightbox-overlay" aria-hidden="true"></div>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" aria-hidden="true">
+    <button class="lightbox__close" id="lightbox-close" type="button" aria-label="Close viewer">
+      Close
+      <svg viewBox="0 0 10 10" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.4">
+        <path d="M1 1 L9 9 M9 1 L1 9" />
+      </svg>
+    </button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" id="lightbox-img" src="" alt="" />
+      <figcaption class="lightbox__caption" id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="../data.js"></script>
+  <script src="../app.js"></script>
+</body>
+</html>
